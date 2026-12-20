@@ -1,0 +1,12 @@
+{
+  "url": "https://www.ibiblio.org/apollo/Documents/19730064316_1973064316.pdf",
+  "file": "references/LVDA-simplex-description-1965.pdf",
+  "sha256": "0ebb9b598b4be4f53a6e2d7ead78342b6f15d4cb31b45a472f1ad8d6025f36a3",
+  "title": "Laboratory Maintenance Instructions for LVDA, Simplex Models, Volume I",
+  "date": "1965-02-26",
+  "scope": "Breadboard/simplex hardware theory; AS-512 hardware differences require verification",
+  "reviewed_sections": [
+    "2-173 through 2-185: resolver phase measurement, coarse/fine/backup, crossover detection and start/stop gating"
+  ],
+  "implementation_status": "Reference acquired; physical conversion timing not yet implemented"
+}

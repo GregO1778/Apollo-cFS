@@ -1,0 +1,57 @@
+{
+  "mission": "Apollo 17",
+  "epoch": "Elapsed seconds from range zero, without mission time update",
+  "altitude_reference": "Sphere through Apollo 17 landing site, centered on Moon",
+  "velocity_reference": "Moon-centered inertial speed; flight-path angle above local horizontal",
+  "source": "NASA JSC-07904, March 1973, tables 3-III and 3-IV, printed pages 3-4 and 3-5; units and epoch from introduction page 2-1",
+  "url": "https://ntrs.nasa.gov/api/citations/19730015117/downloads/19730015117.pdf",
+  "sha256": "198678144d0a2cf6ef31a8e02d0935e3f4d52b1d6dea26de120df810687e4872",
+  "verification": "Relevant source table and definitions visually inspected; SI conversions exact",
+  "events": [
+    {
+      "event": "powered_descent_initiation",
+      "seconds": 396593,
+      "altitude_m": 16112.399999999998,
+      "speed_m_s": 1691.7314400000002,
+      "flight_path_deg": -0.9,
+      "original": {
+        "time": "110:09:53",
+        "altitude_nautical_miles": 8.7,
+        "speed_ft_s": 5550.3,
+        "flight_path_deg": -0.9
+      }
+    },
+    {
+      "event": "ascent_insertion",
+      "seconds": 667736,
+      "altitude_m": 14816.0,
+      "speed_m_s": 1689.2930400000002,
+      "flight_path_deg": 0.34,
+      "original": {
+        "time": "185:28:56",
+        "altitude_nautical_miles": 8.0,
+        "speed_ft_s": 5542.3,
+        "flight_path_deg": 0.34
+      }
+    },
+    {
+      "event": "docking",
+      "seconds": 675435,
+      "altitude_m": 112231.2,
+      "speed_m_s": 1628.15016,
+      "flight_path_deg": 0.03,
+      "original": {
+        "time": "187:37:15",
+        "altitude_nautical_miles": 60.6,
+        "speed_ft_s": 5341.7,
+        "flight_path_deg": 0.03
+      }
+    }
+  ],
+  "limitations": [
+    "Three sparse checkpoints do not define a full trajectory",
+    "Report rounding is not an acceptance tolerance",
+    "Landing-site reference radius is not the mean lunar radius",
+    "No flight initialization or alignment inferred from these scalars"
+  ]
+}

@@ -1,0 +1,308 @@
+{
+  "name": "Synthetic rotating-frame conversion into both AGCs",
+  "provenance": "Analytical coordinate-conversion fixture; not a reconstructed mission.",
+  "reference_frame": "explicit_transforms",
+  "epoch_definition": "Synthetic TAI split Julian dates; clock zero is day 2440000 plus 86399 seconds.",
+  "computers": {
+    "LM": {
+      "program": "Luminary210",
+      "reference_matrix": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "states": {
+        "LM": {
+          "position_m": [
+            2,
+            0,
+            0
+          ],
+          "velocity_m_s": [
+            3,
+            0,
+            0
+          ],
+          "epoch": {
+            "day": 2440001,
+            "seconds": "0.25",
+            "scale": "TAI"
+          },
+          "clock_zero": {
+            "day": 2440000,
+            "seconds": "86399",
+            "scale": "TAI"
+          },
+          "sphere": "moon",
+          "transform": {
+            "source_frame": "synthetic rotating source axes",
+            "rotation_to_agc": [
+              [
+                0,
+                -1,
+                0
+              ],
+              [
+                1,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                1
+              ]
+            ],
+            "angular_velocity_agc_rad_s": [
+              0,
+              0,
+              2
+            ],
+            "origin_position_agc_m": [
+              10,
+              20,
+              30
+            ],
+            "origin_velocity_agc_m_s": [
+              1,
+              2,
+              3
+            ],
+            "epoch": {
+              "day": 2440001,
+              "seconds": "0.25",
+              "scale": "TAI"
+            },
+            "provenance": "Exact analytical test rotation, origin and angular velocity; not an ephemeris"
+          }
+        },
+        "CSM": {
+          "position_m": [
+            2,
+            0,
+            0
+          ],
+          "velocity_m_s": [
+            3,
+            0,
+            0
+          ],
+          "epoch": {
+            "day": 2440001,
+            "seconds": "0.25",
+            "scale": "TAI"
+          },
+          "clock_zero": {
+            "day": 2440000,
+            "seconds": "86399",
+            "scale": "TAI"
+          },
+          "sphere": "moon",
+          "transform": {
+            "source_frame": "synthetic rotating source axes",
+            "rotation_to_agc": [
+              [
+                0,
+                -1,
+                0
+              ],
+              [
+                1,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                1
+              ]
+            ],
+            "angular_velocity_agc_rad_s": [
+              0,
+              0,
+              2
+            ],
+            "origin_position_agc_m": [
+              10,
+              20,
+              30
+            ],
+            "origin_velocity_agc_m_s": [
+              1,
+              2,
+              3
+            ],
+            "epoch": {
+              "day": 2440001,
+              "seconds": "0.25",
+              "scale": "TAI"
+            },
+            "provenance": "Exact analytical test rotation, origin and angular velocity; not an ephemeris"
+          }
+        }
+      }
+    },
+    "CM": {
+      "program": "Artemis072",
+      "reference_matrix": [
+        [
+          0,
+          -1,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "states": {
+        "LM": {
+          "position_m": [
+            2,
+            0,
+            0
+          ],
+          "velocity_m_s": [
+            3,
+            0,
+            0
+          ],
+          "epoch": {
+            "day": 2440001,
+            "seconds": "0.25",
+            "scale": "TAI"
+          },
+          "clock_zero": {
+            "day": 2440000,
+            "seconds": "86399",
+            "scale": "TAI"
+          },
+          "sphere": "moon",
+          "transform": {
+            "source_frame": "synthetic rotating source axes",
+            "rotation_to_agc": [
+              [
+                0,
+                -1,
+                0
+              ],
+              [
+                1,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                1
+              ]
+            ],
+            "angular_velocity_agc_rad_s": [
+              0,
+              0,
+              2
+            ],
+            "origin_position_agc_m": [
+              10,
+              20,
+              30
+            ],
+            "origin_velocity_agc_m_s": [
+              1,
+              2,
+              3
+            ],
+            "epoch": {
+              "day": 2440001,
+              "seconds": "0.25",
+              "scale": "TAI"
+            },
+            "provenance": "Exact analytical test rotation, origin and angular velocity; not an ephemeris"
+          }
+        },
+        "CSM": {
+          "position_m": [
+            2,
+            0,
+            0
+          ],
+          "velocity_m_s": [
+            3,
+            0,
+            0
+          ],
+          "epoch": {
+            "day": 2440001,
+            "seconds": "0.25",
+            "scale": "TAI"
+          },
+          "clock_zero": {
+            "day": 2440000,
+            "seconds": "86399",
+            "scale": "TAI"
+          },
+          "sphere": "moon",
+          "transform": {
+            "source_frame": "synthetic rotating source axes",
+            "rotation_to_agc": [
+              [
+                0,
+                -1,
+                0
+              ],
+              [
+                1,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                1
+              ]
+            ],
+            "angular_velocity_agc_rad_s": [
+              0,
+              0,
+              2
+            ],
+            "origin_position_agc_m": [
+              10,
+              20,
+              30
+            ],
+            "origin_velocity_agc_m_s": [
+              1,
+              2,
+              3
+            ],
+            "epoch": {
+              "day": 2440001,
+              "seconds": "0.25",
+              "scale": "TAI"
+            },
+            "provenance": "Exact analytical test rotation, origin and angular velocity; not an ephemeris"
+          }
+        }
+      }
+    }
+  }
+}

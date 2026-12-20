@@ -1,0 +1,121 @@
+{
+  "dry_mass_kg": 2500,
+  "fuel_kg": 0,
+  "body_rate_rad_s": [
+    0.01,
+    0.02,
+    0.03
+  ],
+  "rigid_body": {
+    "inertia_kg_m2": [
+      [
+        5166.666666666667,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        6266.666666666667,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        5700.0
+      ]
+    ],
+    "external_body_torque_nm": [
+      1,
+      2,
+      3
+    ],
+    "thrust_lever_body_m": [
+      0.2,
+      0,
+      0
+    ],
+    "provenance": "Synthetic conservation fixture; not Apollo calibration"
+  },
+  "attached_stage": {
+    "name": "Synthetic released body",
+    "dry_mass_kg": 500,
+    "fuel_kg": 0,
+    "separation_impulse_body_n_s": [
+      30,
+      10,
+      20
+    ],
+    "carries_landing_radar": true,
+    "rigid_separation": {
+      "retained_inertia_kg_m2": [
+        [
+          3000,
+          0,
+          0
+        ],
+        [
+          0,
+          4000,
+          0
+        ],
+        [
+          0,
+          0,
+          5000
+        ]
+      ],
+      "released_inertia_kg_m2": [
+        [
+          500,
+          0,
+          0
+        ],
+        [
+          0,
+          600,
+          0
+        ],
+        [
+          0,
+          0,
+          700
+        ]
+      ],
+      "com_separation_body_m": [
+        0,
+        0,
+        -2
+      ],
+      "application_point_body_m": [
+        0.3,
+        0.2,
+        -0.5
+      ],
+      "provenance": "Synthetic geometry"
+    }
+  },
+  "position_m": [
+    1747400,
+    0,
+    0
+  ],
+  "velocity_m_s": [
+    0,
+    1675.0428563017492,
+    0
+  ],
+  "initial_state_basis": "Synthetic circular Moon-centered inertial orbit; not Apollo 17",
+  "instrument_locations": {
+    "pipa_body_m": [
+      1,
+      0,
+      0.4
+    ],
+    "asa_body_m": [
+      0,
+      1,
+      0.3
+    ],
+    "provenance": "Synthetic rigid mounts, not historical calibration"
+  }
+}

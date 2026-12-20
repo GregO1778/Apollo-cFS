@@ -1,0 +1,67 @@
+name: Application installers
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  package:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [windows-2022, ubuntu-24.04]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - name: Build shared library
+        run: python build.py
+      - name: Run simulation and console tests
+        run: python -m unittest discover -s tests -v
+      - name: Build Windows installer
+        if: runner.os == 'Windows'
+        run: |
+          if (!(Get-Command iscc -ErrorAction SilentlyContinue)) {
+            $env:Path += ";${env:ProgramFiles(x86)}\Inno Setup 6"
+          }
+          iscc packaging/install.iss
+      - name: Build and test Debian package
+        if: runner.os == 'Linux'
+        run: |
+          bash packaging/linux.sh
+          sudo dpkg -i dist/apollo-flight-lab.deb
+          cd /tmp
+          apollo-flight-lab --help
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Apollo-Flight-Lab-${{ runner.os }}
+          path: dist/*
+          if-no-files-found: error
+
+  original-engines:
+    runs-on: ubuntu-24.04
+    defaults:
+      run:
+        working-directory: pi
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - name: Reject restricted source paths
+        run: |
+          git ls-files --full-name > "$RUNNER_TEMP/paths"
+          if grep -Ei '(/(AS512|PTC|yaLVDC|yaASM[.]py)/|[.]lvdc$|/original/lvd[ac])' "$RUNNER_TEMP/paths"; then
+            exit 1
+          fi
+      - name: Build AGC and AGS only
+        run: |
+          python build.py
+          python original/build.py
+      - name: Test checkpoint and telemetry logic
+        run: |
+          PYTHONPATH=.:tests python -m unittest -v test_processor_checkpoint test_agc_downlink_quality

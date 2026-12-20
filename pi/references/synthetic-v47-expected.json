@@ -1,0 +1,23 @@
+{
+  "scope": "Synthetic regression expectation from the original engines, not Apollo flight data",
+  "procedure_sha256": "f6730399bfbf1b1db394f272fc2a4344c28c7e70a916e026c85f5dad525d4d2a",
+  "expected": [
+    85272,
+    235960,
+    262136,
+    160,
+    235120,
+    182208,
+    262136,
+    36536,
+    24608,
+    90840,
+    8,
+    160,
+    75512,
+    237856,
+    0,
+    36536
+  ],
+  "full_navigation_initialization_validated": false
+}

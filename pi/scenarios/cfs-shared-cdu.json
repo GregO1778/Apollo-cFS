@@ -1,0 +1,230 @@
+{
+  "name": "Shared LM/AGS CDU signed pulse fan-out",
+  "duration": 2.08,
+  "events": [
+    {
+      "at": 2,
+      "computer": "LM",
+      "action": "shared_cdu",
+      "address": 26,
+      "value": 1
+    },
+    {
+      "at": 2.04,
+      "computer": "LM",
+      "action": "shared_cdu",
+      "address": 26,
+      "value": -1
+    },
+    {
+      "at": 2,
+      "computer": "LM",
+      "action": "shared_cdu",
+      "address": 27,
+      "value": -1
+    },
+    {
+      "at": 2.04,
+      "computer": "LM",
+      "action": "shared_cdu",
+      "address": 27,
+      "value": 1
+    },
+    {
+      "at": 2,
+      "computer": "LM",
+      "action": "shared_cdu",
+      "address": 28,
+      "value": 1
+    },
+    {
+      "at": 2.04,
+      "computer": "LM",
+      "action": "shared_cdu",
+      "address": 28,
+      "value": -1
+    }
+  ],
+  "checks": [
+    {
+      "at": 2.02,
+      "computer": "LM",
+      "path": [
+        "state",
+        "cdu",
+        0
+      ],
+      "equals": 1
+    },
+    {
+      "at": 2.02,
+      "computer": "LM",
+      "path": [
+        "state",
+        "cdu",
+        1
+      ],
+      "equals": 32767
+    },
+    {
+      "at": 2.02,
+      "computer": "LM",
+      "path": [
+        "state",
+        "cdu",
+        2
+      ],
+      "equals": 1
+    },
+    {
+      "at": 2.02,
+      "computer": "AGS",
+      "path": [
+        "state",
+        "angle_inputs",
+        0
+      ],
+      "equals": 131068
+    },
+    {
+      "at": 2.02,
+      "computer": "AGS",
+      "path": [
+        "state",
+        "angle_inputs",
+        1
+      ],
+      "equals": 4
+    },
+    {
+      "at": 2.02,
+      "computer": "AGS",
+      "path": [
+        "state",
+        "angle_inputs",
+        2
+      ],
+      "equals": 4
+    },
+    {
+      "at": 2.02,
+      "computer": "CM",
+      "path": [
+        "state",
+        "cdu",
+        0
+      ],
+      "equals": 0
+    },
+    {
+      "at": 2.02,
+      "computer": "CM",
+      "path": [
+        "state",
+        "cdu",
+        1
+      ],
+      "equals": 0
+    },
+    {
+      "at": 2.02,
+      "computer": "CM",
+      "path": [
+        "state",
+        "cdu",
+        2
+      ],
+      "equals": 0
+    },
+    {
+      "at": 2.06,
+      "computer": "LM",
+      "path": [
+        "state",
+        "cdu",
+        0
+      ],
+      "equals": 0
+    },
+    {
+      "at": 2.06,
+      "computer": "LM",
+      "path": [
+        "state",
+        "cdu",
+        1
+      ],
+      "equals": 0
+    },
+    {
+      "at": 2.06,
+      "computer": "LM",
+      "path": [
+        "state",
+        "cdu",
+        2
+      ],
+      "equals": 0
+    },
+    {
+      "at": 2.06,
+      "computer": "AGS",
+      "path": [
+        "state",
+        "angle_inputs",
+        0
+      ],
+      "equals": 0
+    },
+    {
+      "at": 2.06,
+      "computer": "AGS",
+      "path": [
+        "state",
+        "angle_inputs",
+        1
+      ],
+      "equals": 0
+    },
+    {
+      "at": 2.06,
+      "computer": "AGS",
+      "path": [
+        "state",
+        "angle_inputs",
+        2
+      ],
+      "equals": 0
+    },
+    {
+      "at": 2.06,
+      "computer": "CM",
+      "path": [
+        "state",
+        "cdu",
+        0
+      ],
+      "equals": 0
+    },
+    {
+      "at": 2.06,
+      "computer": "CM",
+      "path": [
+        "state",
+        "cdu",
+        1
+      ],
+      "equals": 0
+    },
+    {
+      "at": 2.06,
+      "computer": "CM",
+      "path": [
+        "state",
+        "cdu",
+        2
+      ],
+      "equals": 0
+    }
+  ]
+}

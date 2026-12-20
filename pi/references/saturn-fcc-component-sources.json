@@ -1,0 +1,31 @@
+{
+  "sources": [
+    {
+      "file": "Saturn-control-design-review-2020.pdf",
+      "url": "https://ntrs.nasa.gov/api/citations/20200002830/downloads/20200002830.pdf",
+      "title": "The Enduring Legacy of Saturn V Launch Vehicle GN&C Design Principles and Practices",
+      "sha256": "dc4ff56b02daf8f312b8e2b1accca746c0db82b6b98a7b534e07dfb249958f4d"
+    },
+    {
+      "file": "Saturn-manual-backup-study-1969.pdf",
+      "url": "https://ntrs.nasa.gov/api/citations/19690018640/downloads/19690018640.pdf",
+      "title": "A detailed study of manual backup control systems for the Saturn V launch vehicle",
+      "sha256": "7633385f61e03fec58fc4091559e3b45a46c01f872028c09ffcd86f66c5a94dc"
+    }
+  ],
+  "scope": "Architecture and preliminary filter component verification; AS-512 coefficients unverified",
+  "preliminary_filter": {
+    "source": "19690018640 Appendix A",
+    "numerator": [
+      0,
+      0,
+      33.64
+    ],
+    "denominator": [
+      1,
+      5.8,
+      33.64
+    ],
+    "physical_as512_profile": false
+  }
+}

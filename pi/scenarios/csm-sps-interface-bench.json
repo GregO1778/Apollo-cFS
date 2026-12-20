@@ -1,0 +1,127 @@
+{
+  "dry_mass_kg": 100.0,
+  "dry_inertia_kg_m2": [
+    [
+      10,
+      0,
+      0
+    ],
+    [
+      0,
+      10,
+      0
+    ],
+    [
+      0,
+      0,
+      10
+    ]
+  ],
+  "fuel_inertia_per_kg_m2": [
+    [
+      0.1,
+      0,
+      0
+    ],
+    [
+      0,
+      0.1,
+      0
+    ],
+    [
+      0,
+      0,
+      0.1
+    ]
+  ],
+  "position_m": [
+    1000000.0,
+    0,
+    0
+  ],
+  "velocity_m_s": [
+    0,
+    0,
+    0
+  ],
+  "body_to_inertial": [
+    1,
+    0,
+    0,
+    0
+  ],
+  "body_rate_rad_s": [
+    0,
+    0,
+    0
+  ],
+  "rcs": {
+    "fuel_kg": 10.0,
+    "enabled": true,
+    "jets": [
+      {
+        "name": "test",
+        "channel": 5,
+        "bit": 1,
+        "direction_body": [
+          1,
+          0,
+          0
+        ],
+        "location_body_m": [
+          0,
+          0,
+          0
+        ],
+        "thrust_n": 100.0,
+        "isp_s": 300.0,
+        "time_constant_s": 0.0
+      }
+    ],
+    "provenance": "Synthetic jet fixture"
+  },
+  "mu_m3_s2": 1.0,
+  "radius_m": 1.0,
+  "gravity": null,
+  "computer_control_enabled": true,
+  "provenance": "Synthetic CM-interface fixture, not flight data; synthetic SPS startup interface",
+  "sps": {
+    "fuel_kg": 10.0,
+    "oxidizer_kg": 20.0,
+    "mixture_ratio": 2.0,
+    "thrust_n": 1000.0,
+    "isp_s": 300.0,
+    "rise_s": 0.1,
+    "fall_s": 0.2,
+    "engine_to_body": [
+      1,
+      0,
+      0,
+      0
+    ],
+    "location_body_m": [
+      0,
+      0,
+      0
+    ],
+    "inertia_per_kg_m2": [
+      [
+        0.1,
+        0,
+        0
+      ],
+      [
+        0,
+        0.1,
+        0
+      ],
+      [
+        0,
+        0,
+        0.1
+      ]
+    ],
+    "armed": true,
+    "provenance": "Explicit synthetic SPS fixture; original Artemis channel11 bit13 connection, not flight parameters"
+  }
+}

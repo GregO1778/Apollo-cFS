@@ -1,0 +1,38 @@
+{
+  "title": "LMA790-3-LM LM10 and subsequent nominal landing-radar geometry and raw Doppler compensation",
+  "pdf": "outputs\\apollo-flight-lab\\references\\LM10-and-subsequent-operations-handbook.pdf",
+  "pdf_sha256": "58f51eb2a1c0fe8debc66013af4ae89d9e7a6ca665c74dfb19b43d49281bed95",
+  "source_url": "https://ibiblio.org/apollo/Documents/LMA790-3-LM10-ApolloOperationsHandbookLunarModuleLM10AndSubsequent-Volume1-SubsystemsData-SearchableText.pdf",
+  "pages": [
+    {
+      "pdf_page": 229,
+      "printed": "2.2-21",
+      "finding": "Average raw D1 and D2 Doppler frequencies, then multiply by 15/16 to compensate altimeter Doppler."
+    },
+    {
+      "pdf_page": 234,
+      "printed": "2.2-25",
+      "figure": "2.2-12",
+      "angles_deg": {
+        "theta": 24.55,
+        "xi": 20.38,
+        "lambda_angle": 13.989444444444443,
+        "psi": 14.883333333333333,
+        "gamma": 19.75
+      },
+      "finding": "Relative beam directions and 24 degree descent / zero degree hover tilt."
+    },
+    {
+      "pdf_page": 235,
+      "printed": "2.2-26",
+      "finding": "Altimeter bisects DVS beams 1/2. Nominal DVS and altimeter pattern widths; beam geometry supplies velocity scaling."
+    },
+    {
+      "pdf_page": 247,
+      "printed": "2.2-38",
+      "finding": "Later text uses sum of converter Doppler products. This model receives raw Hz; it therefore follows explicit averaging on page 2.2-21, not an unscaled sum."
+    }
+  ],
+  "interpretation": "Printed nominal carrier frequencies and angles imply a 0.19954% residual in ideal centroid compensation. Retain that residual; do not force exact cancellation or claim measured flight calibration.",
+  "flight_calibration_verified": false
+}

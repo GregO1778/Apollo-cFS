@@ -1,0 +1,394 @@
+{
+  "passed": true,
+  "full_mission_validated": false,
+  "checks": [
+    {
+      "at": 2.0,
+      "computer": "LM",
+      "path": [
+        "state",
+        "pgns_initialization",
+        "reference_matrix_valid"
+      ],
+      "equals": 0,
+      "actual": 0,
+      "passed": true
+    },
+    {
+      "at": 112.0,
+      "computer": "LM",
+      "path": [
+        "state",
+        "pgns_initialization",
+        "reference_matrix_valid"
+      ],
+      "equals": 0,
+      "actual": 0,
+      "passed": true
+    },
+    {
+      "at": 158.0,
+      "computer": "LM",
+      "path": [
+        "state",
+        "pgns_initialization",
+        "reference_matrix_valid"
+      ],
+      "equals": 0,
+      "actual": 0,
+      "passed": true
+    },
+    {
+      "at": 195.3,
+      "computer": "LM",
+      "path": [
+        "state",
+        "pgns_initialization",
+        "reference_matrix_valid"
+      ],
+      "equals": 0,
+      "actual": 0,
+      "passed": true
+    },
+    {
+      "at": 198.6,
+      "computer": "LM",
+      "path": [
+        "state",
+        "pgns_initialization",
+        "reference_matrix_valid"
+      ],
+      "equals": 1,
+      "actual": 1,
+      "passed": true
+    },
+    {
+      "at": 203.7,
+      "computer": "LM",
+      "path": [
+        "state",
+        "pgns_initialization",
+        "reference_matrix_valid"
+      ],
+      "equals": 1,
+      "actual": 1,
+      "passed": true
+    }
+  ],
+  "input_sha256": null,
+  "images": {
+    "LM": {
+      "bin/agc-links.dll": "c3e17a53054ea21a15ef21adc210c511e6f2615d6d21e6d2847bffb3e3353efe",
+      "programs/Luminary210/Luminary210.bin": "416cb5504424b6941614fd974a8c950c6217ae98ae01331ee0c759ab42561c76"
+    },
+    "CM": {
+      "bin/agc-links.dll": "c3e17a53054ea21a15ef21adc210c511e6f2615d6d21e6d2847bffb3e3353efe",
+      "programs/Artemis072/Artemis072.bin": "4f875ead7787e0e2c8119a75d3eade81308a6a6da6310c3bd3c6d73d86e3378a"
+    }
+  },
+  "final_computers": {
+    "LM": {
+      "state": {
+        "cycles": 17382400,
+        "pc": 1,
+        "a": 60482,
+        "l": 1735,
+        "q": 2684,
+        "eb": 512,
+        "fb": 27648,
+        "interrupt": 0,
+        "output_writes": 412675,
+        "relays": [
+          0,
+          2048,
+          4096,
+          6144,
+          8192,
+          10240,
+          12288,
+          14336,
+          16384,
+          18432,
+          20480,
+          23221,
+          24578,
+          0,
+          0,
+          0
+        ],
+        "channel11": 8256,
+        "channel12": 1,
+        "cdu_zero_assertions": 1,
+        "cdu_zero_cycle": 217155,
+        "channel13": 64,
+        "channel30": 7935,
+        "channel33": 32767,
+        "radar": {
+          "requests": 0,
+          "misses": 0,
+          "selection": 0,
+          "word": 0,
+          "ready_mask": 0,
+          "samples": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "sensors": {
+          "pipa": [
+            32767,
+            32767,
+            32767
+          ],
+          "cdu": [
+            0,
+            0,
+            0
+          ]
+        },
+        "dsky": {
+          "program": "00",
+          "verb": "  ",
+          "noun": "  ",
+          "registers": [
+            "      ",
+            "      ",
+            "      "
+          ]
+        },
+        "pgns_initialization": {
+          "reference_matrix_valid": 1,
+          "reference_matrix": [
+            8192,
+            0,
+            32767,
+            28137,
+            0,
+            3498,
+            0,
+            4634,
+            8192,
+            32767,
+            32767,
+            20305,
+            32767,
+            29275,
+            0,
+            12460,
+            8192,
+            32767
+          ],
+          "update_request": 0,
+          "lm_state_vector": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "csm_state_vector": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "flight_alignment_validated": false
+        },
+        "program_name": "Luminary210",
+        "kind": "agc",
+        "seconds": 203.7,
+        "loaded": true,
+        "environment": "Computer bench: spacecraft sensors and vehicle dynamics are not connected"
+      }
+    },
+    "CM": {
+      "state": {
+        "cycles": 17382400,
+        "pc": 1716,
+        "a": 0,
+        "l": 1694,
+        "q": 1694,
+        "eb": 512,
+        "fb": 27648,
+        "interrupt": 0,
+        "output_writes": 439513,
+        "relays": [
+          0,
+          2048,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          22528,
+          24832,
+          0,
+          0,
+          0
+        ],
+        "channel11": 0,
+        "channel12": 0,
+        "cdu_zero_assertions": 0,
+        "cdu_zero_cycle": 0,
+        "channel13": 0,
+        "channel30": 16383,
+        "channel33": 32767,
+        "radar": {
+          "requests": 0,
+          "misses": 0,
+          "selection": 0,
+          "word": 0,
+          "ready_mask": 0,
+          "samples": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "sensors": {
+          "pipa": [
+            0,
+            0,
+            0
+          ],
+          "cdu": [
+            0,
+            0,
+            0
+          ]
+        },
+        "dsky": {
+          "program": "  ",
+          "verb": "  ",
+          "noun": "  ",
+          "registers": [
+            "      ",
+            "      ",
+            "      "
+          ]
+        },
+        "pgns_initialization": {
+          "reference_matrix_valid": 0,
+          "reference_matrix": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "update_request": 0,
+          "lm_state_vector": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "csm_state_vector": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "flight_alignment_validated": false
+        },
+        "program_name": "Artemis072",
+        "kind": "agc",
+        "seconds": 203.7,
+        "loaded": true,
+        "environment": "Computer bench: spacecraft sensors and vehicle dynamics are not connected"
+      }
+    }
+  },
+  "alignment_assessment": {
+    "matrix": [
+      [
+        1.0,
+        -3.4496188163757324e-05,
+        2.606213092803955e-05
+      ],
+      [
+        3.452599048614502e-05,
+        1.0,
+        -9.284913539886475e-05
+      ],
+      [
+        -2.6017427444458008e-05,
+        9.28342342376709e-05,
+        1.0
+      ]
+    ],
+    "max_identity_error": 9.284913539886475e-05,
+    "max_orthogonality_error": 4.150105636924195e-08,
+    "passed": true,
+    "physical_alignment_validated": false,
+    "full_navigation_initialization_validated": false,
+    "scope": "Original P51 from synthetic catalog-consistent sight lines; no REFSMMAT or flag writes"
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "source_file": "references/AS512-flight-evaluation-NASA-TM-X-69534.pdf",
+  "source_sha256": "8e543894efef0d9a3862ded599001d1d9c83b0e5684f85dbe85abd981f2eaa42",
+  "pdf_page": 119,
+  "table": "7-4",
+  "reported_sequenced_ullage_durations_s": [
+    86.7,
+    76.7,
+    80.0
+  ],
+  "initial_load_lbm": [
+    {
+      "module": 1,
+      "oxidizer": 203.8,
+      "fuel": 126.1
+    },
+    {
+      "module": 2,
+      "oxidizer": 203.6,
+      "fuel": 126.1
+    }
+  ],
+  "cutoff_to_end_first_ullage_consumption_lbm": [
+    {
+      "module": 1,
+      "oxidizer": 14.6,
+      "fuel": 11.3
+    },
+    {
+      "module": 2,
+      "oxidizer": 12.5,
+      "fuel": 10.0
+    }
+  ],
+  "second_ullage_interval_consumption_lbm": [
+    {
+      "module": 1,
+      "oxidizer": 12.5,
+      "fuel": 9.5
+    },
+    {
+      "module": 2,
+      "oxidizer": 12.5,
+      "fuel": 9.4
+    }
+  ],
+  "limitations": [
+    "Consumption inferred from helium bottle pressure and temperature; not isolated ullage-engine flow",
+    "Module supplies both attitude and ullage engines",
+    "Thrust/response/mount calibration and uncertainty budgets are not supplied by this table",
+    "Data are not automatically applied to the synthetic acceptance fixture"
+  ]
+}

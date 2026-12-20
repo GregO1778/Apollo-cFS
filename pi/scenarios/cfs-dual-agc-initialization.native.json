@@ -1,0 +1,2785 @@
+{
+  "passed": true,
+  "full_mission_validated": false,
+  "checks": [
+    {
+      "at": 43.9,
+      "computer": "CM",
+      "path": [
+        "state",
+        "pgns_initialization",
+        "reference_matrix",
+        0
+      ],
+      "equals": 0,
+      "actual": 0,
+      "passed": true
+    },
+    {
+      "at": 43.9,
+      "computer": "CM",
+      "path": [
+        "state",
+        "pgns_initialization",
+        "reference_matrix",
+        1
+      ],
+      "equals": 0,
+      "actual": 0,
+      "passed": true
+    },
+    {
+      "at": 43.9,
+      "computer": "CM",
+      "path": [
+        "state",
+        "pgns_initialization",
+        "reference_matrix",
+        2
+      ],
+      "equals": 24575,
+      "actual": 24575,
+      "passed": true
+    },
+    {
+      "at": 43.9,
+      "computer": "CM",
+      "path": [
+        "state",
+        "pgns_initialization",
+        "reference_matrix",
+        3
+      ],
+      "equals": 32767,
+      "actual": 32767,
+      "passed": true
+    },
+    {
+      "at": 43.9,
+      "computer": "CM",
+      "path": [
+        "state",
+        "pgns_initialization",
+        "reference_matrix",
+        4
+      ],
+      "equals": 0,
+      "actual": 0,
+      "passed": true
+    },
+    {
+      "at": 43.9,
+      "computer": "CM",
+      "path": [
+        "state",
+        "pgns_initialization",
+        "reference_matrix",
+        5
+      ],
+      "equals": 0,
+      "actual": 0,
+      "passed": true
+    },
+    {
+      "at": 43.9,
+      "computer": "CM",
+      "path": [
+        "state",
+        "pgns_initialization",
+        "reference_matrix",
+        6
+      ],
+      "equals": 8192,
+      "actual": 8192,
+      "passed": true
+    },
+    {
+      "at": 43.9,
+      "computer": "CM",
+      "path": [
+        "state",
+        "pgns_initialization",
+        "reference_matrix",
+        7
+      ],
+      "equals": 0,
+      "actual": 0,
+      "passed": true
+    },
+    {
+      "at": 43.9,
+      "computer": "CM",
+      "path": [
+        "state",
+        "pgns_initialization",
+        "reference_matrix",
+        8
+      ],
+      "equals": 0,
+      "actual": 0,
+      "passed": true
+    },
+    {
+      "at": 43.9,
+      "computer": "CM",
+      "path": [
+        "state",
+        "pgns_initialization",
+        "reference_matrix",
+        9
+      ],
+      "equals": 0,
+      "actual": 0,
+      "passed": true
+    },
+    {
+      "at": 43.9,
+      "computer": "CM",
+      "path": [
+        "state",
+        "pgns_initialization",
+        "reference_matrix",
+        10
+      ],
+      "equals": 0,
+      "actual": 0,
+      "passed": true
+    },
+    {
+      "at": 43.9,
+      "computer": "CM",
+      "path": [
+        "state",
+        "pgns_initialization",
+        "reference_matrix",
+        11
+      ],
+      "equals": 0,
+      "actual": 0,
+      "passed": true
+    },
+    {
+      "at": 43.9,
+      "computer": "CM",
+      "path": [
+        "state",
+        "pgns_initialization",
+        "reference_matrix",
+        12
+      ],
+      "equals": 0,
+      "actual": 0,
+      "passed": true
+    },
+    {
+      "at": 43.9,
+      "computer": "CM",
+      "path": [
+        "state",
+        "pgns_initialization",
+        "reference_matrix",
+        13
+      ],
+      "equals": 0,
+      "actual": 0,
+      "passed": true
+    },
+    {
+      "at": 43.9,
+      "computer": "CM",
+      "path": [
+        "state",
+        "pgns_initialization",
+        "reference_matrix",
+        14
+      ],
+      "equals": 0,
+      "actual": 0,
+      "passed": true
+    },
+    {
+      "at": 43.9,
+      "computer": "CM",
+      "path": [
+        "state",
+        "pgns_initialization",
+        "reference_matrix",
+        15
+      ],
+      "equals": 0,
+      "actual": 0,
+      "passed": true
+    },
+    {
+      "at": 43.9,
+      "computer": "CM",
+      "path": [
+        "state",
+        "pgns_initialization",
+        "reference_matrix",
+        16
+      ],
+      "equals": 8192,
+      "actual": 8192,
+      "passed": true
+    },
+    {
+      "at": 43.9,
+      "computer": "CM",
+      "path": [
+        "state",
+        "pgns_initialization",
+        "reference_matrix",
+        17
+      ],
+      "equals": 0,
+      "actual": 0,
+      "passed": true
+    },
+    {
+      "at": 43.9,
+      "computer": "CM",
+      "path": [
+        "state",
+        "pgns_initialization",
+        "reference_matrix_valid"
+      ],
+      "equals": 0,
+      "actual": 0,
+      "passed": true
+    },
+    {
+      "at": 43.9,
+      "computer": "LM",
+      "path": [
+        "state",
+        "pgns_initialization",
+        "reference_matrix",
+        0
+      ],
+      "equals": 8192,
+      "actual": 8192,
+      "passed": true
+    },
+    {
+      "at": 43.9,
+      "computer": "LM",
+      "path": [
+        "state",
+        "pgns_initialization",
+        "reference_matrix",
+        1
+      ],
+      "equals": 0,
+      "actual": 0,
+      "passed": true
+    },
+    {
+      "at": 43.9,
+      "computer": "LM",
+      "path": [
+        "state",
+        "pgns_initialization",
+        "reference_matrix",
+        2
+      ],
+      "equals": 0,
+      "actual": 0,
+      "passed": true
+    },
+    {
+      "at": 43.9,
+      "computer": "LM",
+      "path": [
+        "state",
+        "pgns_initialization",
+        "reference_matrix",
+        3
+      ],
+      "equals": 0,
+      "actual": 0,
+      "passed": true
+    },
+    {
+      "at": 43.9,
+      "computer": "LM",
+      "path": [
+        "state",
+        "pgns_initialization",
+        "reference_matrix",
+        4
+      ],
+      "equals": 0,
+      "actual": 0,
+      "passed": true
+    },
+    {
+      "at": 43.9,
+      "computer": "LM",
+      "path": [
+        "state",
+        "pgns_initialization",
+        "reference_matrix",
+        5
+      ],
+      "equals": 0,
+      "actual": 0,
+      "passed": true
+    },
+    {
+      "at": 43.9,
+      "computer": "LM",
+      "path": [
+        "state",
+        "pgns_initialization",
+        "reference_matrix",
+        6
+      ],
+      "equals": 0,
+      "actual": 0,
+      "passed": true
+    },
+    {
+      "at": 43.9,
+      "computer": "LM",
+      "path": [
+        "state",
+        "pgns_initialization",
+        "reference_matrix",
+        7
+      ],
+      "equals": 0,
+      "actual": 0,
+      "passed": true
+    },
+    {
+      "at": 43.9,
+      "computer": "LM",
+      "path": [
+        "state",
+        "pgns_initialization",
+        "reference_matrix",
+        8
+      ],
+      "equals": 8192,
+      "actual": 8192,
+      "passed": true
+    },
+    {
+      "at": 43.9,
+      "computer": "LM",
+      "path": [
+        "state",
+        "pgns_initialization",
+        "reference_matrix",
+        9
+      ],
+      "equals": 0,
+      "actual": 0,
+      "passed": true
+    },
+    {
+      "at": 43.9,
+      "computer": "LM",
+      "path": [
+        "state",
+        "pgns_initialization",
+        "reference_matrix",
+        10
+      ],
+      "equals": 0,
+      "actual": 0,
+      "passed": true
+    },
+    {
+      "at": 43.9,
+      "computer": "LM",
+      "path": [
+        "state",
+        "pgns_initialization",
+        "reference_matrix",
+        11
+      ],
+      "equals": 0,
+      "actual": 0,
+      "passed": true
+    },
+    {
+      "at": 43.9,
+      "computer": "LM",
+      "path": [
+        "state",
+        "pgns_initialization",
+        "reference_matrix",
+        12
+      ],
+      "equals": 0,
+      "actual": 0,
+      "passed": true
+    },
+    {
+      "at": 43.9,
+      "computer": "LM",
+      "path": [
+        "state",
+        "pgns_initialization",
+        "reference_matrix",
+        13
+      ],
+      "equals": 0,
+      "actual": 0,
+      "passed": true
+    },
+    {
+      "at": 43.9,
+      "computer": "LM",
+      "path": [
+        "state",
+        "pgns_initialization",
+        "reference_matrix",
+        14
+      ],
+      "equals": 0,
+      "actual": 0,
+      "passed": true
+    },
+    {
+      "at": 43.9,
+      "computer": "LM",
+      "path": [
+        "state",
+        "pgns_initialization",
+        "reference_matrix",
+        15
+      ],
+      "equals": 0,
+      "actual": 0,
+      "passed": true
+    },
+    {
+      "at": 43.9,
+      "computer": "LM",
+      "path": [
+        "state",
+        "pgns_initialization",
+        "reference_matrix",
+        16
+      ],
+      "equals": 8192,
+      "actual": 8192,
+      "passed": true
+    },
+    {
+      "at": 43.9,
+      "computer": "LM",
+      "path": [
+        "state",
+        "pgns_initialization",
+        "reference_matrix",
+        17
+      ],
+      "equals": 0,
+      "actual": 0,
+      "passed": true
+    },
+    {
+      "at": 43.9,
+      "computer": "LM",
+      "path": [
+        "state",
+        "pgns_initialization",
+        "reference_matrix_valid"
+      ],
+      "equals": 0,
+      "actual": 0,
+      "passed": true
+    },
+    {
+      "at": 77.0,
+      "computer": "CM",
+      "path": [
+        "state",
+        "pgns_initialization",
+        "lm_state_vector",
+        0
+      ],
+      "equals": 213,
+      "actual": 213,
+      "passed": true
+    },
+    {
+      "at": 77.0,
+      "computer": "CM",
+      "path": [
+        "state",
+        "pgns_initialization",
+        "lm_state_vector",
+        1
+      ],
+      "equals": 5008,
+      "actual": 5008,
+      "passed": true
+    },
+    {
+      "at": 77.0,
+      "computer": "CM",
+      "path": [
+        "state",
+        "pgns_initialization",
+        "lm_state_vector",
+        2
+      ],
+      "equals": 0,
+      "actual": 0,
+      "passed": true
+    },
+    {
+      "at": 77.0,
+      "computer": "CM",
+      "path": [
+        "state",
+        "pgns_initialization",
+        "lm_state_vector",
+        3
+      ],
+      "equals": 0,
+      "actual": 0,
+      "passed": true
+    },
+    {
+      "at": 77.0,
+      "computer": "CM",
+      "path": [
+        "state",
+        "pgns_initialization",
+        "lm_state_vector",
+        4
+      ],
+      "equals": 0,
+      "actual": 0,
+      "passed": true
+    },
+    {
+      "at": 77.0,
+      "computer": "CM",
+      "path": [
+        "state",
+        "pgns_initialization",
+        "lm_state_vector",
+        5
+      ],
+      "equals": 0,
+      "actual": 0,
+      "passed": true
+    },
+    {
+      "at": 77.0,
+      "computer": "CM",
+      "path": [
+        "state",
+        "pgns_initialization",
+        "lm_state_vector",
+        6
+      ],
+      "equals": 0,
+      "actual": 0,
+      "passed": true
+    },
+    {
+      "at": 77.0,
+      "computer": "CM",
+      "path": [
+        "state",
+        "pgns_initialization",
+        "lm_state_vector",
+        7
+      ],
+      "equals": 0,
+      "actual": 0,
+      "passed": true
+    },
+    {
+      "at": 77.0,
+      "computer": "CM",
+      "path": [
+        "state",
+        "pgns_initialization",
+        "lm_state_vector",
+        8
+      ],
+      "equals": 24575,
+      "actual": 24575,
+      "passed": true
+    },
+    {
+      "at": 77.0,
+      "computer": "CM",
+      "path": [
+        "state",
+        "pgns_initialization",
+        "lm_state_vector",
+        9
+      ],
+      "equals": 32767,
+      "actual": 32767,
+      "passed": true
+    },
+    {
+      "at": 77.0,
+      "computer": "CM",
+      "path": [
+        "state",
+        "pgns_initialization",
+        "lm_state_vector",
+        10
+      ],
+      "equals": 0,
+      "actual": 0,
+      "passed": true
+    },
+    {
+      "at": 77.0,
+      "computer": "CM",
+      "path": [
+        "state",
+        "pgns_initialization",
+        "lm_state_vector",
+        11
+      ],
+      "equals": 0,
+      "actual": 0,
+      "passed": true
+    },
+    {
+      "at": 77.0,
+      "computer": "CM",
+      "path": [
+        "state",
+        "pgns_initialization",
+        "lm_state_vector",
+        12
+      ],
+      "equals": 0,
+      "actual": 0,
+      "passed": true
+    },
+    {
+      "at": 77.0,
+      "computer": "CM",
+      "path": [
+        "state",
+        "pgns_initialization",
+        "lm_state_vector",
+        13
+      ],
+      "equals": 0,
+      "actual": 0,
+      "passed": true
+    },
+    {
+      "at": 77.0,
+      "computer": "CM",
+      "path": [
+        "state",
+        "pgns_initialization",
+        "update_request"
+      ],
+      "equals": 0,
+      "actual": 0,
+      "passed": true
+    },
+    {
+      "at": 77.0,
+      "computer": "LM",
+      "path": [
+        "state",
+        "pgns_initialization",
+        "lm_state_vector",
+        0
+      ],
+      "equals": 213,
+      "actual": 213,
+      "passed": true
+    },
+    {
+      "at": 77.0,
+      "computer": "LM",
+      "path": [
+        "state",
+        "pgns_initialization",
+        "lm_state_vector",
+        1
+      ],
+      "equals": 5008,
+      "actual": 5008,
+      "passed": true
+    },
+    {
+      "at": 77.0,
+      "computer": "LM",
+      "path": [
+        "state",
+        "pgns_initialization",
+        "lm_state_vector",
+        2
+      ],
+      "equals": 0,
+      "actual": 0,
+      "passed": true
+    },
+    {
+      "at": 77.0,
+      "computer": "LM",
+      "path": [
+        "state",
+        "pgns_initialization",
+        "lm_state_vector",
+        3
+      ],
+      "equals": 0,
+      "actual": 0,
+      "passed": true
+    },
+    {
+      "at": 77.0,
+      "computer": "LM",
+      "path": [
+        "state",
+        "pgns_initialization",
+        "lm_state_vector",
+        4
+      ],
+      "equals": 0,
+      "actual": 0,
+      "passed": true
+    },
+    {
+      "at": 77.0,
+      "computer": "LM",
+      "path": [
+        "state",
+        "pgns_initialization",
+        "lm_state_vector",
+        5
+      ],
+      "equals": 0,
+      "actual": 0,
+      "passed": true
+    },
+    {
+      "at": 77.0,
+      "computer": "LM",
+      "path": [
+        "state",
+        "pgns_initialization",
+        "lm_state_vector",
+        6
+      ],
+      "equals": 0,
+      "actual": 0,
+      "passed": true
+    },
+    {
+      "at": 77.0,
+      "computer": "LM",
+      "path": [
+        "state",
+        "pgns_initialization",
+        "lm_state_vector",
+        7
+      ],
+      "equals": 0,
+      "actual": 0,
+      "passed": true
+    },
+    {
+      "at": 77.0,
+      "computer": "LM",
+      "path": [
+        "state",
+        "pgns_initialization",
+        "lm_state_vector",
+        8
+      ],
+      "equals": 24575,
+      "actual": 24575,
+      "passed": true
+    },
+    {
+      "at": 77.0,
+      "computer": "LM",
+      "path": [
+        "state",
+        "pgns_initialization",
+        "lm_state_vector",
+        9
+      ],
+      "equals": 32767,
+      "actual": 32767,
+      "passed": true
+    },
+    {
+      "at": 77.0,
+      "computer": "LM",
+      "path": [
+        "state",
+        "pgns_initialization",
+        "lm_state_vector",
+        10
+      ],
+      "equals": 0,
+      "actual": 0,
+      "passed": true
+    },
+    {
+      "at": 77.0,
+      "computer": "LM",
+      "path": [
+        "state",
+        "pgns_initialization",
+        "lm_state_vector",
+        11
+      ],
+      "equals": 0,
+      "actual": 0,
+      "passed": true
+    },
+    {
+      "at": 77.0,
+      "computer": "LM",
+      "path": [
+        "state",
+        "pgns_initialization",
+        "lm_state_vector",
+        12
+      ],
+      "equals": 0,
+      "actual": 0,
+      "passed": true
+    },
+    {
+      "at": 77.0,
+      "computer": "LM",
+      "path": [
+        "state",
+        "pgns_initialization",
+        "lm_state_vector",
+        13
+      ],
+      "equals": 0,
+      "actual": 0,
+      "passed": true
+    },
+    {
+      "at": 77.0,
+      "computer": "LM",
+      "path": [
+        "state",
+        "pgns_initialization",
+        "update_request"
+      ],
+      "equals": 0,
+      "actual": 0,
+      "passed": true
+    },
+    {
+      "at": 110.1,
+      "computer": "CM",
+      "path": [
+        "state",
+        "pgns_initialization",
+        "csm_state_vector",
+        0
+      ],
+      "equals": 0,
+      "actual": 0,
+      "passed": true
+    },
+    {
+      "at": 110.1,
+      "computer": "CM",
+      "path": [
+        "state",
+        "pgns_initialization",
+        "csm_state_vector",
+        1
+      ],
+      "equals": 0,
+      "actual": 0,
+      "passed": true
+    },
+    {
+      "at": 110.1,
+      "computer": "CM",
+      "path": [
+        "state",
+        "pgns_initialization",
+        "csm_state_vector",
+        2
+      ],
+      "equals": 225,
+      "actual": 225,
+      "passed": true
+    },
+    {
+      "at": 110.1,
+      "computer": "CM",
+      "path": [
+        "state",
+        "pgns_initialization",
+        "csm_state_vector",
+        3
+      ],
+      "equals": 8400,
+      "actual": 8400,
+      "passed": true
+    },
+    {
+      "at": 110.1,
+      "computer": "CM",
+      "path": [
+        "state",
+        "pgns_initialization",
+        "csm_state_vector",
+        4
+      ],
+      "equals": 0,
+      "actual": 0,
+      "passed": true
+    },
+    {
+      "at": 110.1,
+      "computer": "CM",
+      "path": [
+        "state",
+        "pgns_initialization",
+        "csm_state_vector",
+        5
+      ],
+      "equals": 0,
+      "actual": 0,
+      "passed": true
+    },
+    {
+      "at": 110.1,
+      "computer": "CM",
+      "path": [
+        "state",
+        "pgns_initialization",
+        "csm_state_vector",
+        6
+      ],
+      "equals": 7680,
+      "actual": 7680,
+      "passed": true
+    },
+    {
+      "at": 110.1,
+      "computer": "CM",
+      "path": [
+        "state",
+        "pgns_initialization",
+        "csm_state_vector",
+        7
+      ],
+      "equals": 0,
+      "actual": 0,
+      "passed": true
+    },
+    {
+      "at": 110.1,
+      "computer": "CM",
+      "path": [
+        "state",
+        "pgns_initialization",
+        "csm_state_vector",
+        8
+      ],
+      "equals": 0,
+      "actual": 0,
+      "passed": true
+    },
+    {
+      "at": 110.1,
+      "computer": "CM",
+      "path": [
+        "state",
+        "pgns_initialization",
+        "csm_state_vector",
+        9
+      ],
+      "equals": 0,
+      "actual": 0,
+      "passed": true
+    },
+    {
+      "at": 110.1,
+      "computer": "CM",
+      "path": [
+        "state",
+        "pgns_initialization",
+        "csm_state_vector",
+        10
+      ],
+      "equals": 0,
+      "actual": 0,
+      "passed": true
+    },
+    {
+      "at": 110.1,
+      "computer": "CM",
+      "path": [
+        "state",
+        "pgns_initialization",
+        "csm_state_vector",
+        11
+      ],
+      "equals": 0,
+      "actual": 0,
+      "passed": true
+    },
+    {
+      "at": 110.1,
+      "computer": "CM",
+      "path": [
+        "state",
+        "pgns_initialization",
+        "csm_state_vector",
+        12
+      ],
+      "equals": 0,
+      "actual": 0,
+      "passed": true
+    },
+    {
+      "at": 110.1,
+      "computer": "CM",
+      "path": [
+        "state",
+        "pgns_initialization",
+        "csm_state_vector",
+        13
+      ],
+      "equals": 0,
+      "actual": 0,
+      "passed": true
+    },
+    {
+      "at": 110.1,
+      "computer": "CM",
+      "path": [
+        "state",
+        "pgns_initialization",
+        "update_request"
+      ],
+      "equals": 0,
+      "actual": 0,
+      "passed": true
+    },
+    {
+      "at": 110.1,
+      "computer": "CM",
+      "path": [
+        "state",
+        "pgns_initialization",
+        "reference_matrix",
+        0
+      ],
+      "equals": 0,
+      "actual": 0,
+      "passed": true
+    },
+    {
+      "at": 110.1,
+      "computer": "CM",
+      "path": [
+        "state",
+        "pgns_initialization",
+        "reference_matrix",
+        1
+      ],
+      "equals": 0,
+      "actual": 0,
+      "passed": true
+    },
+    {
+      "at": 110.1,
+      "computer": "CM",
+      "path": [
+        "state",
+        "pgns_initialization",
+        "reference_matrix",
+        2
+      ],
+      "equals": 24575,
+      "actual": 24575,
+      "passed": true
+    },
+    {
+      "at": 110.1,
+      "computer": "CM",
+      "path": [
+        "state",
+        "pgns_initialization",
+        "reference_matrix",
+        3
+      ],
+      "equals": 32767,
+      "actual": 32767,
+      "passed": true
+    },
+    {
+      "at": 110.1,
+      "computer": "CM",
+      "path": [
+        "state",
+        "pgns_initialization",
+        "reference_matrix",
+        4
+      ],
+      "equals": 0,
+      "actual": 0,
+      "passed": true
+    },
+    {
+      "at": 110.1,
+      "computer": "CM",
+      "path": [
+        "state",
+        "pgns_initialization",
+        "reference_matrix",
+        5
+      ],
+      "equals": 0,
+      "actual": 0,
+      "passed": true
+    },
+    {
+      "at": 110.1,
+      "computer": "CM",
+      "path": [
+        "state",
+        "pgns_initialization",
+        "reference_matrix",
+        6
+      ],
+      "equals": 8192,
+      "actual": 8192,
+      "passed": true
+    },
+    {
+      "at": 110.1,
+      "computer": "CM",
+      "path": [
+        "state",
+        "pgns_initialization",
+        "reference_matrix",
+        7
+      ],
+      "equals": 0,
+      "actual": 0,
+      "passed": true
+    },
+    {
+      "at": 110.1,
+      "computer": "CM",
+      "path": [
+        "state",
+        "pgns_initialization",
+        "reference_matrix",
+        8
+      ],
+      "equals": 0,
+      "actual": 0,
+      "passed": true
+    },
+    {
+      "at": 110.1,
+      "computer": "CM",
+      "path": [
+        "state",
+        "pgns_initialization",
+        "reference_matrix",
+        9
+      ],
+      "equals": 0,
+      "actual": 0,
+      "passed": true
+    },
+    {
+      "at": 110.1,
+      "computer": "CM",
+      "path": [
+        "state",
+        "pgns_initialization",
+        "reference_matrix",
+        10
+      ],
+      "equals": 0,
+      "actual": 0,
+      "passed": true
+    },
+    {
+      "at": 110.1,
+      "computer": "CM",
+      "path": [
+        "state",
+        "pgns_initialization",
+        "reference_matrix",
+        11
+      ],
+      "equals": 0,
+      "actual": 0,
+      "passed": true
+    },
+    {
+      "at": 110.1,
+      "computer": "CM",
+      "path": [
+        "state",
+        "pgns_initialization",
+        "reference_matrix",
+        12
+      ],
+      "equals": 0,
+      "actual": 0,
+      "passed": true
+    },
+    {
+      "at": 110.1,
+      "computer": "CM",
+      "path": [
+        "state",
+        "pgns_initialization",
+        "reference_matrix",
+        13
+      ],
+      "equals": 0,
+      "actual": 0,
+      "passed": true
+    },
+    {
+      "at": 110.1,
+      "computer": "CM",
+      "path": [
+        "state",
+        "pgns_initialization",
+        "reference_matrix",
+        14
+      ],
+      "equals": 0,
+      "actual": 0,
+      "passed": true
+    },
+    {
+      "at": 110.1,
+      "computer": "CM",
+      "path": [
+        "state",
+        "pgns_initialization",
+        "reference_matrix",
+        15
+      ],
+      "equals": 0,
+      "actual": 0,
+      "passed": true
+    },
+    {
+      "at": 110.1,
+      "computer": "CM",
+      "path": [
+        "state",
+        "pgns_initialization",
+        "reference_matrix",
+        16
+      ],
+      "equals": 8192,
+      "actual": 8192,
+      "passed": true
+    },
+    {
+      "at": 110.1,
+      "computer": "CM",
+      "path": [
+        "state",
+        "pgns_initialization",
+        "reference_matrix",
+        17
+      ],
+      "equals": 0,
+      "actual": 0,
+      "passed": true
+    },
+    {
+      "at": 110.1,
+      "computer": "CM",
+      "path": [
+        "state",
+        "pgns_initialization",
+        "lm_state_vector",
+        0
+      ],
+      "equals": 213,
+      "actual": 213,
+      "passed": true
+    },
+    {
+      "at": 110.1,
+      "computer": "CM",
+      "path": [
+        "state",
+        "pgns_initialization",
+        "lm_state_vector",
+        1
+      ],
+      "equals": 5008,
+      "actual": 5008,
+      "passed": true
+    },
+    {
+      "at": 110.1,
+      "computer": "CM",
+      "path": [
+        "state",
+        "pgns_initialization",
+        "lm_state_vector",
+        2
+      ],
+      "equals": 0,
+      "actual": 0,
+      "passed": true
+    },
+    {
+      "at": 110.1,
+      "computer": "CM",
+      "path": [
+        "state",
+        "pgns_initialization",
+        "lm_state_vector",
+        3
+      ],
+      "equals": 0,
+      "actual": 0,
+      "passed": true
+    },
+    {
+      "at": 110.1,
+      "computer": "CM",
+      "path": [
+        "state",
+        "pgns_initialization",
+        "lm_state_vector",
+        4
+      ],
+      "equals": 0,
+      "actual": 0,
+      "passed": true
+    },
+    {
+      "at": 110.1,
+      "computer": "CM",
+      "path": [
+        "state",
+        "pgns_initialization",
+        "lm_state_vector",
+        5
+      ],
+      "equals": 0,
+      "actual": 0,
+      "passed": true
+    },
+    {
+      "at": 110.1,
+      "computer": "CM",
+      "path": [
+        "state",
+        "pgns_initialization",
+        "lm_state_vector",
+        6
+      ],
+      "equals": 0,
+      "actual": 0,
+      "passed": true
+    },
+    {
+      "at": 110.1,
+      "computer": "CM",
+      "path": [
+        "state",
+        "pgns_initialization",
+        "lm_state_vector",
+        7
+      ],
+      "equals": 0,
+      "actual": 0,
+      "passed": true
+    },
+    {
+      "at": 110.1,
+      "computer": "CM",
+      "path": [
+        "state",
+        "pgns_initialization",
+        "lm_state_vector",
+        8
+      ],
+      "equals": 24575,
+      "actual": 24575,
+      "passed": true
+    },
+    {
+      "at": 110.1,
+      "computer": "CM",
+      "path": [
+        "state",
+        "pgns_initialization",
+        "lm_state_vector",
+        9
+      ],
+      "equals": 32767,
+      "actual": 32767,
+      "passed": true
+    },
+    {
+      "at": 110.1,
+      "computer": "CM",
+      "path": [
+        "state",
+        "pgns_initialization",
+        "lm_state_vector",
+        10
+      ],
+      "equals": 0,
+      "actual": 0,
+      "passed": true
+    },
+    {
+      "at": 110.1,
+      "computer": "CM",
+      "path": [
+        "state",
+        "pgns_initialization",
+        "lm_state_vector",
+        11
+      ],
+      "equals": 0,
+      "actual": 0,
+      "passed": true
+    },
+    {
+      "at": 110.1,
+      "computer": "CM",
+      "path": [
+        "state",
+        "pgns_initialization",
+        "lm_state_vector",
+        12
+      ],
+      "equals": 0,
+      "actual": 0,
+      "passed": true
+    },
+    {
+      "at": 110.1,
+      "computer": "CM",
+      "path": [
+        "state",
+        "pgns_initialization",
+        "lm_state_vector",
+        13
+      ],
+      "equals": 0,
+      "actual": 0,
+      "passed": true
+    },
+    {
+      "at": 110.1,
+      "computer": "CM",
+      "path": [
+        "state",
+        "pgns_initialization",
+        "csm_state_vector",
+        0
+      ],
+      "equals": 0,
+      "actual": 0,
+      "passed": true
+    },
+    {
+      "at": 110.1,
+      "computer": "CM",
+      "path": [
+        "state",
+        "pgns_initialization",
+        "csm_state_vector",
+        1
+      ],
+      "equals": 0,
+      "actual": 0,
+      "passed": true
+    },
+    {
+      "at": 110.1,
+      "computer": "CM",
+      "path": [
+        "state",
+        "pgns_initialization",
+        "csm_state_vector",
+        2
+      ],
+      "equals": 225,
+      "actual": 225,
+      "passed": true
+    },
+    {
+      "at": 110.1,
+      "computer": "CM",
+      "path": [
+        "state",
+        "pgns_initialization",
+        "csm_state_vector",
+        3
+      ],
+      "equals": 8400,
+      "actual": 8400,
+      "passed": true
+    },
+    {
+      "at": 110.1,
+      "computer": "CM",
+      "path": [
+        "state",
+        "pgns_initialization",
+        "csm_state_vector",
+        4
+      ],
+      "equals": 0,
+      "actual": 0,
+      "passed": true
+    },
+    {
+      "at": 110.1,
+      "computer": "CM",
+      "path": [
+        "state",
+        "pgns_initialization",
+        "csm_state_vector",
+        5
+      ],
+      "equals": 0,
+      "actual": 0,
+      "passed": true
+    },
+    {
+      "at": 110.1,
+      "computer": "CM",
+      "path": [
+        "state",
+        "pgns_initialization",
+        "csm_state_vector",
+        6
+      ],
+      "equals": 7680,
+      "actual": 7680,
+      "passed": true
+    },
+    {
+      "at": 110.1,
+      "computer": "CM",
+      "path": [
+        "state",
+        "pgns_initialization",
+        "csm_state_vector",
+        7
+      ],
+      "equals": 0,
+      "actual": 0,
+      "passed": true
+    },
+    {
+      "at": 110.1,
+      "computer": "CM",
+      "path": [
+        "state",
+        "pgns_initialization",
+        "csm_state_vector",
+        8
+      ],
+      "equals": 0,
+      "actual": 0,
+      "passed": true
+    },
+    {
+      "at": 110.1,
+      "computer": "CM",
+      "path": [
+        "state",
+        "pgns_initialization",
+        "csm_state_vector",
+        9
+      ],
+      "equals": 0,
+      "actual": 0,
+      "passed": true
+    },
+    {
+      "at": 110.1,
+      "computer": "CM",
+      "path": [
+        "state",
+        "pgns_initialization",
+        "csm_state_vector",
+        10
+      ],
+      "equals": 0,
+      "actual": 0,
+      "passed": true
+    },
+    {
+      "at": 110.1,
+      "computer": "CM",
+      "path": [
+        "state",
+        "pgns_initialization",
+        "csm_state_vector",
+        11
+      ],
+      "equals": 0,
+      "actual": 0,
+      "passed": true
+    },
+    {
+      "at": 110.1,
+      "computer": "CM",
+      "path": [
+        "state",
+        "pgns_initialization",
+        "csm_state_vector",
+        12
+      ],
+      "equals": 0,
+      "actual": 0,
+      "passed": true
+    },
+    {
+      "at": 110.1,
+      "computer": "CM",
+      "path": [
+        "state",
+        "pgns_initialization",
+        "csm_state_vector",
+        13
+      ],
+      "equals": 0,
+      "actual": 0,
+      "passed": true
+    },
+    {
+      "at": 110.1,
+      "computer": "CM",
+      "path": [
+        "state",
+        "pgns_initialization",
+        "reference_matrix_valid"
+      ],
+      "equals": 0,
+      "actual": 0,
+      "passed": true
+    },
+    {
+      "at": 110.1,
+      "computer": "LM",
+      "path": [
+        "state",
+        "pgns_initialization",
+        "csm_state_vector",
+        0
+      ],
+      "equals": 0,
+      "actual": 0,
+      "passed": true
+    },
+    {
+      "at": 110.1,
+      "computer": "LM",
+      "path": [
+        "state",
+        "pgns_initialization",
+        "csm_state_vector",
+        1
+      ],
+      "equals": 0,
+      "actual": 0,
+      "passed": true
+    },
+    {
+      "at": 110.1,
+      "computer": "LM",
+      "path": [
+        "state",
+        "pgns_initialization",
+        "csm_state_vector",
+        2
+      ],
+      "equals": 225,
+      "actual": 225,
+      "passed": true
+    },
+    {
+      "at": 110.1,
+      "computer": "LM",
+      "path": [
+        "state",
+        "pgns_initialization",
+        "csm_state_vector",
+        3
+      ],
+      "equals": 8400,
+      "actual": 8400,
+      "passed": true
+    },
+    {
+      "at": 110.1,
+      "computer": "LM",
+      "path": [
+        "state",
+        "pgns_initialization",
+        "csm_state_vector",
+        4
+      ],
+      "equals": 0,
+      "actual": 0,
+      "passed": true
+    },
+    {
+      "at": 110.1,
+      "computer": "LM",
+      "path": [
+        "state",
+        "pgns_initialization",
+        "csm_state_vector",
+        5
+      ],
+      "equals": 0,
+      "actual": 0,
+      "passed": true
+    },
+    {
+      "at": 110.1,
+      "computer": "LM",
+      "path": [
+        "state",
+        "pgns_initialization",
+        "csm_state_vector",
+        6
+      ],
+      "equals": 7680,
+      "actual": 7680,
+      "passed": true
+    },
+    {
+      "at": 110.1,
+      "computer": "LM",
+      "path": [
+        "state",
+        "pgns_initialization",
+        "csm_state_vector",
+        7
+      ],
+      "equals": 0,
+      "actual": 0,
+      "passed": true
+    },
+    {
+      "at": 110.1,
+      "computer": "LM",
+      "path": [
+        "state",
+        "pgns_initialization",
+        "csm_state_vector",
+        8
+      ],
+      "equals": 0,
+      "actual": 0,
+      "passed": true
+    },
+    {
+      "at": 110.1,
+      "computer": "LM",
+      "path": [
+        "state",
+        "pgns_initialization",
+        "csm_state_vector",
+        9
+      ],
+      "equals": 0,
+      "actual": 0,
+      "passed": true
+    },
+    {
+      "at": 110.1,
+      "computer": "LM",
+      "path": [
+        "state",
+        "pgns_initialization",
+        "csm_state_vector",
+        10
+      ],
+      "equals": 0,
+      "actual": 0,
+      "passed": true
+    },
+    {
+      "at": 110.1,
+      "computer": "LM",
+      "path": [
+        "state",
+        "pgns_initialization",
+        "csm_state_vector",
+        11
+      ],
+      "equals": 0,
+      "actual": 0,
+      "passed": true
+    },
+    {
+      "at": 110.1,
+      "computer": "LM",
+      "path": [
+        "state",
+        "pgns_initialization",
+        "csm_state_vector",
+        12
+      ],
+      "equals": 0,
+      "actual": 0,
+      "passed": true
+    },
+    {
+      "at": 110.1,
+      "computer": "LM",
+      "path": [
+        "state",
+        "pgns_initialization",
+        "csm_state_vector",
+        13
+      ],
+      "equals": 0,
+      "actual": 0,
+      "passed": true
+    },
+    {
+      "at": 110.1,
+      "computer": "LM",
+      "path": [
+        "state",
+        "pgns_initialization",
+        "update_request"
+      ],
+      "equals": 0,
+      "actual": 0,
+      "passed": true
+    },
+    {
+      "at": 110.1,
+      "computer": "LM",
+      "path": [
+        "state",
+        "pgns_initialization",
+        "reference_matrix",
+        0
+      ],
+      "equals": 8192,
+      "actual": 8192,
+      "passed": true
+    },
+    {
+      "at": 110.1,
+      "computer": "LM",
+      "path": [
+        "state",
+        "pgns_initialization",
+        "reference_matrix",
+        1
+      ],
+      "equals": 0,
+      "actual": 0,
+      "passed": true
+    },
+    {
+      "at": 110.1,
+      "computer": "LM",
+      "path": [
+        "state",
+        "pgns_initialization",
+        "reference_matrix",
+        2
+      ],
+      "equals": 0,
+      "actual": 0,
+      "passed": true
+    },
+    {
+      "at": 110.1,
+      "computer": "LM",
+      "path": [
+        "state",
+        "pgns_initialization",
+        "reference_matrix",
+        3
+      ],
+      "equals": 0,
+      "actual": 0,
+      "passed": true
+    },
+    {
+      "at": 110.1,
+      "computer": "LM",
+      "path": [
+        "state",
+        "pgns_initialization",
+        "reference_matrix",
+        4
+      ],
+      "equals": 0,
+      "actual": 0,
+      "passed": true
+    },
+    {
+      "at": 110.1,
+      "computer": "LM",
+      "path": [
+        "state",
+        "pgns_initialization",
+        "reference_matrix",
+        5
+      ],
+      "equals": 0,
+      "actual": 0,
+      "passed": true
+    },
+    {
+      "at": 110.1,
+      "computer": "LM",
+      "path": [
+        "state",
+        "pgns_initialization",
+        "reference_matrix",
+        6
+      ],
+      "equals": 0,
+      "actual": 0,
+      "passed": true
+    },
+    {
+      "at": 110.1,
+      "computer": "LM",
+      "path": [
+        "state",
+        "pgns_initialization",
+        "reference_matrix",
+        7
+      ],
+      "equals": 0,
+      "actual": 0,
+      "passed": true
+    },
+    {
+      "at": 110.1,
+      "computer": "LM",
+      "path": [
+        "state",
+        "pgns_initialization",
+        "reference_matrix",
+        8
+      ],
+      "equals": 8192,
+      "actual": 8192,
+      "passed": true
+    },
+    {
+      "at": 110.1,
+      "computer": "LM",
+      "path": [
+        "state",
+        "pgns_initialization",
+        "reference_matrix",
+        9
+      ],
+      "equals": 0,
+      "actual": 0,
+      "passed": true
+    },
+    {
+      "at": 110.1,
+      "computer": "LM",
+      "path": [
+        "state",
+        "pgns_initialization",
+        "reference_matrix",
+        10
+      ],
+      "equals": 0,
+      "actual": 0,
+      "passed": true
+    },
+    {
+      "at": 110.1,
+      "computer": "LM",
+      "path": [
+        "state",
+        "pgns_initialization",
+        "reference_matrix",
+        11
+      ],
+      "equals": 0,
+      "actual": 0,
+      "passed": true
+    },
+    {
+      "at": 110.1,
+      "computer": "LM",
+      "path": [
+        "state",
+        "pgns_initialization",
+        "reference_matrix",
+        12
+      ],
+      "equals": 0,
+      "actual": 0,
+      "passed": true
+    },
+    {
+      "at": 110.1,
+      "computer": "LM",
+      "path": [
+        "state",
+        "pgns_initialization",
+        "reference_matrix",
+        13
+      ],
+      "equals": 0,
+      "actual": 0,
+      "passed": true
+    },
+    {
+      "at": 110.1,
+      "computer": "LM",
+      "path": [
+        "state",
+        "pgns_initialization",
+        "reference_matrix",
+        14
+      ],
+      "equals": 0,
+      "actual": 0,
+      "passed": true
+    },
+    {
+      "at": 110.1,
+      "computer": "LM",
+      "path": [
+        "state",
+        "pgns_initialization",
+        "reference_matrix",
+        15
+      ],
+      "equals": 0,
+      "actual": 0,
+      "passed": true
+    },
+    {
+      "at": 110.1,
+      "computer": "LM",
+      "path": [
+        "state",
+        "pgns_initialization",
+        "reference_matrix",
+        16
+      ],
+      "equals": 8192,
+      "actual": 8192,
+      "passed": true
+    },
+    {
+      "at": 110.1,
+      "computer": "LM",
+      "path": [
+        "state",
+        "pgns_initialization",
+        "reference_matrix",
+        17
+      ],
+      "equals": 0,
+      "actual": 0,
+      "passed": true
+    },
+    {
+      "at": 110.1,
+      "computer": "LM",
+      "path": [
+        "state",
+        "pgns_initialization",
+        "lm_state_vector",
+        0
+      ],
+      "equals": 213,
+      "actual": 213,
+      "passed": true
+    },
+    {
+      "at": 110.1,
+      "computer": "LM",
+      "path": [
+        "state",
+        "pgns_initialization",
+        "lm_state_vector",
+        1
+      ],
+      "equals": 5008,
+      "actual": 5008,
+      "passed": true
+    },
+    {
+      "at": 110.1,
+      "computer": "LM",
+      "path": [
+        "state",
+        "pgns_initialization",
+        "lm_state_vector",
+        2
+      ],
+      "equals": 0,
+      "actual": 0,
+      "passed": true
+    },
+    {
+      "at": 110.1,
+      "computer": "LM",
+      "path": [
+        "state",
+        "pgns_initialization",
+        "lm_state_vector",
+        3
+      ],
+      "equals": 0,
+      "actual": 0,
+      "passed": true
+    },
+    {
+      "at": 110.1,
+      "computer": "LM",
+      "path": [
+        "state",
+        "pgns_initialization",
+        "lm_state_vector",
+        4
+      ],
+      "equals": 0,
+      "actual": 0,
+      "passed": true
+    },
+    {
+      "at": 110.1,
+      "computer": "LM",
+      "path": [
+        "state",
+        "pgns_initialization",
+        "lm_state_vector",
+        5
+      ],
+      "equals": 0,
+      "actual": 0,
+      "passed": true
+    },
+    {
+      "at": 110.1,
+      "computer": "LM",
+      "path": [
+        "state",
+        "pgns_initialization",
+        "lm_state_vector",
+        6
+      ],
+      "equals": 0,
+      "actual": 0,
+      "passed": true
+    },
+    {
+      "at": 110.1,
+      "computer": "LM",
+      "path": [
+        "state",
+        "pgns_initialization",
+        "lm_state_vector",
+        7
+      ],
+      "equals": 0,
+      "actual": 0,
+      "passed": true
+    },
+    {
+      "at": 110.1,
+      "computer": "LM",
+      "path": [
+        "state",
+        "pgns_initialization",
+        "lm_state_vector",
+        8
+      ],
+      "equals": 24575,
+      "actual": 24575,
+      "passed": true
+    },
+    {
+      "at": 110.1,
+      "computer": "LM",
+      "path": [
+        "state",
+        "pgns_initialization",
+        "lm_state_vector",
+        9
+      ],
+      "equals": 32767,
+      "actual": 32767,
+      "passed": true
+    },
+    {
+      "at": 110.1,
+      "computer": "LM",
+      "path": [
+        "state",
+        "pgns_initialization",
+        "lm_state_vector",
+        10
+      ],
+      "equals": 0,
+      "actual": 0,
+      "passed": true
+    },
+    {
+      "at": 110.1,
+      "computer": "LM",
+      "path": [
+        "state",
+        "pgns_initialization",
+        "lm_state_vector",
+        11
+      ],
+      "equals": 0,
+      "actual": 0,
+      "passed": true
+    },
+    {
+      "at": 110.1,
+      "computer": "LM",
+      "path": [
+        "state",
+        "pgns_initialization",
+        "lm_state_vector",
+        12
+      ],
+      "equals": 0,
+      "actual": 0,
+      "passed": true
+    },
+    {
+      "at": 110.1,
+      "computer": "LM",
+      "path": [
+        "state",
+        "pgns_initialization",
+        "lm_state_vector",
+        13
+      ],
+      "equals": 0,
+      "actual": 0,
+      "passed": true
+    },
+    {
+      "at": 110.1,
+      "computer": "LM",
+      "path": [
+        "state",
+        "pgns_initialization",
+        "csm_state_vector",
+        0
+      ],
+      "equals": 0,
+      "actual": 0,
+      "passed": true
+    },
+    {
+      "at": 110.1,
+      "computer": "LM",
+      "path": [
+        "state",
+        "pgns_initialization",
+        "csm_state_vector",
+        1
+      ],
+      "equals": 0,
+      "actual": 0,
+      "passed": true
+    },
+    {
+      "at": 110.1,
+      "computer": "LM",
+      "path": [
+        "state",
+        "pgns_initialization",
+        "csm_state_vector",
+        2
+      ],
+      "equals": 225,
+      "actual": 225,
+      "passed": true
+    },
+    {
+      "at": 110.1,
+      "computer": "LM",
+      "path": [
+        "state",
+        "pgns_initialization",
+        "csm_state_vector",
+        3
+      ],
+      "equals": 8400,
+      "actual": 8400,
+      "passed": true
+    },
+    {
+      "at": 110.1,
+      "computer": "LM",
+      "path": [
+        "state",
+        "pgns_initialization",
+        "csm_state_vector",
+        4
+      ],
+      "equals": 0,
+      "actual": 0,
+      "passed": true
+    },
+    {
+      "at": 110.1,
+      "computer": "LM",
+      "path": [
+        "state",
+        "pgns_initialization",
+        "csm_state_vector",
+        5
+      ],
+      "equals": 0,
+      "actual": 0,
+      "passed": true
+    },
+    {
+      "at": 110.1,
+      "computer": "LM",
+      "path": [
+        "state",
+        "pgns_initialization",
+        "csm_state_vector",
+        6
+      ],
+      "equals": 7680,
+      "actual": 7680,
+      "passed": true
+    },
+    {
+      "at": 110.1,
+      "computer": "LM",
+      "path": [
+        "state",
+        "pgns_initialization",
+        "csm_state_vector",
+        7
+      ],
+      "equals": 0,
+      "actual": 0,
+      "passed": true
+    },
+    {
+      "at": 110.1,
+      "computer": "LM",
+      "path": [
+        "state",
+        "pgns_initialization",
+        "csm_state_vector",
+        8
+      ],
+      "equals": 0,
+      "actual": 0,
+      "passed": true
+    },
+    {
+      "at": 110.1,
+      "computer": "LM",
+      "path": [
+        "state",
+        "pgns_initialization",
+        "csm_state_vector",
+        9
+      ],
+      "equals": 0,
+      "actual": 0,
+      "passed": true
+    },
+    {
+      "at": 110.1,
+      "computer": "LM",
+      "path": [
+        "state",
+        "pgns_initialization",
+        "csm_state_vector",
+        10
+      ],
+      "equals": 0,
+      "actual": 0,
+      "passed": true
+    },
+    {
+      "at": 110.1,
+      "computer": "LM",
+      "path": [
+        "state",
+        "pgns_initialization",
+        "csm_state_vector",
+        11
+      ],
+      "equals": 0,
+      "actual": 0,
+      "passed": true
+    },
+    {
+      "at": 110.1,
+      "computer": "LM",
+      "path": [
+        "state",
+        "pgns_initialization",
+        "csm_state_vector",
+        12
+      ],
+      "equals": 0,
+      "actual": 0,
+      "passed": true
+    },
+    {
+      "at": 110.1,
+      "computer": "LM",
+      "path": [
+        "state",
+        "pgns_initialization",
+        "csm_state_vector",
+        13
+      ],
+      "equals": 0,
+      "actual": 0,
+      "passed": true
+    },
+    {
+      "at": 110.1,
+      "computer": "LM",
+      "path": [
+        "state",
+        "pgns_initialization",
+        "reference_matrix_valid"
+      ],
+      "equals": 0,
+      "actual": 0,
+      "passed": true
+    }
+  ],
+  "input_sha256": "227b79110934e53e39c319987ce539d3f2cd845f3d2c09e4c8b24356bc425ccf",
+  "images": {
+    "LM": {
+      "bin/agc-links.dll": "e0ce5061478fefe2a74b9697e723ec9b36fccd4b2b6cf0f93160b0ba09336187",
+      "programs/Luminary210/Luminary210.bin": "416cb5504424b6941614fd974a8c950c6217ae98ae01331ee0c759ab42561c76"
+    },
+    "CM": {
+      "bin/agc-links.dll": "e0ce5061478fefe2a74b9697e723ec9b36fccd4b2b6cf0f93160b0ba09336187",
+      "programs/Artemis072/Artemis072.bin": "4f875ead7787e0e2c8119a75d3eade81308a6a6da6310c3bd3c6d73d86e3378a"
+    }
+  },
+  "final_computers": {
+    "LM": {
+      "state": {
+        "cycles": 9395200,
+        "pc": 1866,
+        "a": 1026,
+        "l": 0,
+        "q": 1884,
+        "eb": 0,
+        "fb": 5120,
+        "interrupt": 1,
+        "output_writes": 217358,
+        "relays": [
+          0,
+          2048,
+          4096,
+          6144,
+          8192,
+          10240,
+          12288,
+          14336,
+          16384,
+          18432,
+          20480,
+          23221,
+          24578,
+          0,
+          0,
+          0
+        ],
+        "channel11": 8256,
+        "channel12": 1,
+        "cdu_zero_assertions": 0,
+        "cdu_zero_cycle": 0,
+        "channel13": 64,
+        "channel30": 16383,
+        "channel33": 32767,
+        "radar": {
+          "requests": 0,
+          "misses": 0,
+          "selection": 0,
+          "word": 0,
+          "ready_mask": 0,
+          "samples": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "sensors": {
+          "pipa": [
+            0,
+            0,
+            0
+          ],
+          "cdu": [
+            0,
+            0,
+            0
+          ]
+        },
+        "dsky": {
+          "program": "00",
+          "verb": "  ",
+          "noun": "  ",
+          "registers": [
+            "      ",
+            "      ",
+            "      "
+          ]
+        },
+        "pgns_initialization": {
+          "reference_matrix_valid": 0,
+          "reference_matrix": [
+            8192,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            8192,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            8192,
+            0
+          ],
+          "update_request": 0,
+          "lm_state_vector": [
+            213,
+            5008,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            24575,
+            32767,
+            0,
+            0,
+            0,
+            0
+          ],
+          "csm_state_vector": [
+            0,
+            0,
+            225,
+            8400,
+            0,
+            0,
+            7680,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "flight_alignment_validated": false
+        },
+        "program_name": "Luminary210",
+        "kind": "agc",
+        "seconds": 110.1,
+        "loaded": true,
+        "environment": "Computer bench: spacecraft sensors and vehicle dynamics are not connected"
+      }
+    },
+    "CM": {
+      "state": {
+        "cycles": 9395200,
+        "pc": 2481,
+        "a": 1663,
+        "l": 1694,
+        "q": 0,
+        "eb": 512,
+        "fb": 1024,
+        "interrupt": 0,
+        "output_writes": 227891,
+        "relays": [
+          0,
+          2048,
+          4096,
+          6144,
+          8192,
+          10240,
+          12288,
+          14336,
+          16384,
+          18432,
+          20480,
+          23221,
+          24576,
+          0,
+          0,
+          0
+        ],
+        "channel11": 64,
+        "channel12": 0,
+        "cdu_zero_assertions": 0,
+        "cdu_zero_cycle": 0,
+        "channel13": 64,
+        "channel30": 16383,
+        "channel33": 32767,
+        "radar": {
+          "requests": 0,
+          "misses": 0,
+          "selection": 0,
+          "word": 0,
+          "ready_mask": 0,
+          "samples": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "sensors": {
+          "pipa": [
+            0,
+            0,
+            0
+          ],
+          "cdu": [
+            0,
+            0,
+            0
+          ]
+        },
+        "dsky": {
+          "program": "00",
+          "verb": "  ",
+          "noun": "  ",
+          "registers": [
+            "      ",
+            "      ",
+            "      "
+          ]
+        },
+        "pgns_initialization": {
+          "reference_matrix_valid": 0,
+          "reference_matrix": [
+            0,
+            0,
+            24575,
+            32767,
+            0,
+            0,
+            8192,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            8192,
+            0
+          ],
+          "update_request": 0,
+          "lm_state_vector": [
+            213,
+            5008,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            24575,
+            32767,
+            0,
+            0,
+            0,
+            0
+          ],
+          "csm_state_vector": [
+            0,
+            0,
+            225,
+            8400,
+            0,
+            0,
+            7680,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "flight_alignment_validated": false
+        },
+        "program_name": "Artemis072",
+        "kind": "agc",
+        "seconds": 110.1,
+        "loaded": true,
+        "environment": "Computer bench: spacecraft sensors and vehicle dynamics are not connected"
+      }
+    }
+  }
+}

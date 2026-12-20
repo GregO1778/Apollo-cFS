@@ -1,0 +1,654 @@
+{
+  "schema_version": 1,
+  "source": {
+    "file": "references/Apollo17-mission-report.pdf",
+    "sha256": "198678144d0a2cf6ef31a8e02d0935e3f4d52b1d6dea26de120df810687e4872",
+    "report": "JSC-07904",
+    "pdf_pages": [
+      17,
+      22,
+      23
+    ],
+    "tables": [
+      "3-III",
+      "3-IV"
+    ],
+    "review": "Visual transcription of rendered page 22, definitions visually reviewed on page 23"
+  },
+  "epoch": "range seconds, without mission time update",
+  "states": [
+    {
+      "id": "tli_cutoff",
+      "reference_body": "Earth",
+      "printed_time": "03:18:28",
+      "range_seconds": "11908",
+      "original": {
+        "altitude_nmi": "162.4",
+        "speed_ft_s": "35589.6",
+        "flight_path_deg": "6.947",
+        "heading_deg_east_of_north": "118.040"
+      },
+      "si": {
+        "altitude_m": "300764.8",
+        "speed_m_s": "10847.71008"
+      },
+      "altitude_reference": "Earth reference-radius definition in table 3-IV; not assumed identical to AS-512 ellipsoidal height",
+      "velocity_reference": "body-centered inertial speed",
+      "flight_path_reference": "positive above body-centered local horizontal",
+      "measurement_uncertainty": null,
+      "position_vector_available": false
+    },
+    {
+      "id": "spacecraft_ejection",
+      "reference_body": "Earth",
+      "printed_time": "04:45:00",
+      "range_seconds": "17100",
+      "original": {
+        "altitude_nmi": "13393.6",
+        "speed_ft_s": "16012.8",
+        "flight_path_deg": "61.80",
+        "heading_deg_east_of_north": "83.485"
+      },
+      "si": {
+        "altitude_m": "24804947.2",
+        "speed_m_s": "4880.70144"
+      },
+      "altitude_reference": "Earth reference-radius definition in table 3-IV; not assumed identical to AS-512 ellipsoidal height",
+      "velocity_reference": "body-centered inertial speed",
+      "flight_path_reference": "positive above body-centered local horizontal",
+      "measurement_uncertainty": null,
+      "position_vector_available": false
+    },
+    {
+      "id": "midcourse_1_ignition",
+      "reference_body": "Earth",
+      "printed_time": "35:30:00",
+      "range_seconds": "127800",
+      "original": {
+        "altitude_nmi": "122217.7",
+        "speed_ft_s": "4058.1",
+        "flight_path_deg": "76.40",
+        "heading_deg_east_of_north": "66.71"
+      },
+      "si": {
+        "altitude_m": "226347180.4",
+        "speed_m_s": "1236.90888"
+      },
+      "altitude_reference": "Earth reference-radius definition in table 3-IV; not assumed identical to AS-512 ellipsoidal height",
+      "velocity_reference": "body-centered inertial speed",
+      "flight_path_reference": "positive above body-centered local horizontal",
+      "measurement_uncertainty": null,
+      "position_vector_available": false
+    },
+    {
+      "id": "midcourse_1_cutoff",
+      "reference_body": "Earth",
+      "printed_time": "35:30:02",
+      "range_seconds": "127802",
+      "original": {
+        "altitude_nmi": "122246.9",
+        "speed_ft_s": "4066.8",
+        "flight_path_deg": "76.48",
+        "heading_deg_east_of_north": "66.34"
+      },
+      "si": {
+        "altitude_m": "226401258.8",
+        "speed_m_s": "1239.56064"
+      },
+      "altitude_reference": "Earth reference-radius definition in table 3-IV; not assumed identical to AS-512 ellipsoidal height",
+      "velocity_reference": "body-centered inertial speed",
+      "flight_path_reference": "positive above body-centered local horizontal",
+      "measurement_uncertainty": null,
+      "position_vector_available": false
+    },
+    {
+      "id": "sim_door_jettison",
+      "reference_body": "Moon",
+      "printed_time": "81:32:40",
+      "range_seconds": "293560",
+      "original": {
+        "altitude_nmi": "11370.6",
+        "speed_ft_s": "3774.6",
+        "flight_path_deg": "-79.90",
+        "heading_deg_east_of_north": "258.16"
+      },
+      "si": {
+        "altitude_m": "21058351.2",
+        "speed_m_s": "1150.49808"
+      },
+      "altitude_reference": "sphere through Apollo 17 landing site",
+      "velocity_reference": "body-centered inertial speed",
+      "flight_path_reference": "positive above body-centered local horizontal",
+      "measurement_uncertainty": null,
+      "position_vector_available": false
+    },
+    {
+      "id": "loi_ignition",
+      "reference_body": "Moon",
+      "printed_time": "86:14:23",
+      "range_seconds": "310463",
+      "original": {
+        "altitude_nmi": "76.8",
+        "speed_ft_s": "8110.2",
+        "flight_path_deg": "-9.90",
+        "heading_deg_east_of_north": "273.70"
+      },
+      "si": {
+        "altitude_m": "142233.6",
+        "speed_m_s": "2471.98896"
+      },
+      "altitude_reference": "sphere through Apollo 17 landing site",
+      "velocity_reference": "body-centered inertial speed",
+      "flight_path_reference": "positive above body-centered local horizontal",
+      "measurement_uncertainty": null,
+      "position_vector_available": false
+    },
+    {
+      "id": "loi_cutoff",
+      "reference_body": "Moon",
+      "printed_time": "86:20:56",
+      "range_seconds": "310856",
+      "original": {
+        "altitude_nmi": "51.2",
+        "speed_ft_s": "5512.1",
+        "flight_path_deg": "0.43",
+        "heading_deg_east_of_north": "288.89"
+      },
+      "si": {
+        "altitude_m": "94822.4",
+        "speed_m_s": "1680.08808"
+      },
+      "altitude_reference": "sphere through Apollo 17 landing site",
+      "velocity_reference": "body-centered inertial speed",
+      "flight_path_reference": "positive above body-centered local horizontal",
+      "measurement_uncertainty": null,
+      "position_vector_available": false
+    },
+    {
+      "id": "doi_1_ignition",
+      "reference_body": "Moon",
+      "printed_time": "90:31:37",
+      "range_seconds": "325897",
+      "original": {
+        "altitude_nmi": "51.1",
+        "speed_ft_s": "5512.7",
+        "flight_path_deg": "-0.39",
+        "heading_deg_east_of_north": "286.50"
+      },
+      "si": {
+        "altitude_m": "94637.2",
+        "speed_m_s": "1680.27096"
+      },
+      "altitude_reference": "sphere through Apollo 17 landing site",
+      "velocity_reference": "body-centered inertial speed",
+      "flight_path_reference": "positive above body-centered local horizontal",
+      "measurement_uncertainty": null,
+      "position_vector_available": false
+    },
+    {
+      "id": "doi_1_cutoff",
+      "reference_body": "Moon",
+      "printed_time": "90:31:59",
+      "range_seconds": "325919",
+      "original": {
+        "altitude_nmi": "50.9",
+        "speed_ft_s": "5322.1",
+        "flight_path_deg": "-0.89",
+        "heading_deg_east_of_north": "286.80"
+      },
+      "si": {
+        "altitude_m": "94266.8",
+        "speed_m_s": "1622.17608"
+      },
+      "altitude_reference": "sphere through Apollo 17 landing site",
+      "velocity_reference": "body-centered inertial speed",
+      "flight_path_reference": "positive above body-centered local horizontal",
+      "measurement_uncertainty": null,
+      "position_vector_available": false
+    },
+    {
+      "id": "lm_undock_separate",
+      "reference_body": "Moon",
+      "printed_time": "107:47:56",
+      "range_seconds": "388076",
+      "original": {
+        "altitude_nmi": "47.2",
+        "speed_ft_s": "5342.8",
+        "flight_path_deg": "-1.26",
+        "heading_deg_east_of_north": "269.41"
+      },
+      "si": {
+        "altitude_m": "87414.4",
+        "speed_m_s": "1628.48544"
+      },
+      "altitude_reference": "sphere through Apollo 17 landing site",
+      "velocity_reference": "body-centered inertial speed",
+      "flight_path_reference": "positive above body-centered local horizontal",
+      "measurement_uncertainty": null,
+      "position_vector_available": false
+    },
+    {
+      "id": "csm_circularization_ignition",
+      "reference_body": "Moon",
+      "printed_time": "109:17:29",
+      "range_seconds": "393449",
+      "original": {
+        "altitude_nmi": "58.6",
+        "speed_ft_s": "5279.9",
+        "flight_path_deg": "0.45",
+        "heading_deg_east_of_north": "270.13"
+      },
+      "si": {
+        "altitude_m": "108527.2",
+        "speed_m_s": "1609.31352"
+      },
+      "altitude_reference": "sphere through Apollo 17 landing site",
+      "velocity_reference": "body-centered inertial speed",
+      "flight_path_reference": "positive above body-centered local horizontal",
+      "measurement_uncertainty": null,
+      "position_vector_available": false
+    },
+    {
+      "id": "csm_circularization_cutoff",
+      "reference_body": "Moon",
+      "printed_time": "109:17:33",
+      "range_seconds": "393453",
+      "original": {
+        "altitude_nmi": "58.8",
+        "speed_ft_s": "5349.9",
+        "flight_path_deg": "0.47",
+        "heading_deg_east_of_north": "270.17"
+      },
+      "si": {
+        "altitude_m": "108897.6",
+        "speed_m_s": "1630.64952"
+      },
+      "altitude_reference": "sphere through Apollo 17 landing site",
+      "velocity_reference": "body-centered inertial speed",
+      "flight_path_reference": "positive above body-centered local horizontal",
+      "measurement_uncertainty": null,
+      "position_vector_available": false
+    },
+    {
+      "id": "lm_doi_2_ignition",
+      "reference_body": "Moon",
+      "printed_time": "109:22:42",
+      "range_seconds": "393762",
+      "original": {
+        "altitude_nmi": "59.6",
+        "speed_ft_s": "5274.5",
+        "flight_path_deg": "0.04",
+        "heading_deg_east_of_north": "275.74"
+      },
+      "si": {
+        "altitude_m": "110379.2",
+        "speed_m_s": "1607.66760"
+      },
+      "altitude_reference": "sphere through Apollo 17 landing site",
+      "velocity_reference": "body-centered inertial speed",
+      "flight_path_reference": "positive above body-centered local horizontal",
+      "measurement_uncertainty": null,
+      "position_vector_available": false
+    },
+    {
+      "id": "lm_doi_2_cutoff",
+      "reference_body": "Moon",
+      "printed_time": "109:23:04",
+      "range_seconds": "393784",
+      "original": {
+        "altitude_nmi": "59.6",
+        "speed_ft_s": "5267.0",
+        "flight_path_deg": "0.02",
+        "heading_deg_east_of_north": "276.06"
+      },
+      "si": {
+        "altitude_m": "110379.2",
+        "speed_m_s": "1605.38160"
+      },
+      "altitude_reference": "sphere through Apollo 17 landing site",
+      "velocity_reference": "body-centered inertial speed",
+      "flight_path_reference": "positive above body-centered local horizontal",
+      "measurement_uncertainty": null,
+      "position_vector_available": false
+    },
+    {
+      "id": "pdi",
+      "reference_body": "Moon",
+      "printed_time": "110:09:53",
+      "range_seconds": "396593",
+      "original": {
+        "altitude_nmi": "8.7",
+        "speed_ft_s": "5550.3",
+        "flight_path_deg": "-0.90",
+        "heading_deg_east_of_north": "276.07"
+      },
+      "si": {
+        "altitude_m": "16112.4",
+        "speed_m_s": "1691.73144"
+      },
+      "altitude_reference": "sphere through Apollo 17 landing site",
+      "velocity_reference": "body-centered inertial speed",
+      "flight_path_reference": "positive above body-centered local horizontal",
+      "measurement_uncertainty": null,
+      "position_vector_available": false
+    },
+    {
+      "id": "orbital_trim_ignition",
+      "reference_body": "Moon",
+      "printed_time": "178:54:05",
+      "range_seconds": "644045",
+      "original": {
+        "altitude_nmi": "64.9",
+        "speed_ft_s": "5315.1",
+        "flight_path_deg": "0.08",
+        "heading_deg_east_of_north": "285.74"
+      },
+      "si": {
+        "altitude_m": "120194.8",
+        "speed_m_s": "1620.04248"
+      },
+      "altitude_reference": "sphere through Apollo 17 landing site",
+      "velocity_reference": "body-centered inertial speed",
+      "flight_path_reference": "positive above body-centered local horizontal",
+      "measurement_uncertainty": null,
+      "position_vector_available": false
+    },
+    {
+      "id": "plane_change_cutoff",
+      "reference_body": "Moon",
+      "printed_time": "179:54:14",
+      "range_seconds": "647654",
+      "original": {
+        "altitude_nmi": "60.5",
+        "speed_ft_s": "5341.1",
+        "flight_path_deg": "-0.001",
+        "heading_deg_east_of_north": "250.09"
+      },
+      "si": {
+        "altitude_m": "112046.0",
+        "speed_m_s": "1627.96728"
+      },
+      "altitude_reference": "sphere through Apollo 17 landing site",
+      "velocity_reference": "body-centered inertial speed",
+      "flight_path_reference": "positive above body-centered local horizontal",
+      "measurement_uncertainty": null,
+      "position_vector_available": false
+    },
+    {
+      "id": "ascent_insertion",
+      "reference_body": "Moon",
+      "printed_time": "185:28:56",
+      "range_seconds": "667736",
+      "original": {
+        "altitude_nmi": "8.0",
+        "speed_ft_s": "5542.3",
+        "flight_path_deg": "0.34",
+        "heading_deg_east_of_north": "277.58"
+      },
+      "si": {
+        "altitude_m": "14816.0",
+        "speed_m_s": "1689.29304"
+      },
+      "altitude_reference": "sphere through Apollo 17 landing site",
+      "velocity_reference": "body-centered inertial speed",
+      "flight_path_reference": "positive above body-centered local horizontal",
+      "measurement_uncertainty": null,
+      "position_vector_available": false
+    },
+    {
+      "id": "vernier_adjustment",
+      "reference_body": "Moon",
+      "printed_time": "185:32:12",
+      "range_seconds": "667932",
+      "original": {
+        "altitude_nmi": "9.4",
+        "speed_ft_s": "5534.7",
+        "flight_path_deg": "0.54",
+        "heading_deg_east_of_north": "273.24"
+      },
+      "si": {
+        "altitude_m": "17408.8",
+        "speed_m_s": "1686.97656"
+      },
+      "altitude_reference": "sphere through Apollo 17 landing site",
+      "velocity_reference": "body-centered inertial speed",
+      "flight_path_reference": "positive above body-centered local horizontal",
+      "measurement_uncertainty": null,
+      "position_vector_available": false
+    },
+    {
+      "id": "tpi",
+      "reference_body": "Moon",
+      "printed_time": "186:15:58",
+      "range_seconds": "670558",
+      "original": {
+        "altitude_nmi": "44.6",
+        "speed_ft_s": "5333.3",
+        "flight_path_deg": "0.29",
+        "heading_deg_east_of_north": "252.31"
+      },
+      "si": {
+        "altitude_m": "82599.2",
+        "speed_m_s": "1625.58984"
+      },
+      "altitude_reference": "sphere through Apollo 17 landing site",
+      "velocity_reference": "body-centered inertial speed",
+      "flight_path_reference": "positive above body-centered local horizontal",
+      "measurement_uncertainty": null,
+      "position_vector_available": false
+    },
+    {
+      "id": "lunar_docking",
+      "reference_body": "Moon",
+      "printed_time": "187:37:15",
+      "range_seconds": "675435",
+      "original": {
+        "altitude_nmi": "60.6",
+        "speed_ft_s": "5341.7",
+        "flight_path_deg": "0.03",
+        "heading_deg_east_of_north": "262.24"
+      },
+      "si": {
+        "altitude_m": "112231.2",
+        "speed_m_s": "1628.15016"
+      },
+      "altitude_reference": "sphere through Apollo 17 landing site",
+      "velocity_reference": "body-centered inertial speed",
+      "flight_path_reference": "positive above body-centered local horizontal",
+      "measurement_uncertainty": null,
+      "position_vector_available": false
+    },
+    {
+      "id": "lm_jettison",
+      "reference_body": "Moon",
+      "printed_time": "191:18:31",
+      "range_seconds": "688711",
+      "original": {
+        "altitude_nmi": "60.6",
+        "speed_ft_s": "5343.4",
+        "flight_path_deg": "0.03",
+        "heading_deg_east_of_north": "282.69"
+      },
+      "si": {
+        "altitude_m": "112231.2",
+        "speed_m_s": "1628.66832"
+      },
+      "altitude_reference": "sphere through Apollo 17 landing site",
+      "velocity_reference": "body-centered inertial speed",
+      "flight_path_reference": "positive above body-centered local horizontal",
+      "measurement_uncertainty": null,
+      "position_vector_available": false
+    },
+    {
+      "id": "lm_deorbit_ignition",
+      "reference_body": "Moon",
+      "printed_time": "192:58:14",
+      "range_seconds": "694694",
+      "original": {
+        "altitude_nmi": "60.5",
+        "speed_ft_s": "5343.7",
+        "flight_path_deg": "-0.03",
+        "heading_deg_east_of_north": "293.11"
+      },
+      "si": {
+        "altitude_m": "112046.0",
+        "speed_m_s": "1628.75976"
+      },
+      "altitude_reference": "sphere through Apollo 17 landing site",
+      "velocity_reference": "body-centered inertial speed",
+      "flight_path_reference": "positive above body-centered local horizontal",
+      "measurement_uncertainty": null,
+      "position_vector_available": false
+    },
+    {
+      "id": "lm_deorbit_cutoff",
+      "reference_body": "Moon",
+      "printed_time": "193:00:10",
+      "range_seconds": "694810",
+      "original": {
+        "altitude_nmi": "58.9",
+        "speed_ft_s": "5130.1",
+        "flight_path_deg": "-2.14",
+        "heading_deg_east_of_north": "293.67"
+      },
+      "si": {
+        "altitude_m": "109082.8",
+        "speed_m_s": "1563.65448"
+      },
+      "altitude_reference": "sphere through Apollo 17 landing site",
+      "velocity_reference": "body-centered inertial speed",
+      "flight_path_reference": "positive above body-centered local horizontal",
+      "measurement_uncertainty": null,
+      "position_vector_available": false
+    },
+    {
+      "id": "tei_ignition",
+      "reference_body": "Moon",
+      "printed_time": "234:02:09",
+      "range_seconds": "842529",
+      "original": {
+        "altitude_nmi": "62.1",
+        "speed_ft_s": "5337.1",
+        "flight_path_deg": "-0.18",
+        "heading_deg_east_of_north": "257.32"
+      },
+      "si": {
+        "altitude_m": "115009.2",
+        "speed_m_s": "1626.74808"
+      },
+      "altitude_reference": "sphere through Apollo 17 landing site",
+      "velocity_reference": "body-centered inertial speed",
+      "flight_path_reference": "positive above body-centered local horizontal",
+      "measurement_uncertainty": null,
+      "position_vector_available": false
+    },
+    {
+      "id": "tei_cutoff",
+      "reference_body": "Moon",
+      "printed_time": "234:04:33",
+      "range_seconds": "842673",
+      "original": {
+        "altitude_nmi": "63.1",
+        "speed_ft_s": "8374.3",
+        "flight_path_deg": "2.46",
+        "heading_deg_east_of_north": "259.47"
+      },
+      "si": {
+        "altitude_m": "116861.2",
+        "speed_m_s": "2552.48664"
+      },
+      "altitude_reference": "sphere through Apollo 17 landing site",
+      "velocity_reference": "body-centered inertial speed",
+      "flight_path_reference": "positive above body-centered local horizontal",
+      "measurement_uncertainty": null,
+      "position_vector_available": false
+    },
+    {
+      "id": "midcourse_2_ignition",
+      "reference_body": "Earth",
+      "printed_time": "298:38:01",
+      "range_seconds": "1075081",
+      "original": {
+        "altitude_nmi": "25016.3",
+        "speed_ft_s": "12021.1",
+        "flight_path_deg": "-68.43",
+        "heading_deg_east_of_north": "34.63"
+      },
+      "si": {
+        "altitude_m": "46330187.6",
+        "speed_m_s": "3664.03128"
+      },
+      "altitude_reference": "Earth reference-radius definition in table 3-IV; not assumed identical to AS-512 ellipsoidal height",
+      "velocity_reference": "body-centered inertial speed",
+      "flight_path_reference": "positive above body-centered local horizontal",
+      "measurement_uncertainty": null,
+      "position_vector_available": false
+    },
+    {
+      "id": "midcourse_2_cutoff",
+      "reference_body": "Earth",
+      "printed_time": "298:38:10",
+      "range_seconds": "1075090",
+      "original": {
+        "altitude_nmi": "24999.7",
+        "speed_ft_s": "12025.8",
+        "flight_path_deg": "-68.42",
+        "heading_deg_east_of_north": "34.63"
+      },
+      "si": {
+        "altitude_m": "46299444.4",
+        "speed_m_s": "3665.46384"
+      },
+      "altitude_reference": "Earth reference-radius definition in table 3-IV; not assumed identical to AS-512 ellipsoidal height",
+      "velocity_reference": "body-centered inertial speed",
+      "flight_path_reference": "positive above body-centered local horizontal",
+      "measurement_uncertainty": null,
+      "position_vector_available": false
+    },
+    {
+      "id": "entry_interface",
+      "reference_body": "Earth",
+      "printed_time": "301:38:38",
+      "range_seconds": "1085918",
+      "original": {
+        "altitude_nmi": "65.8",
+        "speed_ft_s": "36090.3",
+        "flight_path_deg": "-6.49",
+        "heading_deg_east_of_north": "156.53"
+      },
+      "si": {
+        "altitude_m": "121861.6",
+        "speed_m_s": "11000.32344"
+      },
+      "altitude_reference": "Earth reference-radius definition in table 3-IV; not assumed identical to AS-512 ellipsoidal height",
+      "velocity_reference": "body-centered inertial speed",
+      "flight_path_reference": "positive above body-centered local horizontal",
+      "measurement_uncertainty": null,
+      "position_vector_available": false
+    }
+  ],
+  "issues": [
+    {
+      "id": "TEI_LABEL",
+      "disposition": "Canonical tei_ignition/tei_cutoff retain original table 3-III label Translunar injection at 234 hours; table 3-I and 3-V identify this as transearth injection."
+    },
+    {
+      "id": "LAT_LON_FORMAT",
+      "disposition": "Table 3-III header says deg:min but includes values whose putative minutes exceed 59. Coordinates excluded pending per-field corroboration; no vector inferred from ambiguous units."
+    },
+    {
+      "id": "ENTRY_SOURCE_CLASS",
+      "disposition": "NASA SP-4029 notes some Apollo 17 entry values are preflight predictions. Do not classify every tabulated state as independent measured entry data."
+    },
+    {
+      "id": "EARTH_HEIGHT",
+      "disposition": "Table 3-IV describes a radial reference height while table 3-II entry event uses geodetic 400000 ft; definitions must be resolved per comparison, not silently equated."
+    }
+  ],
+  "limitations": [
+    "Sparse scalar states are not a full six-component trajectory.",
+    "No missing measurement uncertainty replaced with printed rounding.",
+    "Exact decimal SI conversion does not improve source precision.",
+    "Initial-state or calibration-used records are not independent validation holdouts."
+  ]
+}

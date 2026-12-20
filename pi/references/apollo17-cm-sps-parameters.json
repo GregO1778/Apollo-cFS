@@ -1,0 +1,75 @@
+{
+  "schema_version": 1,
+  "program": "Artemis072",
+  "scope": "Published SPS impulse and CSM TVC gain subset; not a complete mission E-load",
+  "source": {
+    "file": "Apollo17-CM-final-eload.pdf",
+    "sha256": "6b1a450e6af9ce2c43c801f5bf50ec6f9c4fbd585599c078d953b4eea11b67a1",
+    "url": "https://www.ibiblio.org/apollo/Documents/padload_17_cm.pdf"
+  },
+  "blocks": [
+    {
+      "name": "SPS impulse model",
+      "address_octal": "1763",
+      "words_octal": [
+        "01547",
+        "02101",
+        "01606"
+      ],
+      "symbols": [
+        "EIMP1SEC",
+        "EFIMP01",
+        "EFIMP16"
+      ],
+      "pdf_pages": [
+        7
+      ],
+      "printed_pages": [
+        5
+      ]
+    },
+    {
+      "name": "TVC decay and gains",
+      "address_octal": "3013",
+      "words_octal": [
+        "00100",
+        "00123",
+        "00175",
+        "17433",
+        "04500",
+        "00334",
+        "01000",
+        "00232"
+      ],
+      "symbols": [
+        "ETDECAY",
+        "EKPRIME",
+        "EKPRIME+1",
+        "EKTLX/I",
+        "EKTLX/I+1",
+        "EKTLX/I+2",
+        "EREPFRAC",
+        "EREPFRAC+1"
+      ],
+      "pdf_pages": [
+        18,
+        19
+      ],
+      "printed_pages": [
+        16,
+        17
+      ]
+    }
+  ],
+  "excluded_historical_trim": {
+    "address_octal": "3023",
+    "words_octal": [
+      "77747",
+      "00120"
+    ],
+    "reason": "Apollo 17 vehicle trim does not describe the estimated bench COM; bench retains explicit zero trim",
+    "pdf_pages": [
+      19
+    ]
+  }
+}

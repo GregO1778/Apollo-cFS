@@ -1,0 +1,354 @@
+{
+  "name": "FP8 initialization receiver synthetic sixteen-word hardware test",
+  "duration": 6,
+  "events": [
+    {
+      "at": 2,
+      "computer": "AGS",
+      "action": "input",
+      "address": 5,
+      "value": 253951
+    },
+    {
+      "at": 3.1,
+      "computer": "AGS",
+      "action": "input",
+      "address": 5,
+      "value": 262143
+    },
+    {
+      "at": 4.2,
+      "computer": "AGS",
+      "action": "deda_buffer",
+      "address": 268,
+      "value": 10000
+    },
+    {
+      "at": 4.8,
+      "computer": "AGS",
+      "action": "ags_packet",
+      "address": 15,
+      "value": 131064
+    },
+    {
+      "at": 4.84,
+      "computer": "AGS",
+      "action": "ags_packet",
+      "address": 15,
+      "value": 131076
+    },
+    {
+      "at": 4.88,
+      "computer": "AGS",
+      "action": "ags_packet",
+      "address": 15,
+      "value": 131080
+    },
+    {
+      "at": 4.92,
+      "computer": "AGS",
+      "action": "ags_packet",
+      "address": 15,
+      "value": 131084
+    },
+    {
+      "at": 4.96,
+      "computer": "AGS",
+      "action": "ags_packet",
+      "address": 15,
+      "value": 131088
+    },
+    {
+      "at": 5.0,
+      "computer": "AGS",
+      "action": "ags_packet",
+      "address": 15,
+      "value": 131092
+    },
+    {
+      "at": 5.04,
+      "computer": "AGS",
+      "action": "ags_packet",
+      "address": 15,
+      "value": 131096
+    },
+    {
+      "at": 5.08,
+      "computer": "AGS",
+      "action": "ags_packet",
+      "address": 15,
+      "value": 131100
+    },
+    {
+      "at": 5.12,
+      "computer": "AGS",
+      "action": "ags_packet",
+      "address": 15,
+      "value": 131104
+    },
+    {
+      "at": 5.16,
+      "computer": "AGS",
+      "action": "ags_packet",
+      "address": 15,
+      "value": 131108
+    },
+    {
+      "at": 5.2,
+      "computer": "AGS",
+      "action": "ags_packet",
+      "address": 15,
+      "value": 131112
+    },
+    {
+      "at": 5.24,
+      "computer": "AGS",
+      "action": "ags_packet",
+      "address": 15,
+      "value": 131116
+    },
+    {
+      "at": 5.28,
+      "computer": "AGS",
+      "action": "ags_packet",
+      "address": 15,
+      "value": 131120
+    },
+    {
+      "at": 5.32,
+      "computer": "AGS",
+      "action": "ags_packet",
+      "address": 15,
+      "value": 131124
+    },
+    {
+      "at": 5.36,
+      "computer": "AGS",
+      "action": "ags_packet",
+      "address": 15,
+      "value": 131128
+    },
+    {
+      "at": 5.4,
+      "computer": "AGS",
+      "action": "ags_packet",
+      "address": 15,
+      "value": 131132
+    },
+    {
+      "at": 5.44,
+      "computer": "AGS",
+      "action": "ags_packet",
+      "address": 15,
+      "value": 131136
+    }
+  ],
+  "checks": [
+    {
+      "at": 6,
+      "computer": "AGS",
+      "path": [
+        "state",
+        "navigation_initialization",
+        "buffer",
+        0
+      ],
+      "equals": 8
+    },
+    {
+      "at": 6,
+      "computer": "AGS",
+      "path": [
+        "state",
+        "navigation_initialization",
+        "buffer",
+        1
+      ],
+      "equals": 16
+    },
+    {
+      "at": 6,
+      "computer": "AGS",
+      "path": [
+        "state",
+        "navigation_initialization",
+        "buffer",
+        2
+      ],
+      "equals": 24
+    },
+    {
+      "at": 6,
+      "computer": "AGS",
+      "path": [
+        "state",
+        "navigation_initialization",
+        "buffer",
+        3
+      ],
+      "equals": 32
+    },
+    {
+      "at": 6,
+      "computer": "AGS",
+      "path": [
+        "state",
+        "navigation_initialization",
+        "buffer",
+        4
+      ],
+      "equals": 40
+    },
+    {
+      "at": 6,
+      "computer": "AGS",
+      "path": [
+        "state",
+        "navigation_initialization",
+        "buffer",
+        5
+      ],
+      "equals": 48
+    },
+    {
+      "at": 6,
+      "computer": "AGS",
+      "path": [
+        "state",
+        "navigation_initialization",
+        "buffer",
+        6
+      ],
+      "equals": 56
+    },
+    {
+      "at": 6,
+      "computer": "AGS",
+      "path": [
+        "state",
+        "navigation_initialization",
+        "buffer",
+        7
+      ],
+      "equals": 64
+    },
+    {
+      "at": 6,
+      "computer": "AGS",
+      "path": [
+        "state",
+        "navigation_initialization",
+        "buffer",
+        8
+      ],
+      "equals": 72
+    },
+    {
+      "at": 6,
+      "computer": "AGS",
+      "path": [
+        "state",
+        "navigation_initialization",
+        "buffer",
+        9
+      ],
+      "equals": 80
+    },
+    {
+      "at": 6,
+      "computer": "AGS",
+      "path": [
+        "state",
+        "navigation_initialization",
+        "buffer",
+        10
+      ],
+      "equals": 88
+    },
+    {
+      "at": 6,
+      "computer": "AGS",
+      "path": [
+        "state",
+        "navigation_initialization",
+        "buffer",
+        11
+      ],
+      "equals": 96
+    },
+    {
+      "at": 6,
+      "computer": "AGS",
+      "path": [
+        "state",
+        "navigation_initialization",
+        "buffer",
+        12
+      ],
+      "equals": 104
+    },
+    {
+      "at": 6,
+      "computer": "AGS",
+      "path": [
+        "state",
+        "navigation_initialization",
+        "buffer",
+        13
+      ],
+      "equals": 112
+    },
+    {
+      "at": 6,
+      "computer": "AGS",
+      "path": [
+        "state",
+        "navigation_initialization",
+        "buffer",
+        14
+      ],
+      "equals": 120
+    },
+    {
+      "at": 6,
+      "computer": "AGS",
+      "path": [
+        "state",
+        "navigation_initialization",
+        "buffer",
+        15
+      ],
+      "equals": 128
+    },
+    {
+      "at": 6,
+      "computer": "AGS",
+      "path": [
+        "state",
+        "navigation_initialization",
+        "word_count"
+      ],
+      "equals": 16
+    },
+    {
+      "at": 6,
+      "computer": "AGS",
+      "path": [
+        "state",
+        "navigation_initialization",
+        "initialize_flag"
+      ],
+      "equals": 0
+    },
+    {
+      "at": 6,
+      "computer": "AGS",
+      "path": [
+        "state",
+        "navigation_initialization",
+        "data_received_flag"
+      ],
+      "equals": 245760
+    }
+  ]
+}

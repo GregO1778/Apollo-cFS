@@ -1,0 +1,399 @@
+{
+  "name": "Orientation-derived CDU reload after original Luminary common zero",
+  "duration": 6,
+  "events": [
+    {
+      "at": 1.0,
+      "computer": "LM",
+      "action": "input",
+      "address": 13,
+      "value": 18
+    },
+    {
+      "at": 1.24,
+      "computer": "LM",
+      "action": "input",
+      "address": 13,
+      "value": 0
+    },
+    {
+      "at": 1.4,
+      "computer": "LM",
+      "action": "input",
+      "address": 13,
+      "value": 17
+    },
+    {
+      "at": 1.64,
+      "computer": "LM",
+      "action": "input",
+      "address": 13,
+      "value": 0
+    },
+    {
+      "at": 1.8,
+      "computer": "LM",
+      "action": "input",
+      "address": 13,
+      "value": 4
+    },
+    {
+      "at": 2.04,
+      "computer": "LM",
+      "action": "input",
+      "address": 13,
+      "value": 0
+    },
+    {
+      "at": 2.2,
+      "computer": "LM",
+      "action": "input",
+      "address": 13,
+      "value": 16
+    },
+    {
+      "at": 2.44,
+      "computer": "LM",
+      "action": "input",
+      "address": 13,
+      "value": 0
+    },
+    {
+      "at": 2.6,
+      "computer": "LM",
+      "action": "input",
+      "address": 13,
+      "value": 31
+    },
+    {
+      "at": 2.84,
+      "computer": "LM",
+      "action": "input",
+      "address": 13,
+      "value": 0
+    },
+    {
+      "at": 3.0,
+      "computer": "LM",
+      "action": "input",
+      "address": 13,
+      "value": 2
+    },
+    {
+      "at": 3.24,
+      "computer": "LM",
+      "action": "input",
+      "address": 13,
+      "value": 0
+    },
+    {
+      "at": 3.4,
+      "computer": "LM",
+      "action": "input",
+      "address": 13,
+      "value": 16
+    },
+    {
+      "at": 3.64,
+      "computer": "LM",
+      "action": "input",
+      "address": 13,
+      "value": 0
+    },
+    {
+      "at": 3.8,
+      "computer": "LM",
+      "action": "input",
+      "address": 13,
+      "value": 28
+    },
+    {
+      "at": 4.04,
+      "computer": "LM",
+      "action": "input",
+      "address": 13,
+      "value": 0
+    }
+  ],
+  "checks": [
+    {
+      "at": 3,
+      "computer": "LM",
+      "path": [
+        "state",
+        "cdu",
+        0
+      ],
+      "equals": 5
+    },
+    {
+      "at": 3,
+      "computer": "LM",
+      "path": [
+        "state",
+        "cdu",
+        1
+      ],
+      "equals": 0
+    },
+    {
+      "at": 3,
+      "computer": "LM",
+      "path": [
+        "state",
+        "cdu",
+        2
+      ],
+      "equals": 0
+    },
+    {
+      "at": 3,
+      "computer": "AGS",
+      "path": [
+        "state",
+        "angle_inputs",
+        0
+      ],
+      "equals": 0
+    },
+    {
+      "at": 3,
+      "computer": "AGS",
+      "path": [
+        "state",
+        "angle_inputs",
+        1
+      ],
+      "equals": 20
+    },
+    {
+      "at": 3,
+      "computer": "AGS",
+      "path": [
+        "state",
+        "angle_inputs",
+        2
+      ],
+      "equals": 0
+    },
+    {
+      "at": 3,
+      "computer": "CM",
+      "path": [
+        "state",
+        "cdu",
+        0
+      ],
+      "equals": 0
+    },
+    {
+      "at": 3,
+      "computer": "CM",
+      "path": [
+        "state",
+        "cdu",
+        1
+      ],
+      "equals": 0
+    },
+    {
+      "at": 3,
+      "computer": "CM",
+      "path": [
+        "state",
+        "cdu",
+        2
+      ],
+      "equals": 0
+    },
+    {
+      "at": 5,
+      "computer": "LM",
+      "path": [
+        "state",
+        "cdu",
+        0
+      ],
+      "equals": 15
+    },
+    {
+      "at": 5,
+      "computer": "LM",
+      "path": [
+        "state",
+        "cdu",
+        1
+      ],
+      "equals": 0
+    },
+    {
+      "at": 5,
+      "computer": "LM",
+      "path": [
+        "state",
+        "cdu",
+        2
+      ],
+      "equals": 0
+    },
+    {
+      "at": 5,
+      "computer": "AGS",
+      "path": [
+        "state",
+        "angle_inputs",
+        0
+      ],
+      "equals": 0
+    },
+    {
+      "at": 5,
+      "computer": "AGS",
+      "path": [
+        "state",
+        "angle_inputs",
+        1
+      ],
+      "equals": 60
+    },
+    {
+      "at": 5,
+      "computer": "AGS",
+      "path": [
+        "state",
+        "angle_inputs",
+        2
+      ],
+      "equals": 0
+    },
+    {
+      "at": 5,
+      "computer": "CM",
+      "path": [
+        "state",
+        "cdu",
+        0
+      ],
+      "equals": 0
+    },
+    {
+      "at": 5,
+      "computer": "CM",
+      "path": [
+        "state",
+        "cdu",
+        1
+      ],
+      "equals": 0
+    },
+    {
+      "at": 5,
+      "computer": "CM",
+      "path": [
+        "state",
+        "cdu",
+        2
+      ],
+      "equals": 0
+    },
+    {
+      "at": 6,
+      "computer": "LM",
+      "path": [
+        "state",
+        "cdu",
+        0
+      ],
+      "equals": 20
+    },
+    {
+      "at": 6,
+      "computer": "LM",
+      "path": [
+        "state",
+        "cdu",
+        1
+      ],
+      "equals": 0
+    },
+    {
+      "at": 6,
+      "computer": "LM",
+      "path": [
+        "state",
+        "cdu",
+        2
+      ],
+      "equals": 0
+    },
+    {
+      "at": 6,
+      "computer": "AGS",
+      "path": [
+        "state",
+        "angle_inputs",
+        0
+      ],
+      "equals": 0
+    },
+    {
+      "at": 6,
+      "computer": "AGS",
+      "path": [
+        "state",
+        "angle_inputs",
+        1
+      ],
+      "equals": 80
+    },
+    {
+      "at": 6,
+      "computer": "AGS",
+      "path": [
+        "state",
+        "angle_inputs",
+        2
+      ],
+      "equals": 0
+    },
+    {
+      "at": 6,
+      "computer": "CM",
+      "path": [
+        "state",
+        "cdu",
+        0
+      ],
+      "equals": 0
+    },
+    {
+      "at": 6,
+      "computer": "CM",
+      "path": [
+        "state",
+        "cdu",
+        1
+      ],
+      "equals": 0
+    },
+    {
+      "at": 6,
+      "computer": "CM",
+      "path": [
+        "state",
+        "cdu",
+        2
+      ],
+      "equals": 0
+    },
+    {
+      "at": 6,
+      "computer": "LM",
+      "path": [
+        "state",
+        "cdu_zero_assertions"
+      ],
+      "equals": 1
+    }
+  ]
+}

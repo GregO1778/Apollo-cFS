@@ -1,0 +1,22 @@
+{
+  "source_file": "references/AS512-flight-evaluation-NASA-TM-X-69534.pdf",
+  "sha256": "8e543894efef0d9a3862ded599001d1d9c83b0e5684f85dbe85abd981f2eaa42",
+  "pdf_page": 84,
+  "printed_page": "6-3",
+  "visually_reviewed": true,
+  "source_type": "postflight propulsion reconstruction",
+  "published": {
+    "high_total_thrust_lbf": 1156694.0,
+    "high_total_flow_lbm_s": 2743.4,
+    "high_specific_impulse_s": 421.6,
+    "high_sample_seconds_after_ESC": 61.0,
+    "four_engine_low_thrust_lbf": 787009.0,
+    "low_sample_seconds_after_ESC": 351.0
+  },
+  "limitations": [
+    "Total flow includes pressurization; current lumped model attributes it to propellant draw",
+    "High and low samples are at different elapsed times; no reconstructed continuous curve",
+    "Per-engine equal split and low-mode specific impulse must be estimated",
+    "No trajectory endpoint was used to determine these values"
+  ]
+}

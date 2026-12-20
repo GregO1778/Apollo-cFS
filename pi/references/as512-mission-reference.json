@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "range_time_zero_utc": "1972-12-07T05:33:00Z",
+  "grr_range_seconds": -16.96,
+  "range_zero_gmt_seconds": 19980.0,
+  "latitude_deg": 28.608422,
+  "longitude_deg": -80.604133,
+  "flight_azimuth_deg": 91.503,
+  "platform_azimuth_deg": 91.504,
+  "iu_height_m": 111.65,
+  "semi_major_m": 6378166.0,
+  "flattening": 0.003352329869259135,
+  "earth_rate_deg_s": 0.00417807418,
+  "altitude_reference": "Fischer 1960 ellipsoid",
+  "sources": [
+    {
+      "file": "references/Apollo17-AS512-postflight-trajectory.pdf",
+      "sha256": "f9ee108e30f1374caccccca17ac6117188265499afd68d71f0d6474c20c8a231",
+      "pdf_pages": [
+        19,
+        38,
+        107
+      ]
+    },
+    {
+      "file": "references/NASA-geodesy-19720012595.pdf",
+      "sha256": "d763f5aca3f92fa8b6b7e07a3b89a42ff023f74031e520766c9502979f8aab82",
+      "pdf_pages": [
+        15,
+        16,
+        67
+      ]
+    },
+    {
+      "file": "original/programs/AS512/GFP_DATA_PACK.lvdc",
+      "sha256": "15fc210d5e7dcb5b22dc25aa9061cebb1d20e71f49d2230960e3887332d8d7bd",
+      "pdf_pages": []
+    }
+  ],
+  "limitations": [
+    "GFP P.AE is 6378165 m; do not replace the published postflight ellipsoid with that program constant",
+    "IU mounting offset and body orientation must be independently supplied",
+    "Mission GRR epoch is not proof of a physical RCA-110A startup or a calibrated IMU",
+    "Postflight event/state checkpoints are not used as trajectory forcing inputs"
+  ]
+}

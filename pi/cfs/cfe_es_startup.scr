@@ -1,0 +1,5 @@
+CFE_APP, /cf/ags.so, AGS_AppMain, AGS, 50, 16384, 0x0, 0;
+CFE_APP, /cf/lvdc.so, LVDC_AppMain, LVDC, 55, 16384, 0x0, 0;
+CFE_APP, /cf/agc.so, AGC_AppMain, AGC, 60, 16384, 0x0, 0;
+CFE_APP, /cf/apollo_io.so, APOLLO_IO_AppMain, APOLLO_IO, 80, 32768, 0x0, 0;
+CFE_APP, /cf/sch_lab.so, SCH_LAB_AppMain, SCH_LAB, 40, 16384, 0x0, 0;

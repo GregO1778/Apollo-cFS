@@ -1,0 +1,59 @@
+{
+  "name": "DIAGNOSTIC ROPE ONLY: DPS throttle, authority, arm and response",
+  "duration": 1,
+  "events": [
+    {
+      "at": 0,
+      "computer": "LM",
+      "action": "input_bit",
+      "address": 4632,
+      "value": 0
+    },
+    {
+      "at": 0,
+      "computer": "LM",
+      "action": "input_bit",
+      "address": 1048,
+      "value": 0
+    },
+    {
+      "at": 0,
+      "computer": "LM",
+      "action": "input_bit",
+      "address": 2072,
+      "value": 0
+    },
+    {
+      "at": 0.4,
+      "computer": "LM",
+      "action": "input_bit",
+      "address": 4632,
+      "value": 1
+    },
+    {
+      "at": 0.6,
+      "computer": "LM",
+      "action": "input_bit",
+      "address": 4632,
+      "value": 0
+    },
+    {
+      "at": 0.8,
+      "computer": "LM",
+      "action": "input_bit",
+      "address": 1048,
+      "value": 1
+    }
+  ],
+  "checks": [
+    {
+      "at": 0.02,
+      "computer": "LM",
+      "path": [
+        "state",
+        "channel11"
+      ],
+      "equals": 4096
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "payload_kg": 100.0,
+  "stages": {
+    "SIC": {
+      "dry_kg": 100.0,
+      "fuel_kg": 300.0,
+      "oxidizer_kg": 600.0,
+      "mixture_ratio": 2.0,
+      "engine_thrust_n": 1000.0,
+      "engine_flow_kg_s": 1.0,
+      "rise_s": 0.1,
+      "fall_s": 0.1,
+      "separation_delay_s": 0.02,
+      "engine_out_fraction": 0.01,
+      "aft_interstage_kg": 0.0
+    },
+    "SII": {
+      "dry_kg": 100.0,
+      "fuel_kg": 600.0,
+      "oxidizer_kg": 1200.0,
+      "mixture_ratio": 2.0,
+      "engine_thrust_n": 1000.0,
+      "engine_flow_kg_s": 1.0,
+      "rise_s": 0.1,
+      "fall_s": 0.1,
+      "separation_delay_s": 0.02,
+      "engine_out_fraction": 0.01,
+      "aft_interstage_kg": 20.0
+    },
+    "SIVB": {
+      "dry_kg": 100.0,
+      "fuel_kg": 100.0,
+      "oxidizer_kg": 200.0,
+      "mixture_ratio": 2.0,
+      "engine_thrust_n": 1000.0,
+      "engine_flow_kg_s": 2.0,
+      "rise_s": 0.1,
+      "fall_s": 0.1,
+      "separation_delay_s": 0.02,
+      "engine_out_fraction": 0.01,
+      "aft_interstage_kg": 0.0
+    }
+  },
+  "ullage_jettison": {
+    "mass_kg": 10.0,
+    "supply_v": 28.0,
+    "capacitance_f": 0.01,
+    "charge_resistance_ohm": 10.0,
+    "leak_resistance_ohm": 1000.0,
+    "minimum_fire_energy_j": 1.0,
+    "release_delay_s": 0.007,
+    "provenance": "Synthetic RC jettison test; not flight calibration"
+  }
+}

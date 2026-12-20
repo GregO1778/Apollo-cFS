@@ -1,0 +1,68 @@
+"""Independent reversal/isolation/power recovery acceptance of retained flights."""
+import itertools
+from fractions import Fraction
+CASES={'multiaxis-'+''.join('p' if d>0 else 'n' for d in directions):directions for directions in itertools.product((-1,1),repeat=3)}
+def assess(f):
+ errors=[]
+ def need(ok,why):
+  if not ok and why not in errors:errors.append(why)
+ try:
+  directions=CASES[f['case']];rows=f['combined_trace'];need(len(rows)==1600 and len(f['feedback_trace'])==1600 and len(f['trace'])==160,'Incomplete retained history')
+  edges=[e for e in f['commands'] if e.get('event')=='multiaxis_crew_contact'];expected_edges=[]
+  for t,sign in ((14,1),(16,0),(18,-1),(20,0),(22,1),(24,-1),(26,0),(28,0)):
+   word=0o77777 if t==28 else 0o37777
+   for (pos,neg),d in zip(((7,8),(9,10),(11,12)),directions):
+    if sign:word &= ~(1<<((pos if d*sign>0 else neg)-1))
+   expected_edges.append((t,word,sign))
+  need([(e['seconds'],e['input31'],e['sign']) for e in edges]==expected_edges,'Crew reversal sequence differs')
+  holds=[e for e in f['commands'] if e.get('event')=='multiaxis_hold_readback'];need([(e['seconds'],e['word']) for e in holds]==[(17.5,0),(29.5,0)],'Original hold not retained')
+  fuel=f['final']['configuration']['fuel_kg'];rcsfuel=f['final']['configuration']['rcs']['fuel_kg'];previous=None;isolated_count=lost_count=0;counts=[0]*4;impulses=[[0.,0.,0.] for _ in range(4)]
+  for i,r in enumerate(rows,1):
+   t=r['seconds'];need(abs(t-i*.02)<1e-8,'Physical clock gap');lm=r['lm'];a=r['atca'];q=r['feedback'];rcs=r['rcs'];isolated=22.4+1e-8<t<=22.8+1e-8;lost=24.4+1e-8<t<=24.8+1e-8;selected=t<=30+1e-8
+   isolated_count+=isolated;lost_count+=lost
+   need(bool(lm['channel30']&0o1000)==selected,'Wrong authority epoch')
+   if t>14+1e-8:
+    expected=next(word for at,word,sign in reversed(expected_edges) if t>at+1e-8)
+    need(lm['input31']==expected,'Incorrect control or reversal contact')
+   need(lm['channel32']&255==(0 if isolated else 255),'Crew isolation disappeared')
+   need(a['configuration']['powered']==(not lost) and not a['configuration']['failed'] and a['configuration']['translation_control'],'Wrong ATCA supply/control')
+   need(not a['configuration'].get('output_faults') and a['configuration'].get('mode_fault','none')=='none','Hidden contact fault')
+   need(r['guidance_power'],'Actuator recovery interrupted computers')
+   need(q==f['feedback_trace'][i-1] and q['faults'] is None and q['mode']==a['configuration']['mode_control'],'Receiving history differs')
+   if t>12+1e-8:need(q['mode']=='attitude_hold','Wrong operating mode')
+   ch=lm['channel30'];truth={0o40000:not bool(ch&0o1000) or(q['mode']=='attitude_hold' and not lm['input31']&0o40000),0o20000:q['mode']=='auto',0o10000:r['engine_on'] and not q['ascent'],0o4000:r['engine_on'] and q['ascent'],0o2000:not bool(ch&1),0o1000:not bool(ch&0o10)}
+   word=q['prior']
+   for mask,on in truth.items():word=word&~mask if on else word|mask
+   need(word==q['delivered']==q['observed'] and all(q['lm'][k]==lm[k] for k in ('channel30','input31')),'Original receiving word wrong')
+   if lost or not selected:need(a['jet_words']==[0,0],'Unavailable ATCA output active')
+   if isolated or lost:need(all(j['level']==0 and not j['commanded'] for j in rcs['jets']),'Isolated/unpowered valve fired')
+   if t>14:need(not r['engine_on'] and r['aps']['average_thrust_n']==0 and not r['aps']['maintained_on'],'Recovery restarted main engine')
+   need(0<=r['fuel_kg']<=fuel and 0<=rcs['fuel_kg']<=rcsfuel,'Inventory refill');fuel=r['fuel_kg'];rcsfuel=rcs['fuel_kg']
+   if previous:
+    force=[0.,0.,0.];burned=0.;need(len(rcs['jets'])==16,'Jet inventory incomplete')
+    for j,old,c in zip(rcs['jets'],previous['rcs']['jets'],f['final']['configuration']['rcs']['jets']):
+     need(all(j[k]==c[k] for k in ('name','direction_body','isp_s','thrust_n')) and j['name']==old['name'],'Geometry changed');delta=j['impulse_n_s']-old['impulse_n_s'];need(delta>=0,'Impulse reversed')
+     for k in range(3):force[k]+=delta*j['direction_body'][k]/.02
+     burned+=delta/(j['isp_s']*9.80665)
+     if isolated or lost:need(delta==0,'Isolated/outage interval delivered impulse')
+    need(max(abs(x-y) for x,y in zip(force,rcs['force_body_n']))<1e-7,'Independent impulse/force mismatch')
+    need(abs(previous['rcs']['fuel_kg']-rcs['fuel_kg']-burned)<1e-10,'Independent impulse/fuel mismatch')
+   for segment,(start,sign) in enumerate(((14,1),(18,-1),(22,1),(24,-1))):
+    if start+.1<t<=start+2+1e-8 and not(isolated or lost) and not(22.8<t<22.9):
+     counts[segment]+=1
+     for axis,d in enumerate(directions):
+      force=sign*d*rcs['force_body_n'][axis];need(force>=889.64-1e-7,'Requested multi-axis force missing or reversed');impulses[segment][axis]+=force*.02
+   if any(start+.1<t<=start+1.9 for start in (16,20,26)):need(max(abs(x) for x in rcs['force_body_n'])<1e-7,'Centered control retained translation')
+   if i%10==0:
+    v=f['trace'][i//10-1]['vehicle'];need(r['rcs']==v['rcs'] and r['aps']==v['ascent_engine'] and r['position_m']==v['position_m'] and r['velocity_m_s']==v['velocity_m_s'] and r['body_rate_rad_s']==v['body_rate_rad_s'],'Physical history differs')
+   previous=r
+  need(isolated_count==20 and lost_count==20,'Recovery interval missing')
+  need(all(n>=65 for n in counts) and all(x>1000 for segment in impulses for x in segment),'Insufficient real maneuver impulse')
+  end=f['final'];need(len(end['stage_events'])==1 and end['ascent_engine']['burned_kg']>0,'Initial powered staging missing')
+  need(rows[-1]['rcs']==end['rcs'] and rows[-1]['position_m']==end['position_m'],'Endpoint differs')
+  need(rows[-1]['lm']['channel30']&4 and end['ags_atca']['jet_words']==[0,0],'Unsafe final handback')
+  for n,rate,limit in (('LM',Fraction(1024000,12),1),('AGS',Fraction(1024000),106)):
+   c=f['clock_evidence']['computers'][n];epoch=Fraction(str(f['attachment_epoch']));start=c['start_cycles']-epoch*rate;stop=c['end_cycles']-(epoch+32)*rate
+   need(0<=start<=limit and 0<=stop<=limit and abs(stop-start)<=limit,'Original clock discontinuity')
+ except (KeyError,TypeError,IndexError,ValueError,StopIteration) as e:errors.append(str(e))
+ return dict(passed=not errors,failures=errors,hardware_qualification=False)

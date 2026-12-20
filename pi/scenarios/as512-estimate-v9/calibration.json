@@ -1,0 +1,44 @@
+{
+  "source_file": "references/AS512-flight-evaluation-NASA-TM-X-69534.pdf",
+  "source_sha256": "8e543894efef0d9a3862ded599001d1d9c83b0e5684f85dbe85abd981f2eaa42",
+  "pdf_pages": [
+    70,
+    73
+  ],
+  "printed_pages": [
+    "5-5",
+    "5-8"
+  ],
+  "inventories_lbm": {
+    "ignition": [
+      1431921.0,
+      3314388.0
+    ],
+    "release": [
+      1409906.0,
+      3239298.0
+    ],
+    "center_cutoff": [
+      182160.0,
+      398064.0
+    ],
+    "outboard_cutoff": [
+      26305.0,
+      36479.0
+    ]
+  },
+  "mean_main_flow_kg_s": 13249.521045819096,
+  "mean_mixture_ratio": 2.314187136427241,
+  "delay_s": 3.9422816441539332,
+  "equivalent_preflow_oxidizer_kg": 10951.157786500728,
+  "estimates": [
+    "Common ignition delay and 0.35 s chamber rise",
+    "Constant main-flow fit, no flight pressure/temperature curve",
+    "Common main-flow mixture ratio; preserves standard-condition relative engine flows",
+    "Startup excess LOX is symmetric zero-thrust expulsion",
+    "Fixed exponential tail from reported shutdown impulse",
+    "Equivalent inventory level thresholds and 20 ms circuit delay"
+  ],
+  "trajectory_used_for_fitting": false,
+  "independent_trajectory_validated": false
+}

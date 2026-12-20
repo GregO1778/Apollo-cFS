@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "source": {
+    "file": "references/Apollo-program-summary-19750013242.pdf",
+    "sha256": "68d0f3bb93fd1c4e4f3adf99d483e9161f14293a311e25aa6c31241bbbb84049",
+    "url": "https://ntrs.nasa.gov/citations/19750013242",
+    "pdf_page": 220,
+    "printed_page": "4-22",
+    "table": "4-IV"
+  },
+  "review": "Visual review of complete table, Apollo 17 column and footnote a, December 4, 2026",
+  "classification": "preflight_prediction",
+  "apollo17": {
+    "inertial_entry_speed_ft_s": 36090,
+    "relative_entry_speed_ft_s": 35502,
+    "inertial_entry_flight_path_deg": -6.49,
+    "lift_drag_ratio": 0.29,
+    "range_flown_nmi": 1190,
+    "entry_time_s": 801,
+    "maximum_heating_Btu_ft2_s": 346,
+    "total_reference_heat_Btu_ft2": 27939
+  },
+  "qualification": "These table values cannot establish measured historical trajectory agreement. Mission-report entry values require their own provenance resolution; numeric similarity is not independent corroboration.",
+  "affected_corpus_ids": [
+    "entry_interface"
+  ],
+  "measured_history_eligible": false
+}

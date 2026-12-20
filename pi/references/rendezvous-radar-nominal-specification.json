@@ -1,0 +1,27 @@
+{
+  "source": {
+    "title": "Apollo Experience Report: Lunar Module Landing Radar and Rendezvous Radar",
+    "report": "NASA TN D-6849",
+    "url": "https://ntrs.nasa.gov/api/citations/19720016521/downloads/19720016521.pdf",
+    "printed_page": 7,
+    "table": "II",
+    "scope": "nominal design specification, not Apollo 17 as-flown calibration"
+  },
+  "receiver_frequency_hz": 9792000000,
+  "receiver_gain_dbi": 32,
+  "beamwidth_deg_interval": [
+    3.3,
+    4
+  ],
+  "noise_figure_db": 10,
+  "minimum_signal_dbm": -122,
+  "minimum_range_m": 24.384,
+  "maximum_unambiguous_range_m": 750060,
+  "missing": [
+    "CSM transponder EIRP and aspect pattern",
+    "effective receiver bandwidth",
+    "measured antenna pattern",
+    "acquisition and tracking SNR thresholds",
+    "flight-specific alignment and servo response"
+  ]
+}

@@ -1,0 +1,193 @@
+{
+  "name": "LM original P06 standby and wake",
+  "duration": 10.1,
+  "events": [
+    {
+      "at": 2.0,
+      "computer": "LM",
+      "action": "input",
+      "address": 13,
+      "value": 18
+    },
+    {
+      "at": 2.2,
+      "computer": "LM",
+      "action": "input",
+      "address": 13,
+      "value": 0
+    },
+    {
+      "at": 2.3,
+      "computer": "LM",
+      "action": "input",
+      "address": 13,
+      "value": 17
+    },
+    {
+      "at": 2.5,
+      "computer": "LM",
+      "action": "input",
+      "address": 13,
+      "value": 0
+    },
+    {
+      "at": 2.6,
+      "computer": "LM",
+      "action": "input",
+      "address": 13,
+      "value": 3
+    },
+    {
+      "at": 2.8,
+      "computer": "LM",
+      "action": "input",
+      "address": 13,
+      "value": 0
+    },
+    {
+      "at": 2.9,
+      "computer": "LM",
+      "action": "input",
+      "address": 13,
+      "value": 7
+    },
+    {
+      "at": 3.1,
+      "computer": "LM",
+      "action": "input",
+      "address": 13,
+      "value": 0
+    },
+    {
+      "at": 3.2,
+      "computer": "LM",
+      "action": "input",
+      "address": 13,
+      "value": 28
+    },
+    {
+      "at": 3.4,
+      "computer": "LM",
+      "action": "input",
+      "address": 13,
+      "value": 0
+    },
+    {
+      "at": 3.5,
+      "computer": "LM",
+      "action": "input",
+      "address": 13,
+      "value": 16
+    },
+    {
+      "at": 3.7,
+      "computer": "LM",
+      "action": "input",
+      "address": 13,
+      "value": 0
+    },
+    {
+      "at": 3.8,
+      "computer": "LM",
+      "action": "input",
+      "address": 13,
+      "value": 6
+    },
+    {
+      "at": 4.0,
+      "computer": "LM",
+      "action": "input",
+      "address": 13,
+      "value": 0
+    },
+    {
+      "at": 4.1,
+      "computer": "LM",
+      "action": "input",
+      "address": 13,
+      "value": 28
+    },
+    {
+      "at": 4.3,
+      "computer": "LM",
+      "action": "input",
+      "address": 13,
+      "value": 0
+    },
+    {
+      "at": 4.9,
+      "computer": "LM",
+      "action": "input_bit",
+      "address": 6682,
+      "value": 0
+    },
+    {
+      "at": 6.9,
+      "computer": "LM",
+      "action": "input_bit",
+      "address": 6682,
+      "value": 1
+    },
+    {
+      "at": 8.0,
+      "computer": "LM",
+      "action": "input_bit",
+      "address": 6682,
+      "value": 0
+    },
+    {
+      "at": 10.0,
+      "computer": "LM",
+      "action": "input_bit",
+      "address": 6682,
+      "value": 1
+    }
+  ],
+  "checks": [
+    {
+      "at": 0,
+      "computer": "LM",
+      "path": [
+        "state",
+        "standby"
+      ],
+      "equals": 0
+    },
+    {
+      "at": 4.9,
+      "computer": "LM",
+      "path": [
+        "state",
+        "channel13"
+      ],
+      "equals": 1088
+    },
+    {
+      "at": 7,
+      "computer": "LM",
+      "path": [
+        "state",
+        "standby"
+      ],
+      "equals": 1
+    },
+    {
+      "at": 10.1,
+      "computer": "LM",
+      "path": [
+        "state",
+        "standby"
+      ],
+      "equals": 0
+    },
+    {
+      "at": 10.1,
+      "computer": "LM",
+      "path": [
+        "state",
+        "channel13"
+      ],
+      "equals": 0
+    }
+  ]
+}

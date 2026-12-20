@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "source": {
+    "file": "references/Apollo17-landing-simulation.pdf",
+    "sha256": "f9015037d7f97bb84268328aee855ee70099f3353fb002ed8d929cccdf83469c",
+    "url": "https://archive.org/download/apollo17landingd00miti/apollo17landingd00miti.pdf",
+    "kind": "Apollo-era independent simulation; not flight telemetry"
+  },
+  "program": "Luminary210",
+  "clock_zero": {
+    "calendar": "1972-12-07T02:53:00",
+    "time_scale": "U.T. as printed; not relabeled UTC or dynamical time",
+    "pdf_page": 15,
+    "printed_page": 9
+  },
+  "tephem": {
+    "words_octal": [
+      "00020",
+      "34666",
+      "32260"
+    ],
+    "address_octal": "1706",
+    "centiseconds": 4537038000,
+    "calendar_origin": "1971-07-01T00:00:00",
+    "pdf_page": 31,
+    "printed_page": 25
+  },
+  "clock_at_initial_state": {
+    "centiseconds": 40557663,
+    "pdf_page": 42,
+    "printed_page": 36,
+    "printed_scientific": "4.05576629999e5 seconds",
+    "setup_pdf_page": 15,
+    "setup_display_seconds": 405576.62,
+    "setup_to_runtime_tolerance_seconds": 0.011
+  },
+  "unresolved": [
+    "Universe EPOCH uses a distinct numeric time representation; its 44-second difference is not silently folded into AGC TEPHEM.",
+    "Complete reference frame and vehicle-parameter matching remains required before trajectory acceptance.",
+    "This document models zero slosh/bending and is not a measurement of Apollo 17 flight dynamics."
+  ]
+}

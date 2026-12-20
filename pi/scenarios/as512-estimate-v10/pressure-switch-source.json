@@ -1,0 +1,16 @@
+{
+  "source_file": "references/Saturn-V-SA507-flight-manual.pdf",
+  "sha256": "4ca06f415b6c9ebd2efd524d123bc1319b8a3168219572e56d139021c09268c2",
+  "pdf_page": 36,
+  "printed_page": "3-1",
+  "nominal_switch_fraction": {
+    "SIC": 0.9,
+    "SII": 0.65,
+    "SIVB": 0.65
+  },
+  "estimates": [
+    "Pressure is represented by normalized thrust",
+    "Physical release guard at two percent residual thrust"
+  ],
+  "AS512_pressure_calibration_verified": false
+}

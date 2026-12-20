@@ -1,0 +1,36 @@
+{
+  "scope": "Nominal software signal architecture; not flight calibration",
+  "flight_calibration_verified": false,
+  "sources": [
+    {
+      "path": "original/programs/Luminary210/P20-P25.agc",
+      "sha256": "9f4a1b1c854f39aa56b715d7e52f760200470e55ca1cca2fdc51d1c284a6cec6",
+      "routines": [
+        "RROUT",
+        "RRZEROSB",
+        "SETRRECR"
+      ],
+      "reviewed_facts": [
+        "channel 012 bit 14 enables auto tracking",
+        "RROUT emits changes from LASTxCMD, limited to signed 384",
+        "RRZEROSB asserts zero, waits 20 ms, clears CDUT/CDUS, removes zero, then waits 10 seconds in executed code"
+      ]
+    },
+    {
+      "url": "https://ibiblio.org/apollo/Documents/LMA790-3-LM10-ApolloOperationsHandbookLunarModuleLM10AndSubsequent-Volume1-SubsystemsData-SearchableText.pdf",
+      "pages": [
+        "2.2-7",
+        "2.2-8",
+        "2.2-28",
+        "2.2-29"
+      ],
+      "use": "Architecture only; no LM-12 measured calibration inferred"
+    }
+  ],
+  "unsatisfied_requirements": [
+    "LM-12 mount, signs, mechanical limits and measured servo response",
+    "Physical gyromotor/resolver/monopulse and transponder circuitry",
+    "Calibrated beam, terrain/backscatter and tracking uncertainty",
+    "Initialized original-flight autonomous radar acquisition"
+  ]
+}

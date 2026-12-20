@@ -1,0 +1,40 @@
+{
+  "source_file": "references/AS512-flight-evaluation-NASA-TM-X-69534.pdf",
+  "sha256": "8e543894efef0d9a3862ded599001d1d9c83b0e5684f85dbe85abd981f2eaa42",
+  "pdf_pages": [
+    227,
+    228
+  ],
+  "printed_pages": [
+    "16-3",
+    "16-4"
+  ],
+  "visually_reviewed": true,
+  "published": {
+    "sic_total_kg": 2285680.0,
+    "sic_total_lbm": 5039062.0,
+    "vehicle_total_kg": 2961860.0,
+    "sic_other_inventory_kg": {
+      "dry": 130342.0,
+      "oxidizer_below_tank": 21126.0,
+      "oxidizer_ullage": 191.0,
+      "fuel_in_tank": 645190.0,
+      "fuel_below_tank": 4318.0,
+      "fuel_ullage": 30.0,
+      "nitrogen": 36.0,
+      "helium": 288.0,
+      "frost": 635.0,
+      "retro_propellant": 1026.0,
+      "other": 239.0
+    }
+  },
+  "derived": {
+    "oxidizer_in_tank_kg": 1482259.0
+  },
+  "limitations": [
+    "The scanned kilogram LOX entry appears as 1492255, inconsistent with the stage total and pounds table (about 3.268 million lbm).",
+    "Use stage total minus all other kilogram inventory rows for LOX: 1482259 kg. This is derived, not a claim to read the damaged pounds digits exactly.",
+    "Listed rounded upper-stage components sum 2 kg below vehicle total; retain component sum, do not hide it in a tank.",
+    "Ancillary gases/frost/retro mass remains lumped inert until physical loss models are connected."
+  ]
+}

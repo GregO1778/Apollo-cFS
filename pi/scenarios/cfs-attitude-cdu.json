@@ -1,0 +1,277 @@
+{
+  "name": "Orientation-derived common CDU pulses",
+  "duration": 4,
+  "events": [],
+  "checks": [
+    {
+      "at": 2,
+      "computer": "LM",
+      "path": [
+        "state",
+        "cdu",
+        0
+      ],
+      "equals": 0
+    },
+    {
+      "at": 2,
+      "computer": "LM",
+      "path": [
+        "state",
+        "cdu",
+        1
+      ],
+      "equals": 0
+    },
+    {
+      "at": 2,
+      "computer": "LM",
+      "path": [
+        "state",
+        "cdu",
+        2
+      ],
+      "equals": 0
+    },
+    {
+      "at": 2,
+      "computer": "AGS",
+      "path": [
+        "state",
+        "angle_inputs",
+        0
+      ],
+      "equals": 0
+    },
+    {
+      "at": 2,
+      "computer": "AGS",
+      "path": [
+        "state",
+        "angle_inputs",
+        1
+      ],
+      "equals": 0
+    },
+    {
+      "at": 2,
+      "computer": "AGS",
+      "path": [
+        "state",
+        "angle_inputs",
+        2
+      ],
+      "equals": 0
+    },
+    {
+      "at": 2,
+      "computer": "CM",
+      "path": [
+        "state",
+        "cdu",
+        0
+      ],
+      "equals": 0
+    },
+    {
+      "at": 2,
+      "computer": "CM",
+      "path": [
+        "state",
+        "cdu",
+        1
+      ],
+      "equals": 0
+    },
+    {
+      "at": 2,
+      "computer": "CM",
+      "path": [
+        "state",
+        "cdu",
+        2
+      ],
+      "equals": 0
+    },
+    {
+      "at": 3,
+      "computer": "LM",
+      "path": [
+        "state",
+        "cdu",
+        0
+      ],
+      "equals": 5
+    },
+    {
+      "at": 3,
+      "computer": "LM",
+      "path": [
+        "state",
+        "cdu",
+        1
+      ],
+      "equals": 0
+    },
+    {
+      "at": 3,
+      "computer": "LM",
+      "path": [
+        "state",
+        "cdu",
+        2
+      ],
+      "equals": 0
+    },
+    {
+      "at": 3,
+      "computer": "AGS",
+      "path": [
+        "state",
+        "angle_inputs",
+        0
+      ],
+      "equals": 0
+    },
+    {
+      "at": 3,
+      "computer": "AGS",
+      "path": [
+        "state",
+        "angle_inputs",
+        1
+      ],
+      "equals": 20
+    },
+    {
+      "at": 3,
+      "computer": "AGS",
+      "path": [
+        "state",
+        "angle_inputs",
+        2
+      ],
+      "equals": 0
+    },
+    {
+      "at": 3,
+      "computer": "CM",
+      "path": [
+        "state",
+        "cdu",
+        0
+      ],
+      "equals": 0
+    },
+    {
+      "at": 3,
+      "computer": "CM",
+      "path": [
+        "state",
+        "cdu",
+        1
+      ],
+      "equals": 0
+    },
+    {
+      "at": 3,
+      "computer": "CM",
+      "path": [
+        "state",
+        "cdu",
+        2
+      ],
+      "equals": 0
+    },
+    {
+      "at": 4,
+      "computer": "LM",
+      "path": [
+        "state",
+        "cdu",
+        0
+      ],
+      "equals": 10
+    },
+    {
+      "at": 4,
+      "computer": "LM",
+      "path": [
+        "state",
+        "cdu",
+        1
+      ],
+      "equals": 0
+    },
+    {
+      "at": 4,
+      "computer": "LM",
+      "path": [
+        "state",
+        "cdu",
+        2
+      ],
+      "equals": 0
+    },
+    {
+      "at": 4,
+      "computer": "AGS",
+      "path": [
+        "state",
+        "angle_inputs",
+        0
+      ],
+      "equals": 0
+    },
+    {
+      "at": 4,
+      "computer": "AGS",
+      "path": [
+        "state",
+        "angle_inputs",
+        1
+      ],
+      "equals": 40
+    },
+    {
+      "at": 4,
+      "computer": "AGS",
+      "path": [
+        "state",
+        "angle_inputs",
+        2
+      ],
+      "equals": 0
+    },
+    {
+      "at": 4,
+      "computer": "CM",
+      "path": [
+        "state",
+        "cdu",
+        0
+      ],
+      "equals": 0
+    },
+    {
+      "at": 4,
+      "computer": "CM",
+      "path": [
+        "state",
+        "cdu",
+        1
+      ],
+      "equals": 0
+    },
+    {
+      "at": 4,
+      "computer": "CM",
+      "path": [
+        "state",
+        "cdu",
+        2
+      ],
+      "equals": 0
+    }
+  ]
+}

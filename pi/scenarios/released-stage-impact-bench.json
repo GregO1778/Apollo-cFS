@@ -1,0 +1,32 @@
+{
+  "attached_stage": {
+    "name": "descent-stage-regression-fixture",
+    "dry_mass_kg": 1000,
+    "fuel_kg": 500,
+    "separation_impulse_body_n_s": [
+      0,
+      0,
+      100000
+    ],
+    "carries_landing_radar": true
+  },
+  "radar": {
+    "target_position_m": [
+      1000,
+      0,
+      1747400
+    ],
+    "rendezvous_acquisition": {
+      "boresight_body": [
+        1,
+        0,
+        0
+      ],
+      "capture_half_angle_deg": 5,
+      "acquisition_seconds": 0.04,
+      "maximum_range_m": 2000,
+      "calibration_source": "Analytic regression fixture; not Apollo 17 flight calibration"
+    }
+  },
+  "altitude_m": 1
+}

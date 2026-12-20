@@ -1,0 +1,97 @@
+{
+  "clock": {
+    "range_time_zero_utc": "1972-12-07T05:33:00Z",
+    "grr_range_seconds": -16.96,
+    "preflight_gmt_seconds": 19963.04,
+    "encoded_preflight_gmt_seconds": 19963.0390625,
+    "encoding_error_seconds": -0.0009375000008731149,
+    "physical_grr_timing_verified": false
+  },
+  "initial_iu": {
+    "range_seconds": -16.96,
+    "frame": "PACSS13",
+    "position_m": [
+      6373381.813216249,
+      17953.6368546246,
+      471.0732226698601
+    ],
+    "velocity_m_s": [
+      0.0,
+      -10.718357530290863,
+      408.50018535607217
+    ],
+    "acceleration_m_s2": [
+      -0.026160527609466584,
+      -0.014263262620117102,
+      -0.00037424401209901637
+    ],
+    "provenance": "AS-512 report PACSS10/13; Fischer 1960 ellipsoid; archived GFP Earth rate",
+    "flight_calibration_verified": false
+  },
+  "frame": "PACSS13",
+  "flight_calibration_verified": false,
+  "limitations": [
+    "Caller vehicle, mounting and pad values remain unqualified",
+    "GM uses original GFP P.MU; supplied gravity harmonics are not inferred",
+    "No historical states are injected after initialization"
+  ],
+  "reconstruction_status": "engineering_APS_candidate_not_calibrated",
+  "mass_reconciliation": {
+    "component_sum_kg": 2971858.0000000005,
+    "printed_ignition_vehicle_kg": 2961860.0,
+    "difference_kg": 9998.000000000466,
+    "status": "published_aggregate_conflict",
+    "source": "Table 16-1, PDF page 227; component sum retained without fitting to conflicting aggregate"
+  },
+  "data_partition": {
+    "initialization": [
+      "GRR IU state and clocks",
+      "Initial component inventories"
+    ],
+    "calibration": [
+      "F1 standard performance table"
+    ],
+    "held_out": [
+      "Post-GRR trajectory state series",
+      "Cutoff and separation event times",
+      "Parking-orbit and injection checkpoints"
+    ],
+    "fit_performed": false,
+    "holdout_evaluated": false,
+    "policy": "Any future use of held-out values to tune parameters must reclassify those values as calibration and select a new validation subset before claiming independent validation."
+  },
+  "assumptions": {
+    "measured_or_published": [
+      "Table 16 initial mass inventories",
+      "Table 5-2 standard F1 performance at 35-38 s",
+      "GRR clock, IU reference position and Earth rotation",
+      "Table 16-10 axial dry centers and IU station",
+      "AS-512 Table 7-4 initial APS inventories; SA-507 manual section 6 nominal 150/70 lbf jets, 70 ms minimum firing and one-degree deadband (not AS-512 calibration)"
+    ],
+    "derived": [
+      "Initial inert remainder = reported stage mass minus listed fuel and oxidizer",
+      "Payload combines IU and spacecraft",
+      "COM pose from rigid IU lever"
+    ],
+    "estimated": [
+      "All inertia tensors; tank centers and fixed liquid geometry",
+      "Ancillary mass lumped with dry structure; no frost/vent mass loss",
+      "SII/SIVB performance, nozzle areas and all engine response times",
+      "Engine placement, center assignment and gimbal allocation",
+      "FCC gains, absence of bending/slosh filters, actuator lag/limits",
+      "ST124 mounting/sign/counter mapping",
+      "Exponential atmosphere, zero wind and constant drag area",
+      "Separation impulses/delays and breakwire travel",
+      "Mass at GRR approximated by ground-ignition inventory",
+      "APS lumped shared reservoirs separated from inert inventory; positions and inertias estimated",
+      "APS exhaust velocity 2850 m/s, valve lag 20/30 ms, rate gain 4 s and relay hysteresis estimated"
+    ],
+    "unimplemented": [
+      "APS separate fuel/oxidizer feed, redundant valve/electrical failures and gas/vent circuits",
+      "Physical restart preparation and settling",
+      "LES/spacecraft jettison mass changes",
+      "Timed resolver conversion"
+    ],
+    "validation_policy": "No trajectory measurements used for fitting yet; do not claim calibrated or independently validated."
+  }
+}

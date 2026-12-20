@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "source_file": "Apollo17-landing-simulation.pdf",
+  "source_sha256": "f9015037d7f97bb84268328aee855ee70099f3353fb002ed8d929cccdf83469c",
+  "scope": "Selected final setup overrides for the December 13, 1972 no-errors landing simulation; not a flight load certification",
+  "matrix": {
+    "pdf_page": 36,
+    "printed_page": 30,
+    "address_octal": "1731",
+    "words_octal": ["61124", "73630", "74533", "54523", "04773", "21241", "05701", "05675", "72446", "52252", "15666", "36072", "76641", "64630", "16534", "27432", "06177", "37327"],
+    "note": "Later REFSMMAT 2DEC* rows override the earlier PDF 31 listing; these final words also agree with the separately reviewed LM final E-load matrix."
+  },
+  "site_and_landing_time": {
+    "initial_pdf_page": 36,
+    "initial_address_octal": "2020",
+    "initial_words_octal": ["00252", "31724", "00145", "23640", "00110", "37410", "04663", "20221"],
+    "override_pdf_pages": [36, 37],
+    "final_address_octal": "2020",
+    "final_words_octal": ["00252", "27335", "00145", "23234", "00111", "04033", "04663", "23050"],
+    "initial_landing_time_seconds": 406898.09,
+    "final_landing_time_seconds": 406912.4,
+    "note": "The OCT records after END OF ITEPH, records 0606 through 0613, supersede ITEPH. RLS is Moon-fixed; it must not be used as an inertial vector without the original lunar rotation model."
+  },
+  "lm_state_uplink": {
+    "pdf_page": 37,
+    "printed_page": 31,
+    "staging_address_octal": "1501",
+    "identifier_octal": "77775",
+    "words_octal": ["77610", "71752", "77514", "43402", "77753", "67705", "63537", "74572", "07602", "35432", "10165", "06705", "04653", "22600"],
+    "epoch_seconds": 405600.0,
+    "frame": "AGC reference inertial axes, Moon sphere",
+    "note": "These are staging-buffer words, not proof of a committed navigation update. They are cataloged but NOT applied by the initial reference loader. Their epoch differs from the Universe physical initial state at 405576.63 seconds."
+  },
+  "unresolved": [
+    "Matching Universe physical state coordinates, ephemeris time and AGC reference axes requires further verification.",
+    "A stored REFSMMAT does not establish physical IMU alignment or its valid flag.",
+    "Complete guidance, vehicle, sensor and crew-procedure initialization remains required for independent trajectory reproduction."
+  ]
+}

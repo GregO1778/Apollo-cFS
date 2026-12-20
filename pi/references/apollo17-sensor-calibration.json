@@ -1,0 +1,136 @@
+{
+  "mission": "Apollo 17",
+  "source": "NASA JSC-07904, tables 8-IV and 8-V, printed pages 8-6 and 8-7",
+  "pdf_pages": [
+    120,
+    121
+  ],
+  "source_file": "Apollo17-mission-report.pdf",
+  "source_sha256": "198678144d0a2cf6ef31a8e02d0935e3f4d52b1d6dea26de120df810687e4872",
+  "verification": "Transcribed from visually inspected page images; vectors are source X, Y, Z order",
+  "pgns": {
+    "flight_load": {
+      "scale_error_ppm": [
+        -980,
+        -560,
+        -469
+      ],
+      "bias_cm_s2": [
+        1.64,
+        1.73,
+        1.6
+      ]
+    },
+    "power_up_to_surface": {
+      "bias_cm_s2": [
+        1.59,
+        1.69,
+        1.66
+      ]
+    },
+    "surface_power_up_to_lift_off": {
+      "bias_cm_s2": [
+        1.2,
+        2.06,
+        1.6
+      ]
+    },
+    "lift_off_through_rendezvous": {
+      "bias_cm_s2": [
+        1.21,
+        2.01,
+        1.6
+      ]
+    },
+    "note": "Bias update performed at 182:20. Inflight scale factors are not reported."
+  },
+  "ags": {
+    "preflight_mean": {
+      "bias_micro_g": [
+        74,
+        -212,
+        87
+      ],
+      "gyro_drift_deg_hr": [
+        0.02,
+        1.07,
+        0.2
+      ]
+    },
+    "preflight_standard_deviation": {
+      "bias_micro_g": [
+        11.2,
+        9.0,
+        23.1
+      ],
+      "gyro_drift_deg_hr": [
+        0.06,
+        0.04,
+        0.04
+      ]
+    },
+    "flight_load": {
+      "bias_micro_g": [
+        62,
+        -217,
+        62
+      ],
+      "gyro_drift_deg_hr": [
+        0,
+        1.01,
+        0.23
+      ]
+    },
+    "system_activation": {
+      "bias_micro_g": [
+        93,
+        -217,
+        0
+      ],
+      "gyro_drift_deg_hr": [
+        -0.32,
+        0.87,
+        0.63
+      ]
+    },
+    "post_landing": {
+      "bias_micro_g": null,
+      "gyro_drift_deg_hr": [
+        -0.33,
+        0.85,
+        0.07
+      ]
+    },
+    "pre_lift_off": {
+      "bias_micro_g": null,
+      "gyro_drift_deg_hr": [
+        -0.29,
+        0.8,
+        -0.98
+      ]
+    },
+    "post_ascent": {
+      "bias_micro_g": [
+        35,
+        -241,
+        38
+      ],
+      "gyro_drift_deg_hr": null
+    },
+    "post_docking": {
+      "bias_micro_g": [
+        37,
+        -242,
+        37
+      ],
+      "gyro_drift_deg_hr": null
+    },
+    "note": "Preflight means use 36 calibrations. Null denotes an unreported measurement."
+  },
+  "limitations": [
+    "Flight loads are compensation data, not proof of actual sensor error at every mission phase",
+    "Sensor axes require a verified spacecraft alignment before mission use",
+    "Reported gyroscope drift can be injected explicitly into the ASA pulse model; physical sensor mounting and flight compensation remain unverified",
+    "No antenna gain, receiver threshold, tracking-loop or terrain calibration is supplied here"
+  ]
+}

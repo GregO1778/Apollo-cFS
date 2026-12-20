@@ -1,0 +1,1582 @@
+{
+  "propulsion": {
+    "stages": {
+      "SIC": {
+        "dry_kg": 133403.0,
+        "fuel_kg": 649508.0,
+        "oxidizer_kg": 1503385.0,
+        "mixture_ratio": 2.314187136427241,
+        "engine_thrust_n": 6882747.72996447,
+        "engine_flow_kg_s": 2646.2968838066554,
+        "rise_s": 0.35,
+        "fall_s": 0.3587709844848002,
+        "engines": [
+          {
+            "engine_thrust_n": 6882747.72996447,
+            "engine_flow_kg_s": 2646.2968838066554,
+            "mixture_ratio": 2.314187136427241,
+            "rise_s": 0.35,
+            "fall_s": 0.3587709844848002,
+            "nozzle": {
+              "exit_area_m2": 11.250925240562546,
+              "reference_pressure_pa": 101325.0
+            }
+          },
+          {
+            "engine_thrust_n": 6878207.658902488,
+            "engine_flow_kg_s": 2637.047331608799,
+            "mixture_ratio": 2.314187136427241,
+            "rise_s": 0.35,
+            "fall_s": 0.3587709844848002,
+            "nozzle": {
+              "exit_area_m2": 11.250925240562546,
+              "reference_pressure_pa": 101325.0
+            }
+          },
+          {
+            "engine_thrust_n": 6914528.227398342,
+            "engine_flow_kg_s": 2655.546436004511,
+            "mixture_ratio": 2.314187136427241,
+            "rise_s": 0.35,
+            "fall_s": 0.3587709844848002,
+            "nozzle": {
+              "exit_area_m2": 11.250925240562546,
+              "reference_pressure_pa": 101325.0
+            }
+          },
+          {
+            "engine_thrust_n": 6919068.298460325,
+            "engine_flow_kg_s": 2655.546436004511,
+            "mixture_ratio": 2.314187136427241,
+            "rise_s": 0.35,
+            "fall_s": 0.3587709844848002,
+            "nozzle": {
+              "exit_area_m2": 11.250925240562546,
+              "reference_pressure_pa": 101325.0
+            }
+          },
+          {
+            "engine_thrust_n": 6905448.085274379,
+            "engine_flow_kg_s": 2655.0839583946185,
+            "mixture_ratio": 2.314187136427241,
+            "rise_s": 0.35,
+            "fall_s": 0.37023065777057157,
+            "nozzle": {
+              "exit_area_m2": 11.250925240562546,
+              "reference_pressure_pa": 101325.0
+            }
+          }
+        ],
+        "center_engine_index": 4,
+        "separation_delay_s": 0.03,
+        "engine_out_fraction": 0.9,
+        "aft_interstage_kg": 0.0,
+        "ignition_delay_s": 3.9422816441539332,
+        "ground_preflow": {
+          "fuel_kg": 0.0,
+          "oxidizer_kg": 10951.157786500728,
+          "provenance": "Equivalent constant symmetric pre-ignition LOX expulsion fitted to Table 5-3; estimated mechanism and zero net thrust, not measured valve flow"
+        },
+        "level_cutoff": {
+          "fuel_kg": 11931.747292850001,
+          "oxidizer_kg": 16546.596065230002,
+          "delay_s": 0.02,
+          "provenance": "Equivalent inventory thresholds from Table 5-3 OECO; estimated 20 ms circuit delay. Actual enable remains original selector controlled."
+        },
+        "separation_thrust_fraction": 0.02
+      },
+      "SII": {
+        "dry_kg": 40542.0,
+        "fuel_kg": 72778.0,
+        "oxidizer_kg": 382874.0,
+        "mixture_ratio": 5.5,
+        "engine_thrust_n": 1029046.2506084256,
+        "engine_flow_kg_s": 248.8770615716,
+        "rise_s": 0.998877308377479,
+        "fall_s": 0.25,
+        "engines": [
+          {
+            "engine_thrust_n": 1029046.2506084256,
+            "engine_flow_kg_s": 248.8770615716,
+            "mixture_ratio": 5.5,
+            "rise_s": 0.998877308377479,
+            "fall_s": 0.25,
+            "nozzle": {
+              "exit_area_m2": 4.5,
+              "reference_pressure_pa": 0.0
+            }
+          },
+          {
+            "engine_thrust_n": 1029046.2506084256,
+            "engine_flow_kg_s": 248.8770615716,
+            "mixture_ratio": 5.5,
+            "rise_s": 0.998877308377479,
+            "fall_s": 0.25,
+            "nozzle": {
+              "exit_area_m2": 4.5,
+              "reference_pressure_pa": 0.0
+            }
+          },
+          {
+            "engine_thrust_n": 1029046.2506084256,
+            "engine_flow_kg_s": 248.8770615716,
+            "mixture_ratio": 5.5,
+            "rise_s": 0.998877308377479,
+            "fall_s": 0.25,
+            "nozzle": {
+              "exit_area_m2": 4.5,
+              "reference_pressure_pa": 0.0
+            }
+          },
+          {
+            "engine_thrust_n": 1029046.2506084256,
+            "engine_flow_kg_s": 248.8770615716,
+            "mixture_ratio": 5.5,
+            "rise_s": 0.998877308377479,
+            "fall_s": 0.25,
+            "nozzle": {
+              "exit_area_m2": 4.5,
+              "reference_pressure_pa": 0.0
+            }
+          },
+          {
+            "engine_thrust_n": 1029046.2506084256,
+            "engine_flow_kg_s": 248.8770615716,
+            "mixture_ratio": 5.5,
+            "rise_s": 0.998877308377479,
+            "fall_s": 0.25,
+            "nozzle": {
+              "exit_area_m2": 4.5,
+              "reference_pressure_pa": 0.0
+            }
+          }
+        ],
+        "center_engine_index": 4,
+        "separation_delay_s": 0.03,
+        "engine_out_fraction": 0.65,
+        "aft_interstage_kg": 3908.0,
+        "mixture_control": {
+          "initial": "low",
+          "high": {
+            "engine_thrust_n": 1029046.2506084256,
+            "engine_flow_kg_s": 248.8770615716,
+            "mixture_ratio": 5.5
+          },
+          "low": {
+            "engine_thrust_n": 875197.6113011376,
+            "engine_flow_kg_s": 211.6824463480372,
+            "mixture_ratio": 4.8
+          },
+          "transition_s": 0.5,
+          "provenance": "NASA TM X-69534 p6-3 reconstructed high total thrust/flow and four-engine low thrust; estimated equal split, constant 421.6 s low Isp, 0.5 s transition; GFP high5.5/low4.8 selectors; initial low per report section6.6; no trajectory fitting"
+        },
+        "ignition_delay_s": 1.0,
+        "separation_thrust_fraction": 0.02,
+        "level_cutoff": {
+          "fuel_kg": null,
+          "oxidizer_kg": 2453.1128370385295,
+          "delay_s": 1.5,
+          "provenance": "AS-512 report 6-10/6-12 and Table16-3; equivalent threshold from 1402 kg lumped cutoff LOX plus 1.5 s configured four-engine low-mode flow; point-sensor measurement unavailable"
+        }
+      },
+      "SIVB": {
+        "dry_kg": 11812.810472748,
+        "fuel_kg": 19845.0,
+        "oxidizer_kg": 88738.0,
+        "mixture_ratio": 5.0182591295647825,
+        "engine_thrust_n": 915430.6637557651,
+        "engine_flow_kg_s": 218.2777202914,
+        "rise_s": 2.537162907110349,
+        "fall_s": 0.22546975903438826,
+        "engines": [
+          {
+            "engine_thrust_n": 915430.6637557651,
+            "engine_flow_kg_s": 218.2777202914,
+            "mixture_ratio": 5.0182591295647825,
+            "rise_s": 2.537162907110349,
+            "fall_s": 0.22546975903438826,
+            "nozzle": {
+              "exit_area_m2": 4.5,
+              "reference_pressure_pa": 0.0
+            }
+          }
+        ],
+        "center_engine_index": 0,
+        "separation_delay_s": 0.03,
+        "engine_out_fraction": 0.65,
+        "aft_interstage_kg": 0.0,
+        "ignition_delay_s": 3.0,
+        "mixture_control": {
+          "initial": "high",
+          "high": {
+            "engine_thrust_n": 915430.6637557651,
+            "engine_flow_kg_s": 218.2777202914,
+            "mixture_ratio": 5.0182591295647825
+          },
+          "low": {
+            "engine_thrust_n": 836598.8473182961,
+            "engine_flow_kg_s": 199.4808524786,
+            "mixture_ratio": 4.5
+          },
+          "transition_s": 0.5,
+          "provenance": "AS-512 Table7-1 first-burn thrust and component flows; estimated open4.5 constant fuel flow/Isp and0.5s valve response; pneumatic-power hold from report7.9; no trajectory fitting"
+        },
+        "separation_thrust_fraction": 0.02
+      }
+    },
+    "payload_kg": 54765.0,
+    "ullage": [
+      {
+        "propellant_kg": 149.640122863,
+        "thrust_n": 311.37551306823497,
+        "flow_kg_s": 0.10925456598885437,
+        "rise_s": 0.02,
+        "fall_s": 0.03,
+        "attitude_engines": [
+          {
+            "thrust_n": 667.233242289075,
+            "flow_kg_s": 0.23411692711897367,
+            "rise_s": 0.02,
+            "fall_s": 0.03
+          },
+          {
+            "thrust_n": 667.233242289075,
+            "flow_kg_s": 0.23411692711897367,
+            "rise_s": 0.02,
+            "fall_s": 0.03
+          },
+          {
+            "thrust_n": 667.233242289075,
+            "flow_kg_s": 0.23411692711897367,
+            "rise_s": 0.02,
+            "fall_s": 0.03
+          }
+        ]
+      },
+      {
+        "propellant_kg": 149.549404389,
+        "thrust_n": 311.37551306823497,
+        "flow_kg_s": 0.10925456598885437,
+        "rise_s": 0.02,
+        "fall_s": 0.03,
+        "attitude_engines": [
+          {
+            "thrust_n": 667.233242289075,
+            "flow_kg_s": 0.23411692711897367,
+            "rise_s": 0.02,
+            "fall_s": 0.03
+          },
+          {
+            "thrust_n": 667.233242289075,
+            "flow_kg_s": 0.23411692711897367,
+            "rise_s": 0.02,
+            "fall_s": 0.03
+          },
+          {
+            "thrust_n": 667.233242289075,
+            "flow_kg_s": 0.23411692711897367,
+            "rise_s": 0.02,
+            "fall_s": 0.03
+          }
+        ]
+      }
+    ],
+    "start_preparation": {
+      "settling_acceleration_m_s2": 0.002,
+      "settling_tau_s": 8.0,
+      "dispersal_tau_s": 60.0,
+      "chill_tau_s": 30.0,
+      "warm_tau_s": 300.0,
+      "recharge_tau_s": 5.0,
+      "initial_settled": 1.0,
+      "initial_chill": 1.0,
+      "initial_charge": 1.0,
+      "minimum_settled": 0.8,
+      "minimum_chill": 0.8,
+      "minimum_charge": 0.8,
+      "charge_per_start": 0.8,
+      "provenance": "Documented engineering estimates for bounded settling/chill/start-charge dynamics; initial conditioned ground state; GFP_DATA_PACK selector addresses; not measured flight calibration"
+    }
+  },
+  "geometry": {
+    "SIC_dry": {
+      "center_body_m": [
+        9.314,
+        0.0,
+        0.0
+      ],
+      "inertia_per_kg_m2": [
+        [
+          12.5,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          22.583333333333332,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          22.583333333333332
+        ]
+      ]
+    },
+    "SIC_fuel": {
+      "center_body_m": [
+        15.0,
+        0.0,
+        0.0
+      ],
+      "inertia_per_kg_m2": [
+        [
+          12.5,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          22.583333333333332,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          22.583333333333332
+        ]
+      ]
+    },
+    "SIC_oxidizer": {
+      "center_body_m": [
+        28.0,
+        0.0,
+        0.0
+      ],
+      "inertia_per_kg_m2": [
+        [
+          12.5,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          22.583333333333332,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          22.583333333333332
+        ]
+      ]
+    },
+    "SII_dry": {
+      "center_body_m": [
+        47.894,
+        0.0,
+        0.0
+      ],
+      "inertia_per_kg_m2": [
+        [
+          12.5,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          13.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          13.0
+        ]
+      ]
+    },
+    "SII_fuel": {
+      "center_body_m": [
+        54.0,
+        0.0,
+        0.0
+      ],
+      "inertia_per_kg_m2": [
+        [
+          12.5,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          13.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          13.0
+        ]
+      ]
+    },
+    "SII_oxidizer": {
+      "center_body_m": [
+        45.0,
+        0.0,
+        0.0
+      ],
+      "inertia_per_kg_m2": [
+        [
+          12.5,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          13.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          13.0
+        ]
+      ]
+    },
+    "SIVB_dry": {
+      "center_body_m": [
+        72.527,
+        0.0,
+        0.0
+      ],
+      "inertia_per_kg_m2": [
+        [
+          5.444999999999999,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          5.722499999999999,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          5.722499999999999
+        ]
+      ]
+    },
+    "SIVB_fuel": {
+      "center_body_m": [
+        77.0,
+        0.0,
+        0.0
+      ],
+      "inertia_per_kg_m2": [
+        [
+          5.444999999999999,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          5.722499999999999,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          5.722499999999999
+        ]
+      ]
+    },
+    "SIVB_oxidizer": {
+      "center_body_m": [
+        71.0,
+        0.0,
+        0.0
+      ],
+      "inertia_per_kg_m2": [
+        [
+          5.444999999999999,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          5.722499999999999,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          5.722499999999999
+        ]
+      ]
+    },
+    "payload": {
+      "center_body_m": [
+        89.96975728730547,
+        0.0,
+        0.0
+      ],
+      "inertia_per_kg_m2": [
+        [
+          2.13862271901414,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          16.598536677416234,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          16.598536677416234
+        ]
+      ]
+    },
+    "SII_AFT": {
+      "center_body_m": [
+        41.76,
+        0.0,
+        0.0
+      ],
+      "inertia_per_kg_m2": [
+        [
+          25.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          15.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          15.0
+        ]
+      ]
+    },
+    "SIVB_APS1": {
+      "center_body_m": [
+        67.0,
+        0.0,
+        3.3
+      ],
+      "inertia_per_kg_m2": [
+        [
+          0.1,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.1,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.1
+        ]
+      ]
+    },
+    "SIVB_APS2": {
+      "center_body_m": [
+        67.0,
+        0.0,
+        -3.3
+      ],
+      "inertia_per_kg_m2": [
+        [
+          0.1,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.1,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.1
+        ]
+      ]
+    },
+    "TOWER": {
+      "center_body_m": [
+        105.0,
+        0.0,
+        0.0
+      ],
+      "inertia_per_kg_m2": [
+        [
+          0.3,
+          0,
+          0
+        ],
+        [
+          0,
+          12.0,
+          0
+        ],
+        [
+          0,
+          0,
+          12.0
+        ]
+      ]
+    }
+  },
+  "engines": {
+    "SIC": [
+      {
+        "location_body_m": [
+          0.0,
+          3.0,
+          0.0
+        ],
+        "engine_to_body": [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "allocation": [
+          [
+            1.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "pitch_actuator": {
+          "time_constant_s": 0.08,
+          "rate_limit_rad_s": 0.08726646259971647,
+          "angle_limit_rad": 0.10471975511965978,
+          "initial_rad": 0.0,
+          "provenance": "Engineering estimate; uncalibrated actuator response"
+        },
+        "yaw_actuator": {
+          "time_constant_s": 0.08,
+          "rate_limit_rad_s": 0.08726646259971647,
+          "angle_limit_rad": 0.10471975511965978,
+          "initial_rad": 0.0,
+          "provenance": "Engineering estimate; uncalibrated actuator response"
+        }
+      },
+      {
+        "location_body_m": [
+          0.0,
+          0.0,
+          3.0
+        ],
+        "engine_to_body": [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "allocation": [
+          [
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            1.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "pitch_actuator": {
+          "time_constant_s": 0.08,
+          "rate_limit_rad_s": 0.08726646259971647,
+          "angle_limit_rad": 0.10471975511965978,
+          "initial_rad": 0.0,
+          "provenance": "Engineering estimate; uncalibrated actuator response"
+        },
+        "yaw_actuator": {
+          "time_constant_s": 0.08,
+          "rate_limit_rad_s": 0.08726646259971647,
+          "angle_limit_rad": 0.10471975511965978,
+          "initial_rad": 0.0,
+          "provenance": "Engineering estimate; uncalibrated actuator response"
+        }
+      },
+      {
+        "location_body_m": [
+          0.0,
+          -3.0,
+          0.0
+        ],
+        "engine_to_body": [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "allocation": [
+          [
+            -1.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "pitch_actuator": {
+          "time_constant_s": 0.08,
+          "rate_limit_rad_s": 0.08726646259971647,
+          "angle_limit_rad": 0.10471975511965978,
+          "initial_rad": 0.0,
+          "provenance": "Engineering estimate; uncalibrated actuator response"
+        },
+        "yaw_actuator": {
+          "time_constant_s": 0.08,
+          "rate_limit_rad_s": 0.08726646259971647,
+          "angle_limit_rad": 0.10471975511965978,
+          "initial_rad": 0.0,
+          "provenance": "Engineering estimate; uncalibrated actuator response"
+        }
+      },
+      {
+        "location_body_m": [
+          0.0,
+          0.0,
+          -3.0
+        ],
+        "engine_to_body": [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "allocation": [
+          [
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            -1.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "pitch_actuator": {
+          "time_constant_s": 0.08,
+          "rate_limit_rad_s": 0.08726646259971647,
+          "angle_limit_rad": 0.10471975511965978,
+          "initial_rad": 0.0,
+          "provenance": "Engineering estimate; uncalibrated actuator response"
+        },
+        "yaw_actuator": {
+          "time_constant_s": 0.08,
+          "rate_limit_rad_s": 0.08726646259971647,
+          "angle_limit_rad": 0.10471975511965978,
+          "initial_rad": 0.0,
+          "provenance": "Engineering estimate; uncalibrated actuator response"
+        }
+      },
+      {
+        "location_body_m": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "engine_to_body": [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "allocation": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ],
+        "pitch_actuator": {
+          "time_constant_s": 0.08,
+          "rate_limit_rad_s": 0.08726646259971647,
+          "angle_limit_rad": 0.10471975511965978,
+          "initial_rad": 0.0,
+          "provenance": "Engineering estimate; uncalibrated actuator response"
+        },
+        "yaw_actuator": {
+          "time_constant_s": 0.08,
+          "rate_limit_rad_s": 0.08726646259971647,
+          "angle_limit_rad": 0.10471975511965978,
+          "initial_rad": 0.0,
+          "provenance": "Engineering estimate; uncalibrated actuator response"
+        }
+      }
+    ],
+    "SII": [
+      {
+        "location_body_m": [
+          42.0,
+          3.0,
+          0.0
+        ],
+        "engine_to_body": [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "allocation": [
+          [
+            1.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "pitch_actuator": {
+          "time_constant_s": 0.08,
+          "rate_limit_rad_s": 0.08726646259971647,
+          "angle_limit_rad": 0.10471975511965978,
+          "initial_rad": 0.0,
+          "provenance": "Engineering estimate; uncalibrated actuator response"
+        },
+        "yaw_actuator": {
+          "time_constant_s": 0.08,
+          "rate_limit_rad_s": 0.08726646259971647,
+          "angle_limit_rad": 0.10471975511965978,
+          "initial_rad": 0.0,
+          "provenance": "Engineering estimate; uncalibrated actuator response"
+        }
+      },
+      {
+        "location_body_m": [
+          42.0,
+          0.0,
+          3.0
+        ],
+        "engine_to_body": [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "allocation": [
+          [
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            1.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "pitch_actuator": {
+          "time_constant_s": 0.08,
+          "rate_limit_rad_s": 0.08726646259971647,
+          "angle_limit_rad": 0.10471975511965978,
+          "initial_rad": 0.0,
+          "provenance": "Engineering estimate; uncalibrated actuator response"
+        },
+        "yaw_actuator": {
+          "time_constant_s": 0.08,
+          "rate_limit_rad_s": 0.08726646259971647,
+          "angle_limit_rad": 0.10471975511965978,
+          "initial_rad": 0.0,
+          "provenance": "Engineering estimate; uncalibrated actuator response"
+        }
+      },
+      {
+        "location_body_m": [
+          42.0,
+          -3.0,
+          0.0
+        ],
+        "engine_to_body": [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "allocation": [
+          [
+            -1.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "pitch_actuator": {
+          "time_constant_s": 0.08,
+          "rate_limit_rad_s": 0.08726646259971647,
+          "angle_limit_rad": 0.10471975511965978,
+          "initial_rad": 0.0,
+          "provenance": "Engineering estimate; uncalibrated actuator response"
+        },
+        "yaw_actuator": {
+          "time_constant_s": 0.08,
+          "rate_limit_rad_s": 0.08726646259971647,
+          "angle_limit_rad": 0.10471975511965978,
+          "initial_rad": 0.0,
+          "provenance": "Engineering estimate; uncalibrated actuator response"
+        }
+      },
+      {
+        "location_body_m": [
+          42.0,
+          0.0,
+          -3.0
+        ],
+        "engine_to_body": [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "allocation": [
+          [
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            -1.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "pitch_actuator": {
+          "time_constant_s": 0.08,
+          "rate_limit_rad_s": 0.08726646259971647,
+          "angle_limit_rad": 0.10471975511965978,
+          "initial_rad": 0.0,
+          "provenance": "Engineering estimate; uncalibrated actuator response"
+        },
+        "yaw_actuator": {
+          "time_constant_s": 0.08,
+          "rate_limit_rad_s": 0.08726646259971647,
+          "angle_limit_rad": 0.10471975511965978,
+          "initial_rad": 0.0,
+          "provenance": "Engineering estimate; uncalibrated actuator response"
+        }
+      },
+      {
+        "location_body_m": [
+          42.0,
+          0.0,
+          0.0
+        ],
+        "engine_to_body": [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "allocation": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ],
+        "pitch_actuator": {
+          "time_constant_s": 0.08,
+          "rate_limit_rad_s": 0.08726646259971647,
+          "angle_limit_rad": 0.10471975511965978,
+          "initial_rad": 0.0,
+          "provenance": "Engineering estimate; uncalibrated actuator response"
+        },
+        "yaw_actuator": {
+          "time_constant_s": 0.08,
+          "rate_limit_rad_s": 0.08726646259971647,
+          "angle_limit_rad": 0.10471975511965978,
+          "initial_rad": 0.0,
+          "provenance": "Engineering estimate; uncalibrated actuator response"
+        }
+      }
+    ],
+    "SIVB": [
+      {
+        "location_body_m": [
+          67.0,
+          0.0,
+          0.0
+        ],
+        "engine_to_body": [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "allocation": [
+          [
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "pitch_actuator": {
+          "time_constant_s": 0.08,
+          "rate_limit_rad_s": 0.08726646259971647,
+          "angle_limit_rad": 0.10471975511965978,
+          "initial_rad": 0.0,
+          "provenance": "Engineering estimate; uncalibrated actuator response"
+        },
+        "yaw_actuator": {
+          "time_constant_s": 0.08,
+          "rate_limit_rad_s": 0.08726646259971647,
+          "angle_limit_rad": 0.10471975511965978,
+          "initial_rad": 0.0,
+          "provenance": "Engineering estimate; uncalibrated actuator response"
+        }
+      }
+    ]
+  },
+  "fcc": {
+    "banks": {
+      "INITIAL": {
+        "roll": {
+          "attitude_gain": 0.5,
+          "rate_gain_s": 0.7,
+          "attitude_sections": [],
+          "rate_sections": []
+        },
+        "pitch": {
+          "attitude_gain": 0.5,
+          "rate_gain_s": 0.7,
+          "attitude_sections": [],
+          "rate_sections": []
+        },
+        "yaw": {
+          "attitude_gain": 0.5,
+          "rate_gain_s": 0.7,
+          "attitude_sections": [],
+          "rate_sections": []
+        }
+      },
+      "1": {
+        "roll": {
+          "attitude_gain": 0.5,
+          "rate_gain_s": 0.7,
+          "attitude_sections": [],
+          "rate_sections": []
+        },
+        "pitch": {
+          "attitude_gain": 0.5,
+          "rate_gain_s": 0.7,
+          "attitude_sections": [],
+          "rate_sections": []
+        },
+        "yaw": {
+          "attitude_gain": 0.5,
+          "rate_gain_s": 0.7,
+          "attitude_sections": [],
+          "rate_sections": []
+        }
+      },
+      "2": {
+        "roll": {
+          "attitude_gain": 0.5,
+          "rate_gain_s": 0.7,
+          "attitude_sections": [],
+          "rate_sections": []
+        },
+        "pitch": {
+          "attitude_gain": 0.5,
+          "rate_gain_s": 0.7,
+          "attitude_sections": [],
+          "rate_sections": []
+        },
+        "yaw": {
+          "attitude_gain": 0.5,
+          "rate_gain_s": 0.7,
+          "attitude_sections": [],
+          "rate_sections": []
+        }
+      },
+      "3": {
+        "roll": {
+          "attitude_gain": 0.5,
+          "rate_gain_s": 0.7,
+          "attitude_sections": [],
+          "rate_sections": []
+        },
+        "pitch": {
+          "attitude_gain": 0.5,
+          "rate_gain_s": 0.7,
+          "attitude_sections": [],
+          "rate_sections": []
+        },
+        "yaw": {
+          "attitude_gain": 0.5,
+          "rate_gain_s": 0.7,
+          "attitude_sections": [],
+          "rate_sections": []
+        }
+      }
+    },
+    "initial_bank": "INITIAL",
+    "state_on_select": "retain",
+    "provenance": "Engineering estimate Kp=0.5, Kd=0.7 s, no historical trajectory fitting"
+  },
+  "selector_banks": {
+    "1": "1",
+    "2": "2",
+    "3": "3"
+  },
+  "initial_ladder_words": [
+    0,
+    0,
+    0
+  ],
+  "position_m": [
+    6373329.800608861,
+    17953.636854627253,
+    471.0732227709007
+  ],
+  "velocity_m_s": [
+    -6.461781379155222e-12,
+    -10.718270192954312,
+    408.49685673790384
+  ],
+  "body_to_inertial": [
+    0.9999139845465311,
+    -0.013115773262736764,
+    0.0,
+    0.0
+  ],
+  "body_rate_rad_s": [
+    3.491617172140185e-05,
+    -6.393031108826712e-05,
+    -3.3571588240799175e-06
+  ],
+  "radius_m": 6378166.0,
+  "mu_m3_s2": 398603200000000.0,
+  "gravity": null,
+  "atmosphere": {
+    "radius_m": 6378166.0,
+    "angular_velocity_inertial_rad_s": [
+      3.491617172140185e-05,
+      -6.399637194853765e-05,
+      -1.679157121037784e-06
+    ],
+    "profile": [
+      {
+        "altitude_m": -1000.0,
+        "density_kg_m3": 1.377937619667204,
+        "pressure_pa": 116884.97310774679,
+        "wind_inertial_m_s": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "altitude_m": 0.0,
+        "density_kg_m3": 1.225,
+        "pressure_pa": 101325.0,
+        "wind_inertial_m_s": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "altitude_m": 5000.0,
+        "density_kg_m3": 0.6802503069273894,
+        "pressure_pa": 49602.80865460828,
+        "wind_inertial_m_s": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "altitude_m": 10000.0,
+        "density_kg_m3": 0.3777473306733123,
+        "pressure_pa": 24282.641267462932,
+        "wind_inertial_m_s": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "altitude_m": 20000.0,
+        "density_kg_m3": 0.1164841190455614,
+        "pressure_pa": 5819.360147291328,
+        "wind_inertial_m_s": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "altitude_m": 40000.0,
+        "density_kg_m3": 0.011076367338628997,
+        "pressure_pa": 334.22109572052847,
+        "wind_inertial_m_s": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "altitude_m": 60000.0,
+        "density_kg_m3": 0.0010532415442165136,
+        "pressure_pa": 19.195192941723008,
+        "wind_inertial_m_s": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "altitude_m": 80000.0,
+        "density_kg_m3": 0.00010015176605734467,
+        "pressure_pa": 1.102430207990433,
+        "wind_inertial_m_s": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "altitude_m": 100000.0,
+        "density_kg_m3": 0.0,
+        "pressure_pa": 0.0,
+        "wind_inertial_m_s": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "altitude_m": 200000.0,
+        "density_kg_m3": 0.0,
+        "pressure_pa": 0.0,
+        "wind_inertial_m_s": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "altitude_m": 1000000.0,
+        "density_kg_m3": 0.0,
+        "pressure_pa": 0.0,
+        "wind_inertial_m_s": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "altitude_m": 100000000.0,
+        "density_kg_m3": 0.0,
+        "pressure_pa": 0.0,
+        "wind_inertial_m_s": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "stages": {
+      "SIC": {
+        "drag_area_m2": 40.0,
+        "center_body_m": [
+          70.0,
+          0.0,
+          0.0
+        ]
+      },
+      "SII": {
+        "drag_area_m2": 40.0,
+        "center_body_m": [
+          75.0,
+          0.0,
+          0.0
+        ]
+      },
+      "SIVB": {
+        "drag_area_m2": 17.0,
+        "center_body_m": [
+          75.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "provenance": "Engineering estimate: exponential atmosphere, zero wind, constant CdA; not reconstructed mission weather"
+  },
+  "releases": {
+    "SIC": {
+      "retained_impulse_body_ns": [
+        1000.0,
+        0.0,
+        0.0
+      ],
+      "application_point_body_m": [
+        42.0,
+        0.0,
+        0.0
+      ]
+    },
+    "SII": {
+      "retained_impulse_body_ns": [
+        1000.0,
+        0.0,
+        0.0
+      ],
+      "application_point_body_m": [
+        66.0,
+        0.0,
+        0.0
+      ]
+    },
+    "SII_AFT": {
+      "retained_impulse_body_ns": [
+        1000.0,
+        0.0,
+        0.0
+      ],
+      "application_point_body_m": [
+        66.0,
+        0.0,
+        0.0
+      ]
+    },
+    "TOWER": {
+      "retained_impulse_body_ns": [
+        -100.0,
+        0,
+        0
+      ],
+      "application_point_body_m": [
+        100.0,
+        0,
+        0
+      ]
+    }
+  },
+  "provenance": "AS-512 mission-scale starting estimate v1; published mass/F1 anchors, documented estimated geometry/control/atmosphere; not calibrated; optional estimated physical APS, known inventory split from inert mass; source-anchored S-II EMR candidate with documented response/flow estimates; J-2 performance anchors with fitted integral response and estimated ignition/valve dynamics; S-IC component inventory/startup/cutoff fit; independent trajectory NOT fitted; nominal SA-507 thrust-OK switches with separate estimated two-percent release guard; optional crew LET/BPC jettison; original initial payload COM/inertia preserved; source S-II 1.5 s depletion delay with documented equivalent mass threshold; estimated fixed F-1 flight thrust from independent Fig5-3 endpoints, not trajectory fitting",
+  "ullage_mounts": [
+    {
+      "location_body_m": [
+        67.0,
+        0.0,
+        3.3
+      ],
+      "direction_body": [
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "location_body_m": [
+        67.0,
+        0.0,
+        -3.3
+      ],
+      "direction_body": [
+        1.0,
+        0.0,
+        0.0
+      ]
+    }
+  ],
+  "aps_control": {
+    "attitude_gain": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "rate_gain_s": [
+      20.0,
+      20.0,
+      20.0
+    ],
+    "on_threshold_rad": 0.017453292519943295,
+    "off_threshold_rad": 0.008726646259971648,
+    "minimum_on_s": 0.07,
+    "jets": [
+      [
+        {
+          "location_body_m": [
+            67.0,
+            0.0,
+            3.3
+          ],
+          "direction_body": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "allocation": [
+            1.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "location_body_m": [
+            67.0,
+            0.0,
+            3.3
+          ],
+          "direction_body": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "allocation": [
+            -1.0,
+            0.0,
+            -1.0
+          ]
+        },
+        {
+          "location_body_m": [
+            67.0,
+            0.0,
+            3.3
+          ],
+          "direction_body": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "allocation": [
+            0.0,
+            -1.0,
+            0.0
+          ]
+        }
+      ],
+      [
+        {
+          "location_body_m": [
+            67.0,
+            0.0,
+            -3.3
+          ],
+          "direction_body": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "allocation": [
+            -1.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "location_body_m": [
+            67.0,
+            0.0,
+            -3.3
+          ],
+          "direction_body": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "allocation": [
+            1.0,
+            0.0,
+            -1.0
+          ]
+        },
+        {
+          "location_body_m": [
+            67.0,
+            0.0,
+            -3.3
+          ],
+          "direction_body": [
+            0.0,
+            0.0,
+            -1.0
+          ],
+          "allocation": [
+            0.0,
+            1.0,
+            0.0
+          ]
+        }
+      ]
+    ],
+    "provenance": "SA-507 section 6 nominal jet/deadband/minimum pulse architecture; AS-512 Table 7-4 loads; estimated placement, gain, hysteresis, response and lumped shared feed, not flight calibration; estimated 20 s rate gain from a conservative multiple of nominal one-degree stopping time, no trajectory fitting"
+  },
+  "surface": {
+    "semi_major_m": 6378166.0,
+    "flattening": 0.003352329869259135,
+    "axis_inertial": [
+      0.47882090891702667,
+      -0.8776105590352683,
+      -0.02302702442080695
+    ],
+    "provenance": "AS-512 postflight Fischer 1960 ellipsoid in PACSS13; no terrain"
+  },
+  "pad": {
+    "ignition_seconds": 10.41,
+    "release_seconds": 17.2,
+    "liftoff_distance_m": 0.001,
+    "provenance": "Published ground ignition/release range times shifted to GRR; estimated 1 mm breakwire displacement",
+    "angular_velocity_inertial_rad_s": [
+      3.491617172140185e-05,
+      -6.399637194853765e-05,
+      -1.679157121037784e-06
+    ]
+  },
+  "tower": {
+    "mass_kg": 4129.0,
+    "release_delay_s": 0.05,
+    "automatic_crew_after_aft_release_s": 5.0,
+    "provenance": "Derived Table16-3 spacecraft mass difference; estimated LET/BPC split, 5 s crew response after physical aft-interstage separation and 50 ms release delay. No LVDC tower output is invented."
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "repository_revision": "97e8a9da7afd5b538e01134c852c4682a2b3a5c0",
+  "files": {
+    "yaACA3.c": {
+      "upstream": "yaACA3/yaACA3.c",
+      "sha256": "0ee6580ab32049801b6b938a12f572e97983b7839157c6cd6851b5f1e246714d"
+    },
+    "../../original/vendor/yaAGC/SocketAPI.c": {
+      "upstream": "yaAGC/SocketAPI.c",
+      "sha256": "3996697e26e9b27678232182f1c742870d80aac4b760e42fc8310ffc6aa43f38"
+    }
+  }
+}

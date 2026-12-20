@@ -1,0 +1,70 @@
+{
+  "version": 1,
+  "title": "LM-12 assembly mass-center stations, July 1971",
+  "source": {
+    "file": "references/LM12-actual-weight-LTR490-214.pdf",
+    "url": "https://ntrs.nasa.gov/api/citations/19720006210/downloads/19720006210.pdf",
+    "sha256": "e6a051093290b5f499032d2fa7cc03aecb5db804e78f29ea83b7fc6b4b47fe11",
+    "report": "LTR 490-214 / NASA-CR-115294",
+    "date": "1971-07-08",
+    "pdf_page": 20,
+    "printed_page": "18",
+    "table": "II: derivation of ascent stage flight hardware weight"
+  },
+  "coordinates": {
+    "frame": "LM structural stations X/Y/Z",
+    "source_length_unit": "inch",
+    "meter_per_inch": 0.0254,
+    "source_mass_unit": "lb",
+    "kg_per_lb": 0.45359237
+  },
+  "stations": [
+    {
+      "name": "RGA",
+      "part": "LSC 300-110",
+      "weight_lb": 2.0,
+      "station_in": [
+        300.1,
+        -7.3,
+        57.8
+      ]
+    },
+    {
+      "name": "ASA",
+      "part": "LSC 300-370-5-10",
+      "weight_lb": 20.5,
+      "station_in": [
+        307.0,
+        0.0,
+        62.8
+      ]
+    },
+    {
+      "name": "AEA",
+      "part": "LSC 300-330-3-10",
+      "weight_lb": 32.8,
+      "station_in": [
+        259.8,
+        24.8,
+        -65.5
+      ]
+    },
+    {
+      "name": "RR antenna assembly",
+      "part": "LSC 370-200-5-18",
+      "weight_lb": 43.0,
+      "station_in": [
+        310.8,
+        0.0,
+        83.5
+      ]
+    }
+  ],
+  "use_limits": [
+    "Assembly mass centers, not individual gyro/accelerometer sensing points or radar aperture phase centers.",
+    "Source report predates Apollo 17 flight; no automatic equivalence to the final flight configuration.",
+    "Pages 33 and 34 explicitly defer dry and mission mass properties to LDP 490-12; this report does not contain those tables."
+  ],
+  "sensor_geometry_calibrated": false,
+  "flight_configuration_verified": false
+}

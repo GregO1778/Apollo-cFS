@@ -1,0 +1,67 @@
+{
+  "version": 1,
+  "mission": "Apollo 17",
+  "vehicle": "LM-12",
+  "source": {
+    "file": "references/Apollo17-mission-report.pdf",
+    "sha256": "198678144d0a2cf6ef31a8e02d0935e3f4d52b1d6dea26de120df810687e4872",
+    "url": "https://ntrs.nasa.gov/api/citations/19730015117/downloads/19730015117.pdf"
+  },
+  "mass_unit": "lb",
+  "kg_per_lb": 0.45359237,
+  "descent": {
+    "pdf_page": 124,
+    "printed_page": "8-10",
+    "section": "8.10.1",
+    "basis": "Postflight quantities calculated from loaded volumes, off-loaded weights, temperatures and densities",
+    "loaded": {
+      "fuel": 7521.7,
+      "oxidizer": 12042.5,
+      "total": 19564.2
+    },
+    "consumed": {
+      "fuel": 7041.3,
+      "oxidizer": 11207.6,
+      "total": 18248.9
+    },
+    "remaining_at_engine_cutoff": {
+      "fuel": 480,
+      "oxidizer": 835,
+      "total": 1315
+    },
+    "usable_at_engine_cutoff": {
+      "fuel": 455,
+      "oxidizer": 770,
+      "total": 1225
+    }
+  },
+  "ascent": {
+    "pdf_page": 125,
+    "printed_page": "8-11",
+    "section": "8.10.2",
+    "basis": "Postflight mission usage; remaining quantity is at ascent-stage jettison, not at ascent engine cutoff",
+    "loaded": {
+      "fuel": 2026.9,
+      "oxidizer": 3234.8,
+      "total": 5261.7
+    },
+    "consumed": {
+      "fuel": 1918.0,
+      "oxidizer": 3059.2,
+      "total": 4977.2
+    },
+    "remaining_at_ascent_stage_jettison": {
+      "fuel": 108.9,
+      "oxidizer": 175.6,
+      "total": 284.5
+    },
+    "prediction_note": "The separate predicted ascent requirement was reduced by 60 lb for RCS consumption. These records retain only the actual-quantity columns."
+  },
+  "uncertainty": null,
+  "uncertainty_note": "The cited tables do not give measurement uncertainty. Display precision is not an accuracy or validation tolerance.",
+  "use_limits": [
+    "These are flight reference observations, not a calibrated interpolation law for tank COM/inertia or a thrust/ISP curve.",
+    "Use only with matched flight phase and configuration. Do not compare synthetic bench residuals to these quantities as historical validation.",
+    "DPS remaining total and usable propellant are distinct. APS jettison residual includes later mission consumption."
+  ]
+}

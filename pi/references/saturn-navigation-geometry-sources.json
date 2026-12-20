@@ -1,0 +1,47 @@
+{
+  "sources": [
+    {
+      "file": "references/ST124-M-general-description-1965.pdf",
+      "sha256": "6da6131c2b8f7108d7203e5cd75652a658d49041985ad602ac6333a91acdbf28"
+    },
+    {
+      "file": "references/Apollo17-AS512-postflight-trajectory.pdf",
+      "sha256": "f9ee108e30f1374caccccca17ac6117188265499afd68d71f0d6474c20c8a231"
+    }
+  ],
+  "platform_geometry": {
+    "source_pdf_pages": [
+      13,
+      15,
+      16,
+      17
+    ],
+    "base_to_inner_pivots": [
+      "Y: roll",
+      "X: yaw",
+      "Z: pitch"
+    ],
+    "middle_limit_degrees": 45
+  },
+  "trajectory_frame": {
+    "source_pdf_pages": [
+      19,
+      107
+    ],
+    "point": "Instrument Unit",
+    "latitude_deg": 28.608422,
+    "longitude_deg": -80.604133,
+    "launch_azimuth_deg": 90.0,
+    "flight_azimuth_deg": 91.503,
+    "platform_azimuth_deg": 91.504,
+    "iu_height_above_ellipsoid_m": 111.65,
+    "ellipsoid": "Fischer 1960",
+    "range_zero_utc": "1972-12-07T05:33:00Z"
+  },
+  "limitations": [
+    "1965 platform architecture is not AS-512 instrument calibration",
+    "Platform-native axes are not the same named vehicle axes",
+    "Earth constants, mounting offsets, encoder signs and counter mapping require explicit independent configuration",
+    "Trajectory frames apply to the IU reference point, not automatically the assembly COM"
+  ]
+}

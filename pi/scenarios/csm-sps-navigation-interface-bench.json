@@ -1,0 +1,181 @@
+{
+  "dry_mass_kg": 100.0,
+  "dry_inertia_kg_m2": [
+    [
+      10,
+      0,
+      0
+    ],
+    [
+      0,
+      10,
+      0
+    ],
+    [
+      0,
+      0,
+      10
+    ]
+  ],
+  "fuel_inertia_per_kg_m2": [
+    [
+      0.1,
+      0,
+      0
+    ],
+    [
+      0,
+      0.1,
+      0
+    ],
+    [
+      0,
+      0,
+      0.1
+    ]
+  ],
+  "position_m": [
+    1000000.0,
+    0,
+    0
+  ],
+  "velocity_m_s": [
+    0,
+    0,
+    0
+  ],
+  "body_to_inertial": [
+    1,
+    0,
+    0,
+    0
+  ],
+  "body_rate_rad_s": [
+    0,
+    0,
+    0
+  ],
+  "rcs": {
+    "fuel_kg": 10.0,
+    "enabled": true,
+    "jets": [
+      {
+        "name": "test",
+        "channel": 5,
+        "bit": 1,
+        "direction_body": [
+          1,
+          0,
+          0
+        ],
+        "location_body_m": [
+          0,
+          0,
+          0
+        ],
+        "thrust_n": 100.0,
+        "isp_s": 300.0,
+        "time_constant_s": 0.0
+      }
+    ],
+    "provenance": "Synthetic jet fixture"
+  },
+  "mu_m3_s2": 1.0,
+  "radius_m": 1.0,
+  "gravity": null,
+  "computer_control_enabled": true,
+  "provenance": "Synthetic CM-interface fixture, not flight data; synthetic SPS startup interface",
+  "sps": {
+    "fuel_kg": 10.0,
+    "oxidizer_kg": 20.0,
+    "mixture_ratio": 2.0,
+    "thrust_n": 1000.0,
+    "isp_s": 300.0,
+    "rise_s": 0.1,
+    "fall_s": 0.2,
+    "engine_to_body": [
+      1,
+      0,
+      0,
+      0
+    ],
+    "location_body_m": [
+      0,
+      0,
+      0
+    ],
+    "inertia_per_kg_m2": [
+      [
+        0.1,
+        0,
+        0
+      ],
+      [
+        0,
+        0.1,
+        0
+      ],
+      [
+        0,
+        0,
+        0.1
+      ]
+    ],
+    "armed": true,
+    "provenance": "Explicit synthetic SPS fixture; original Artemis channel11 bit13 connection, not flight parameters",
+    "tvc": {
+      "pitch_actuator": {
+        "time_constant_s": 0.08,
+        "rate_limit_rad_s": 0.08726646259971647,
+        "angle_limit_rad": 0.10471975511965978,
+        "initial_rad": 0.0,
+        "provenance": "Engineering servo estimate; not measured SPS calibration"
+      },
+      "yaw_actuator": {
+        "time_constant_s": 0.08,
+        "rate_limit_rad_s": 0.08726646259971647,
+        "angle_limit_rad": 0.10471975511965978,
+        "initial_rad": 0.0,
+        "provenance": "Engineering servo estimate; not measured SPS calibration"
+      },
+      "signs": [
+        1,
+        1
+      ],
+      "initial_counts": [
+        0,
+        0
+      ],
+      "provenance": "Artemis TVCDAPS 85.41 arcsec/count, S40.6 relay selection; estimated signs/servo/mount, not historical qualification"
+    }
+  },
+  "navigation": {
+    "stable_to_inertial": [
+      1,
+      0,
+      0,
+      0
+    ],
+    "imu_to_body": [
+      1,
+      0,
+      0,
+      0
+    ],
+    "location_body_m": [
+      0,
+      0,
+      0
+    ],
+    "calibration": {},
+    "fine_torquer": {
+      "radians_per_pulse": [
+        1e-05,
+        1e-05,
+        1e-05
+      ],
+      "provenance": "Explicit synthetic fine-torquer scale"
+    },
+    "provenance": "Synthetic CM IMU centered mount/alignment; Artemis PIPA scale, no flight calibration"
+  }
+}

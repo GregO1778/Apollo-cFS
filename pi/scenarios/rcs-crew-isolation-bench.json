@@ -1,0 +1,113 @@
+{
+  "armed": false,
+  "main_engine_control": "pgns",
+  "dry_mass_kg": 2500,
+  "fuel_kg": 10,
+  "rigid_body": {
+    "inertia_kg_m2": [
+      [
+        10000,
+        0,
+        0
+      ],
+      [
+        0,
+        10000,
+        0
+      ],
+      [
+        0,
+        0,
+        10000
+      ]
+    ],
+    "external_body_torque_nm": [
+      0,
+      0,
+      0
+    ],
+    "thrust_lever_body_m": [
+      0,
+      0,
+      0
+    ],
+    "provenance": "Synthetic actuator diagnostic"
+  },
+  "instrument_locations": {
+    "pipa_body_m": [
+      0.2,
+      0,
+      0
+    ],
+    "asa_body_m": [
+      0,
+      0.2,
+      0
+    ],
+    "provenance": "Synthetic retained mounts"
+  },
+  "rcs": {
+    "fuel_kg": 2,
+    "enabled": false,
+    "provenance": "Synthetic three-jet channel/contact assignment; not Apollo valve wiring or geometry",
+    "jets": [
+      {
+        "name": "Diagnostic jet",
+        "channel": 5,
+        "bit": 1,
+        "direction_body": [
+          0,
+          1,
+          0
+        ],
+        "location_body_m": [
+          1,
+          0,
+          0
+        ],
+        "thrust_n": 100,
+        "isp_s": 200,
+        "time_constant_s": 0.04,
+        "crew_disable_bit": 1
+      },
+      {
+        "name": "Paired jet",
+        "channel": 6,
+        "bit": 1,
+        "direction_body": [
+          0,
+          1,
+          0
+        ],
+        "location_body_m": [
+          1,
+          0,
+          0
+        ],
+        "thrust_n": 100,
+        "isp_s": 200,
+        "time_constant_s": 0.04,
+        "crew_disable_bit": 1
+      },
+      {
+        "name": "Independent jet",
+        "channel": 5,
+        "bit": 2,
+        "direction_body": [
+          0,
+          1,
+          0
+        ],
+        "location_body_m": [
+          1,
+          0,
+          0
+        ],
+        "thrust_n": 100,
+        "isp_s": 200,
+        "time_constant_s": 0.04,
+        "crew_disable_bit": 2
+      }
+    ]
+  }
+}

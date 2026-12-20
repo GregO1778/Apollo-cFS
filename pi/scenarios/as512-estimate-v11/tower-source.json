@@ -1,0 +1,19 @@
+{
+  "source_file": "references/AS512-flight-evaluation-NASA-TM-X-69534.pdf",
+  "sha256": "8e543894efef0d9a3862ded599001d1d9c83b0e5684f85dbe85abd981f2eaa42",
+  "pdf_page": 229,
+  "printed_page": "16-5",
+  "mass_kg": 4129.0,
+  "estimates": [
+    "All spacecraft mass difference assigned to LET/BPC",
+    "Tower center station 105 m and specific inertia (0.3,12,12) m2",
+    "Five-second simulated crew response to actual aft-interstage release",
+    "50 ms release delay and 100 N s spring impulse"
+  ],
+  "limitations": [
+    "Detached tower motor/drag and detailed pyro circuits are not modeled",
+    "Not a flight-measured crew response or tower mass survey"
+  ],
+  "initial_mass_center_and_inertia_preserved": true,
+  "trajectory_used_for_fitting": false
+}

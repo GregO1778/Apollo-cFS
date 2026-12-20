@@ -1,0 +1,144 @@
+{
+  "version": 1,
+  "applicability": "LM 10 and subsequent DPS; Amendment 83, 1 July 1970",
+  "source": {
+    "file": "references/CSM-LM-operational-mass-properties-1969.pdf",
+    "sha256": "cf74da2e9678a2fb3d18d7c13f469f7cb09c1b7eca104984ba7a5fd8c8406610",
+    "url": "https://www.ibiblio.org/apollo/Documents/SNA-8-D-027III-Rev2-CsmLmSpacecraftOperationalDataBook-Volume3-MassProperties.pdf"
+  },
+  "geometry": {
+    "tanks_per_propellant": 2,
+    "pressure_psia": 235,
+    "temperature_f": 70,
+    "tank_radius_in": 25.5,
+    "cylinder_height_in": 22.64,
+    "pressurized_radius_in": 25.61,
+    "pressurized_cylinder_height_in": 22.75,
+    "bottom_station_x_in": 123.84
+  },
+  "fuel": {
+    "pdf_page": 892,
+    "printed_page": "5.1-12",
+    "table": "5.1-3",
+    "density_lb_ft3": 56.46,
+    "transverse_station_in": [
+      [
+        54,
+        0
+      ],
+      [
+        -54,
+        0
+      ]
+    ],
+    "samples": [
+      {
+        "percent_full": 100,
+        "weight_lb": 3822.6,
+        "cg_x_in": 160.8,
+        "printed_iyy_izz_slug_ft2": 0,
+        "height_in": 73.96,
+        "rigid_lb": 3822.6,
+        "slosh_lb": 0,
+        "h_over_2r": 1.44
+      },
+      {
+        "percent_full": 90,
+        "weight_lb": 3440.3,
+        "cg_x_in": 159.7,
+        "printed_iyy_izz_slug_ft2": 19.49,
+        "height_in": 60.72,
+        "rigid_lb": 2888.1,
+        "slosh_lb": 552.2,
+        "h_over_2r": 1.19
+      },
+      {
+        "percent_full": 80,
+        "weight_lb": 3058.0,
+        "cg_x_in": 158.1,
+        "printed_iyy_izz_slug_ft2": 12.68,
+        "height_in": 54.19,
+        "rigid_lb": 2379.2,
+        "slosh_lb": 678.8,
+        "h_over_2r": 1.06
+      },
+      {
+        "percent_full": 70,
+        "weight_lb": 2675.8,
+        "cg_x_in": 156.3,
+        "printed_iyy_izz_slug_ft2": 5.86,
+        "height_in": 48.41,
+        "rigid_lb": 1937.0,
+        "slosh_lb": 738.8,
+        "h_over_2r": 0.95
+      }
+    ]
+  },
+  "oxidizer": {
+    "pdf_page": 896,
+    "printed_page": "5.1-16",
+    "table": "5.1-4",
+    "density_lb_ft3": 90.26,
+    "transverse_station_in": [
+      [
+        0,
+        54
+      ],
+      [
+        0,
+        -54
+      ]
+    ],
+    "samples": [
+      {
+        "percent_full": 100,
+        "weight_lb": 6110.9,
+        "cg_x_in": 160.8,
+        "printed_iyy_izz_slug_ft2": 0,
+        "height_in": 73.96,
+        "rigid_lb": 6110.9,
+        "slosh_lb": 0,
+        "h_over_2r": 1.44
+      },
+      {
+        "percent_full": 90,
+        "weight_lb": 5499.8,
+        "cg_x_in": 159.7,
+        "printed_iyy_izz_slug_ft2": 31.16,
+        "height_in": 60.72,
+        "rigid_lb": 4617.1,
+        "slosh_lb": 882.8,
+        "h_over_2r": 1.19
+      },
+      {
+        "percent_full": 80,
+        "weight_lb": 4888.7,
+        "cg_x_in": 158.1,
+        "printed_iyy_izz_slug_ft2": 20.26,
+        "height_in": 54.19,
+        "rigid_lb": 3803.5,
+        "slosh_lb": 1085.2,
+        "h_over_2r": 1.06
+      },
+      {
+        "percent_full": 70,
+        "weight_lb": 4277.6,
+        "cg_x_in": 156.3,
+        "printed_iyy_izz_slug_ft2": 9.37,
+        "height_in": 48.41,
+        "rigid_lb": 3096.6,
+        "slosh_lb": 1181.0,
+        "h_over_2r": 0.95
+      }
+    ]
+  },
+  "limits": [
+    "Selected visually checked rows, not a complete interpolation curve.",
+    "The table prints Ixx=0 and Iyy=Izz=0 at full tanks; these entries must not be treated as a complete three-dimensional liquid inertia tensor.",
+    "Slosh mass is tabulated, but no damping or mode attachment/frequency is established by these pages.",
+    "Temperature and pressure are source conditions, not independently measured Apollo 17 flight conditions.",
+    "Not yet applied to the powered-flight plant."
+  ],
+  "uncertainty": null,
+  "flight_calibration_verified": false
+}

@@ -1,0 +1,1323 @@
+{
+  "propulsion": {
+    "payload_kg": 100.0,
+    "stages": {
+      "SIC": {
+        "dry_kg": 100.0,
+        "fuel_kg": 300.0,
+        "oxidizer_kg": 600.0,
+        "mixture_ratio": 2.0,
+        "engine_thrust_n": 1000.0,
+        "engine_flow_kg_s": 1.0,
+        "rise_s": 0.1,
+        "fall_s": 0.1,
+        "separation_delay_s": 0.02,
+        "engine_out_fraction": 0.01,
+        "aft_interstage_kg": 0.0
+      },
+      "SII": {
+        "dry_kg": 100.0,
+        "fuel_kg": 600.0,
+        "oxidizer_kg": 1200.0,
+        "mixture_ratio": 2.0,
+        "engine_thrust_n": 1000.0,
+        "engine_flow_kg_s": 1.0,
+        "rise_s": 0.1,
+        "fall_s": 0.1,
+        "separation_delay_s": 0.02,
+        "engine_out_fraction": 0.01,
+        "aft_interstage_kg": 20.0
+      },
+      "SIVB": {
+        "dry_kg": 100.0,
+        "fuel_kg": 100.0,
+        "oxidizer_kg": 200.0,
+        "mixture_ratio": 2.0,
+        "engine_thrust_n": 1000.0,
+        "engine_flow_kg_s": 2.0,
+        "rise_s": 0.1,
+        "fall_s": 0.1,
+        "separation_delay_s": 0.02,
+        "engine_out_fraction": 0.01,
+        "aft_interstage_kg": 0.0
+      }
+    }
+  },
+  "geometry": {
+    "SIC_fuel": {
+      "center_body_m": [
+        -10.0,
+        0,
+        0
+      ],
+      "inertia_per_kg_m2": [
+        [
+          1.0,
+          0,
+          0
+        ],
+        [
+          0,
+          2.0,
+          0
+        ],
+        [
+          0,
+          0,
+          2.0
+        ]
+      ]
+    },
+    "SIVB_dry": {
+      "center_body_m": [
+        7.0,
+        0,
+        0
+      ],
+      "inertia_per_kg_m2": [
+        [
+          1.0,
+          0,
+          0
+        ],
+        [
+          0,
+          2.0,
+          0
+        ],
+        [
+          0,
+          0,
+          2.0
+        ]
+      ]
+    },
+    "SIC_oxidizer": {
+      "center_body_m": [
+        -10.0,
+        0,
+        0
+      ],
+      "inertia_per_kg_m2": [
+        [
+          1.0,
+          0,
+          0
+        ],
+        [
+          0,
+          2.0,
+          0
+        ],
+        [
+          0,
+          0,
+          2.0
+        ]
+      ]
+    },
+    "SII_oxidizer": {
+      "center_body_m": [
+        0.0,
+        0,
+        0
+      ],
+      "inertia_per_kg_m2": [
+        [
+          1.0,
+          0,
+          0
+        ],
+        [
+          0,
+          2.0,
+          0
+        ],
+        [
+          0,
+          0,
+          2.0
+        ]
+      ]
+    },
+    "SIC_dry": {
+      "center_body_m": [
+        -10.0,
+        0,
+        0
+      ],
+      "inertia_per_kg_m2": [
+        [
+          1.0,
+          0,
+          0
+        ],
+        [
+          0,
+          2.0,
+          0
+        ],
+        [
+          0,
+          0,
+          2.0
+        ]
+      ]
+    },
+    "SII_dry": {
+      "center_body_m": [
+        0.0,
+        0,
+        0
+      ],
+      "inertia_per_kg_m2": [
+        [
+          1.0,
+          0,
+          0
+        ],
+        [
+          0,
+          2.0,
+          0
+        ],
+        [
+          0,
+          0,
+          2.0
+        ]
+      ]
+    },
+    "SII_fuel": {
+      "center_body_m": [
+        0.0,
+        0,
+        0
+      ],
+      "inertia_per_kg_m2": [
+        [
+          1.0,
+          0,
+          0
+        ],
+        [
+          0,
+          2.0,
+          0
+        ],
+        [
+          0,
+          0,
+          2.0
+        ]
+      ]
+    },
+    "SIVB_fuel": {
+      "center_body_m": [
+        7.0,
+        0,
+        0
+      ],
+      "inertia_per_kg_m2": [
+        [
+          1.0,
+          0,
+          0
+        ],
+        [
+          0,
+          2.0,
+          0
+        ],
+        [
+          0,
+          0,
+          2.0
+        ]
+      ]
+    },
+    "SIVB_oxidizer": {
+      "center_body_m": [
+        7.0,
+        0,
+        0
+      ],
+      "inertia_per_kg_m2": [
+        [
+          1.0,
+          0,
+          0
+        ],
+        [
+          0,
+          2.0,
+          0
+        ],
+        [
+          0,
+          0,
+          2.0
+        ]
+      ]
+    },
+    "SII_AFT": {
+      "center_body_m": [
+        -4.0,
+        0,
+        0
+      ],
+      "inertia_per_kg_m2": [
+        [
+          1.0,
+          0,
+          0
+        ],
+        [
+          0,
+          2.0,
+          0
+        ],
+        [
+          0,
+          0,
+          2.0
+        ]
+      ]
+    },
+    "payload": {
+      "center_body_m": [
+        12.0,
+        0,
+        0
+      ],
+      "inertia_per_kg_m2": [
+        [
+          1.0,
+          0,
+          0
+        ],
+        [
+          0,
+          2.0,
+          0
+        ],
+        [
+          0,
+          0,
+          2.0
+        ]
+      ]
+    },
+    "TOWER": {
+      "center_body_m": [
+        12.0,
+        0.0,
+        0.0
+      ],
+      "inertia_per_kg_m2": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          2.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          2.0
+        ]
+      ]
+    },
+    "CM_ESCAPE": {
+      "center_body_m": [
+        10.0,
+        0.0,
+        0.0
+      ],
+      "inertia_per_kg_m2": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          2.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          2.0
+        ]
+      ]
+    }
+  },
+  "fcc": {
+    "banks": {
+      "TEST": {
+        "roll": {
+          "attitude_gain": 2.0,
+          "rate_gain_s": 4.0,
+          "attitude_sections": [],
+          "rate_sections": []
+        },
+        "pitch": {
+          "attitude_gain": 2.0,
+          "rate_gain_s": 4.0,
+          "attitude_sections": [],
+          "rate_sections": []
+        },
+        "yaw": {
+          "attitude_gain": 2.0,
+          "rate_gain_s": 4.0,
+          "attitude_sections": [],
+          "rate_sections": []
+        }
+      },
+      "1": {
+        "roll": {
+          "attitude_gain": 2.0,
+          "rate_gain_s": 4.0,
+          "attitude_sections": [],
+          "rate_sections": []
+        },
+        "pitch": {
+          "attitude_gain": 2.0,
+          "rate_gain_s": 4.0,
+          "attitude_sections": [],
+          "rate_sections": []
+        },
+        "yaw": {
+          "attitude_gain": 2.0,
+          "rate_gain_s": 4.0,
+          "attitude_sections": [],
+          "rate_sections": []
+        }
+      },
+      "2": {
+        "roll": {
+          "attitude_gain": 2.0,
+          "rate_gain_s": 4.0,
+          "attitude_sections": [],
+          "rate_sections": []
+        },
+        "pitch": {
+          "attitude_gain": 2.0,
+          "rate_gain_s": 4.0,
+          "attitude_sections": [],
+          "rate_sections": []
+        },
+        "yaw": {
+          "attitude_gain": 2.0,
+          "rate_gain_s": 4.0,
+          "attitude_sections": [],
+          "rate_sections": []
+        }
+      },
+      "3": {
+        "roll": {
+          "attitude_gain": 2.0,
+          "rate_gain_s": 4.0,
+          "attitude_sections": [],
+          "rate_sections": []
+        },
+        "pitch": {
+          "attitude_gain": 2.0,
+          "rate_gain_s": 4.0,
+          "attitude_sections": [],
+          "rate_sections": []
+        },
+        "yaw": {
+          "attitude_gain": 2.0,
+          "rate_gain_s": 4.0,
+          "attitude_sections": [],
+          "rate_sections": []
+        }
+      }
+    },
+    "initial_bank": "TEST",
+    "state_on_select": "retain",
+    "provenance": "Explicit synthetic controller; no AS-512 coefficient claim"
+  },
+  "selector_banks": {
+    "1": "1",
+    "2": "2",
+    "3": "3"
+  },
+  "engines": {
+    "SIC": [
+      {
+        "location_body_m": [
+          -14.0,
+          0.0,
+          0.0
+        ],
+        "engine_to_body": [
+          1.0,
+          0,
+          0,
+          0
+        ],
+        "allocation": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "pitch_actuator": {
+          "time_constant_s": 0.01,
+          "rate_limit_rad_s": 0.5,
+          "angle_limit_rad": 0.1,
+          "initial_rad": 0.0,
+          "provenance": "Synthetic single-axis control rig"
+        },
+        "yaw_actuator": {
+          "time_constant_s": 0.01,
+          "rate_limit_rad_s": 0.5,
+          "angle_limit_rad": 0.1,
+          "initial_rad": 0.0,
+          "provenance": "Synthetic single-axis control rig"
+        }
+      },
+      {
+        "location_body_m": [
+          -14.0,
+          2.0,
+          0.0
+        ],
+        "engine_to_body": [
+          1.0,
+          0,
+          0,
+          0
+        ],
+        "allocation": [
+          [
+            0.5,
+            1,
+            0
+          ],
+          [
+            0.0,
+            0,
+            1
+          ]
+        ],
+        "pitch_actuator": {
+          "time_constant_s": 0.01,
+          "rate_limit_rad_s": 0.5,
+          "angle_limit_rad": 0.1,
+          "initial_rad": 0.0,
+          "provenance": "Synthetic single-axis control rig"
+        },
+        "yaw_actuator": {
+          "time_constant_s": 0.01,
+          "rate_limit_rad_s": 0.5,
+          "angle_limit_rad": 0.1,
+          "initial_rad": 0.0,
+          "provenance": "Synthetic single-axis control rig"
+        }
+      },
+      {
+        "location_body_m": [
+          -14.0,
+          -2.0,
+          0.0
+        ],
+        "engine_to_body": [
+          1.0,
+          0,
+          0,
+          0
+        ],
+        "allocation": [
+          [
+            -0.5,
+            1,
+            0
+          ],
+          [
+            0.0,
+            0,
+            1
+          ]
+        ],
+        "pitch_actuator": {
+          "time_constant_s": 0.01,
+          "rate_limit_rad_s": 0.5,
+          "angle_limit_rad": 0.1,
+          "initial_rad": 0.0,
+          "provenance": "Synthetic single-axis control rig"
+        },
+        "yaw_actuator": {
+          "time_constant_s": 0.01,
+          "rate_limit_rad_s": 0.5,
+          "angle_limit_rad": 0.1,
+          "initial_rad": 0.0,
+          "provenance": "Synthetic single-axis control rig"
+        }
+      },
+      {
+        "location_body_m": [
+          -14.0,
+          0.0,
+          2.0
+        ],
+        "engine_to_body": [
+          1.0,
+          0,
+          0,
+          0
+        ],
+        "allocation": [
+          [
+            0.0,
+            1,
+            0
+          ],
+          [
+            0.5,
+            0,
+            1
+          ]
+        ],
+        "pitch_actuator": {
+          "time_constant_s": 0.01,
+          "rate_limit_rad_s": 0.5,
+          "angle_limit_rad": 0.1,
+          "initial_rad": 0.0,
+          "provenance": "Synthetic single-axis control rig"
+        },
+        "yaw_actuator": {
+          "time_constant_s": 0.01,
+          "rate_limit_rad_s": 0.5,
+          "angle_limit_rad": 0.1,
+          "initial_rad": 0.0,
+          "provenance": "Synthetic single-axis control rig"
+        }
+      },
+      {
+        "location_body_m": [
+          -14.0,
+          0.0,
+          -2.0
+        ],
+        "engine_to_body": [
+          1.0,
+          0,
+          0,
+          0
+        ],
+        "allocation": [
+          [
+            0.0,
+            1,
+            0
+          ],
+          [
+            -0.5,
+            0,
+            1
+          ]
+        ],
+        "pitch_actuator": {
+          "time_constant_s": 0.01,
+          "rate_limit_rad_s": 0.5,
+          "angle_limit_rad": 0.1,
+          "initial_rad": 0.0,
+          "provenance": "Synthetic single-axis control rig"
+        },
+        "yaw_actuator": {
+          "time_constant_s": 0.01,
+          "rate_limit_rad_s": 0.5,
+          "angle_limit_rad": 0.1,
+          "initial_rad": 0.0,
+          "provenance": "Synthetic single-axis control rig"
+        }
+      }
+    ],
+    "SII": [
+      {
+        "location_body_m": [
+          -4.0,
+          0.0,
+          0.0
+        ],
+        "engine_to_body": [
+          1.0,
+          0,
+          0,
+          0
+        ],
+        "allocation": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "pitch_actuator": {
+          "time_constant_s": 0.01,
+          "rate_limit_rad_s": 0.5,
+          "angle_limit_rad": 0.1,
+          "initial_rad": 0.0,
+          "provenance": "Synthetic single-axis control rig"
+        },
+        "yaw_actuator": {
+          "time_constant_s": 0.01,
+          "rate_limit_rad_s": 0.5,
+          "angle_limit_rad": 0.1,
+          "initial_rad": 0.0,
+          "provenance": "Synthetic single-axis control rig"
+        }
+      },
+      {
+        "location_body_m": [
+          -4.0,
+          2.0,
+          0.0
+        ],
+        "engine_to_body": [
+          1.0,
+          0,
+          0,
+          0
+        ],
+        "allocation": [
+          [
+            0.5,
+            1,
+            0
+          ],
+          [
+            0.0,
+            0,
+            1
+          ]
+        ],
+        "pitch_actuator": {
+          "time_constant_s": 0.01,
+          "rate_limit_rad_s": 0.5,
+          "angle_limit_rad": 0.1,
+          "initial_rad": 0.0,
+          "provenance": "Synthetic single-axis control rig"
+        },
+        "yaw_actuator": {
+          "time_constant_s": 0.01,
+          "rate_limit_rad_s": 0.5,
+          "angle_limit_rad": 0.1,
+          "initial_rad": 0.0,
+          "provenance": "Synthetic single-axis control rig"
+        }
+      },
+      {
+        "location_body_m": [
+          -4.0,
+          -2.0,
+          0.0
+        ],
+        "engine_to_body": [
+          1.0,
+          0,
+          0,
+          0
+        ],
+        "allocation": [
+          [
+            -0.5,
+            1,
+            0
+          ],
+          [
+            0.0,
+            0,
+            1
+          ]
+        ],
+        "pitch_actuator": {
+          "time_constant_s": 0.01,
+          "rate_limit_rad_s": 0.5,
+          "angle_limit_rad": 0.1,
+          "initial_rad": 0.0,
+          "provenance": "Synthetic single-axis control rig"
+        },
+        "yaw_actuator": {
+          "time_constant_s": 0.01,
+          "rate_limit_rad_s": 0.5,
+          "angle_limit_rad": 0.1,
+          "initial_rad": 0.0,
+          "provenance": "Synthetic single-axis control rig"
+        }
+      },
+      {
+        "location_body_m": [
+          -4.0,
+          0.0,
+          2.0
+        ],
+        "engine_to_body": [
+          1.0,
+          0,
+          0,
+          0
+        ],
+        "allocation": [
+          [
+            0.0,
+            1,
+            0
+          ],
+          [
+            0.5,
+            0,
+            1
+          ]
+        ],
+        "pitch_actuator": {
+          "time_constant_s": 0.01,
+          "rate_limit_rad_s": 0.5,
+          "angle_limit_rad": 0.1,
+          "initial_rad": 0.0,
+          "provenance": "Synthetic single-axis control rig"
+        },
+        "yaw_actuator": {
+          "time_constant_s": 0.01,
+          "rate_limit_rad_s": 0.5,
+          "angle_limit_rad": 0.1,
+          "initial_rad": 0.0,
+          "provenance": "Synthetic single-axis control rig"
+        }
+      },
+      {
+        "location_body_m": [
+          -4.0,
+          0.0,
+          -2.0
+        ],
+        "engine_to_body": [
+          1.0,
+          0,
+          0,
+          0
+        ],
+        "allocation": [
+          [
+            0.0,
+            1,
+            0
+          ],
+          [
+            -0.5,
+            0,
+            1
+          ]
+        ],
+        "pitch_actuator": {
+          "time_constant_s": 0.01,
+          "rate_limit_rad_s": 0.5,
+          "angle_limit_rad": 0.1,
+          "initial_rad": 0.0,
+          "provenance": "Synthetic single-axis control rig"
+        },
+        "yaw_actuator": {
+          "time_constant_s": 0.01,
+          "rate_limit_rad_s": 0.5,
+          "angle_limit_rad": 0.1,
+          "initial_rad": 0.0,
+          "provenance": "Synthetic single-axis control rig"
+        }
+      }
+    ],
+    "SIVB": [
+      {
+        "location_body_m": [
+          4.0,
+          0.0,
+          0.0
+        ],
+        "engine_to_body": [
+          1.0,
+          0,
+          0,
+          0
+        ],
+        "allocation": [
+          [
+            0.0,
+            1,
+            0
+          ],
+          [
+            0.0,
+            0,
+            1
+          ]
+        ],
+        "pitch_actuator": {
+          "time_constant_s": 0.01,
+          "rate_limit_rad_s": 0.5,
+          "angle_limit_rad": 0.1,
+          "initial_rad": 0.0,
+          "provenance": "Synthetic single-axis control rig"
+        },
+        "yaw_actuator": {
+          "time_constant_s": 0.01,
+          "rate_limit_rad_s": 0.5,
+          "angle_limit_rad": 0.1,
+          "initial_rad": 0.0,
+          "provenance": "Synthetic single-axis control rig"
+        }
+      }
+    ]
+  },
+  "initial_ladder_words": [
+    0,
+    0,
+    0
+  ],
+  "position_m": [
+    2000000.0,
+    0,
+    0
+  ],
+  "velocity_m_s": [
+    100.0,
+    0.0,
+    0.0
+  ],
+  "body_to_inertial": [
+    0.9961946980917455,
+    0.0,
+    0.0,
+    0.08715574274765817
+  ],
+  "body_rate_rad_s": [
+    0.5,
+    0.0,
+    0.0
+  ],
+  "mu_m3_s2": 1000000000.0,
+  "radius_m": 1000000.0,
+  "gravity": null,
+  "releases": {
+    "SIC": {
+      "retained_impulse_body_ns": [
+        10.0,
+        0,
+        0
+      ],
+      "application_point_body_m": [
+        0,
+        0,
+        0
+      ]
+    },
+    "SII": {
+      "retained_impulse_body_ns": [
+        10.0,
+        0,
+        0
+      ],
+      "application_point_body_m": [
+        0,
+        0,
+        0
+      ]
+    },
+    "SII_AFT": {
+      "retained_impulse_body_ns": [
+        10.0,
+        0,
+        0
+      ],
+      "application_point_body_m": [
+        0,
+        0,
+        0
+      ]
+    },
+    "TOWER": {
+      "retained_impulse_body_ns": [
+        -1.0,
+        0.0,
+        0.0
+      ],
+      "application_point_body_m": [
+        10.0,
+        0.0,
+        0.0
+      ]
+    },
+    "CM_ESCAPE": {
+      "retained_impulse_body_ns": [
+        -1.0,
+        0.0,
+        0.0
+      ],
+      "application_point_body_m": [
+        10.0,
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "provenance": "Synthetic integration fixture: explicit tiny stages, weak gravity and nominal controller; no AS-512 calibration",
+  "eds_rates": {
+    "powered": true,
+    "crew_enabled": true,
+    "sensor_faults": {
+      "roll": [
+        "none",
+        "none",
+        "none"
+      ],
+      "pitch": [
+        "none",
+        "none",
+        "none"
+      ],
+      "yaw": [
+        "none",
+        "none",
+        "none"
+      ]
+    },
+    "provenance": "SA-507 three-axis triple redundant rate voting and nominal thresholds; AS512 inhibit sequencing; ideal sensors, 20 ms sampling, relay persistence and fault polarities are explicit engineering estimates"
+  },
+  "tower": {
+    "mass_kg": 10.0,
+    "release_delay_s": 0.05,
+    "automatic_crew_after_aft_release_s": null,
+    "provenance": "Explicit small bench tower"
+  },
+  "escape": {
+    "cm_mass_kg": 10.0,
+    "motor_failed": false,
+    "motor_fuel_kg": 1.0,
+    "mass_flow_kg_s": 2.0,
+    "exhaust_m_s": 100.0,
+    "circuits": {
+      "1": {
+        "powered": true,
+        "failed": false,
+        "delay_s": 0.03
+      },
+      "2": {
+        "powered": true,
+        "failed": false,
+        "delay_s": 0.03
+      }
+    },
+    "response": {
+      "threshold": 0.5,
+      "discharge_tau_s": 0.02,
+      "provenance": "Estimated redundant firing stores"
+    },
+    "provenance": "Small physical bench, not flight escape calibration",
+    "tower_jettison": {
+      "circuits": {
+        "1": {
+          "powered": true,
+          "failed": false,
+          "delay_s": 0.03
+        },
+        "2": {
+          "powered": true,
+          "failed": false,
+          "delay_s": 0.03
+        }
+      },
+      "response": {
+        "threshold": 0.5,
+        "discharge_tau_s": 0.02,
+        "provenance": "Estimated independent jettison firing stores"
+      },
+      "motor": {
+        "armed": true,
+        "failed": false,
+        "fuel_kg": 0.1,
+        "impulse_n_s": 10.0,
+        "duration_s": 0.1,
+        "direction_body": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "lever_body_m": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "provenance": "Small finite tower motor bench"
+      },
+      "cm_inertia_kg_m2": [
+        [
+          10.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          20.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          20.0
+        ]
+      ],
+      "separation_body_m": [
+        2.0,
+        0.0,
+        0.0
+      ],
+      "application_point_body_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "retained_impulse_body_ns": [
+        -1.0,
+        0.0,
+        0.0
+      ],
+      "simulated_crew_delay_s": null,
+      "provenance": "Synthetic crew request after burnout, explicit fixed CM inertia and two-metre component separation",
+      "simulated_crew_qualification": {
+        "maximum_angle_deg": 5.0,
+        "maximum_rate_rad_s": 0.05,
+        "hold_s": 10.0,
+        "minimum_airspeed_m_s": 1.0,
+        "provenance": "Engineering simulated crew waits for continuous heat-shield-forward attitude and low rate; not recovered Apollo procedure"
+      }
+    },
+    "recovery": {
+      "landing": {
+        "armed": true,
+        "available_mains": 1,
+        "inflation_s": 0.7,
+        "pilot_extraction_s": 1.0,
+        "suspension_lever_m": 0.001,
+        "damping_ratio": 0.7,
+        "cluster_efficiency": 0.001,
+        "cover_mass_kg": 0.1,
+        "drogue_mass_kg": 0.1,
+        "provenance": "Estimated inflation/extraction, suspension and lumped cover/drogue masses. Cluster efficiency inferred from Figure13 three-canopy 13000 lb, 31.4 ft/s sea-level design bound at rho=1.225 kg/m3; not measured flight data. Source nominal barostat heights treated as geometric ISA altitude. No weather, canopy elasticity, oscillation, detached-body aerodynamics or water dynamics qualification."
+      },
+      "deployments": {
+        "cover": {
+          "delay_s": 0.1,
+          "circuits": {
+            "1": {
+              "powered": true,
+              "failed": false,
+              "delay_s": 0.03
+            },
+            "2": {
+              "powered": true,
+              "failed": false,
+              "delay_s": 0.03
+            }
+          },
+          "response": {
+            "threshold": 0.5,
+            "discharge_tau_s": 0.02,
+            "provenance": "Estimated redundant recovery power"
+          }
+        },
+        "drogue": {
+          "delay_s": 0.3,
+          "circuits": {
+            "1": {
+              "powered": true,
+              "failed": false,
+              "delay_s": 0.03
+            },
+            "2": {
+              "powered": true,
+              "failed": false,
+              "delay_s": 0.03
+            }
+          },
+          "response": {
+            "threshold": 0.5,
+            "discharge_tau_s": 0.02,
+            "provenance": "Estimated redundant recovery power"
+          }
+        },
+        "main": {
+          "delay_s": 0.8,
+          "circuits": {
+            "1": {
+              "powered": true,
+              "failed": false,
+              "delay_s": 0.03
+            },
+            "2": {
+              "powered": true,
+              "failed": false,
+              "delay_s": 0.03
+            }
+          },
+          "response": {
+            "threshold": 0.5,
+            "discharge_tau_s": 0.02,
+            "provenance": "Estimated redundant recovery power"
+          }
+        }
+      },
+      "provenance": "Small interface fixture timing from actual tower release, not historical abort timing"
+    },
+    "canard": {
+      "delay_s": 0.6,
+      "circuits": {
+        "1": {
+          "powered": true,
+          "failed": false,
+          "delay_s": 0.01
+        },
+        "2": {
+          "powered": true,
+          "failed": false,
+          "delay_s": 0.01
+        }
+      },
+      "response": {
+        "threshold": 0.5,
+        "discharge_tau_s": 0.02,
+        "provenance": "Estimated independent deployment firing stores"
+      },
+      "surfaces": [
+        {
+          "drag_area_m2": 0.25,
+          "normal_body": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "lever_body_m": [
+            2.0,
+            0.0,
+            2.0
+          ],
+          "normal_force_model": "linear_normal_flow"
+        },
+        {
+          "drag_area_m2": 0.25,
+          "normal_body": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "lever_body_m": [
+            2.0,
+            0.0,
+            -2.0
+          ],
+          "normal_force_model": "linear_normal_flow"
+        },
+        {
+          "drag_area_m2": 0.25,
+          "normal_body": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "lever_body_m": [
+            2.0,
+            2.0,
+            0.0
+          ],
+          "normal_force_model": "linear_normal_flow"
+        },
+        {
+          "drag_area_m2": 0.25,
+          "normal_body": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "lever_body_m": [
+            2.0,
+            -2.0,
+            0.0
+          ],
+          "normal_force_model": "linear_normal_flow"
+        }
+      ],
+      "provenance": "Explicit small four-surface geometry and dissipative linear normal-flow engineering estimate; not Apollo calibration"
+    }
+  },
+  "atmosphere": {
+    "radius_m": 1000000.0,
+    "angular_velocity_inertial_rad_s": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "profile": [
+      {
+        "altitude_m": 0.0,
+        "density_kg_m3": 0.1,
+        "wind_inertial_m_s": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "altitude_m": 2000000.0,
+        "density_kg_m3": 0.1,
+        "wind_inertial_m_s": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "stages": {
+      "SIC": {
+        "drag_area_m2": 0.0,
+        "center_body_m": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "SII": {
+        "drag_area_m2": 0.0,
+        "center_body_m": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "SIVB": {
+        "drag_area_m2": 0.0,
+        "center_body_m": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "provenance": "Synthetic constant-density atmosphere"
+  }
+}

@@ -1,0 +1,1651 @@
+{
+  "schema_version": 1,
+  "report": "NASA TN D-4280",
+  "figure": "6(a)-(f)",
+  "reference_diameter_m": 3.9116,
+  "reference_area": "pi*diameter**2/4",
+  "moment_reference": "theoretical CM apex",
+  "applicability": "Mach 0.50; deployed canards; canard roll -30 and -60 degrees; -10 <= alpha <= 175 degrees",
+  "source_axes": "Reported rolled body axes; no simulator-axis assumption",
+  "curves": [
+    {
+      "coefficient": "Cm",
+      "mach": 0.5,
+      "canard_roll_deg": -30,
+      "source_image": "Docs/Screenshot 2026-11-14 200238.jpg",
+      "source_sha256": "1f09a58072a2a57cf06b6a5ec7c1bd92f7731d6ee7592c8d64ae1b769eb8707f",
+      "review_view": "work/r11-20261204/fig6-cm.png",
+      "zero_pixel_y": 354.0,
+      "pixels_per_coefficient": 425.0,
+      "ordinate_read_bound_pixels": 8.0,
+      "angle_read_bound_deg": 1.0,
+      "source_measurement_bound": 0.0054,
+      "extraction": "Manual trace samples of plotted wind-tunnel curves; not original numerical measurements",
+      "rows": [
+        {
+          "alpha_deg": -10,
+          "pixel_y": 260,
+          "coefficient": 0.221176
+        },
+        {
+          "alpha_deg": 0,
+          "pixel_y": 227,
+          "coefficient": 0.298824
+        },
+        {
+          "alpha_deg": 10,
+          "pixel_y": 252,
+          "coefficient": 0.24
+        },
+        {
+          "alpha_deg": 20,
+          "pixel_y": 282,
+          "coefficient": 0.169412
+        },
+        {
+          "alpha_deg": 30,
+          "pixel_y": 290,
+          "coefficient": 0.150588
+        },
+        {
+          "alpha_deg": 40,
+          "pixel_y": 266,
+          "coefficient": 0.207059
+        },
+        {
+          "alpha_deg": 50,
+          "pixel_y": 239,
+          "coefficient": 0.270588
+        },
+        {
+          "alpha_deg": 55,
+          "pixel_y": 229,
+          "coefficient": 0.294118
+        },
+        {
+          "alpha_deg": 60,
+          "pixel_y": 225,
+          "coefficient": 0.303529
+        },
+        {
+          "alpha_deg": 65,
+          "pixel_y": 215,
+          "coefficient": 0.327059
+        },
+        {
+          "alpha_deg": 70,
+          "pixel_y": 207,
+          "coefficient": 0.345882
+        },
+        {
+          "alpha_deg": 80,
+          "pixel_y": 193,
+          "coefficient": 0.378824
+        },
+        {
+          "alpha_deg": 90,
+          "pixel_y": 191,
+          "coefficient": 0.383529
+        },
+        {
+          "alpha_deg": 100,
+          "pixel_y": 211,
+          "coefficient": 0.336471
+        },
+        {
+          "alpha_deg": 110,
+          "pixel_y": 224,
+          "coefficient": 0.305882
+        },
+        {
+          "alpha_deg": 120,
+          "pixel_y": 230,
+          "coefficient": 0.291765
+        },
+        {
+          "alpha_deg": 125,
+          "pixel_y": 231,
+          "coefficient": 0.289412
+        },
+        {
+          "alpha_deg": 130,
+          "pixel_y": 225,
+          "coefficient": 0.303529
+        },
+        {
+          "alpha_deg": 140,
+          "pixel_y": 223,
+          "coefficient": 0.308235
+        },
+        {
+          "alpha_deg": 150,
+          "pixel_y": 252,
+          "coefficient": 0.24
+        },
+        {
+          "alpha_deg": 155,
+          "pixel_y": 277,
+          "coefficient": 0.181176
+        },
+        {
+          "alpha_deg": 160,
+          "pixel_y": 305,
+          "coefficient": 0.115294
+        },
+        {
+          "alpha_deg": 170,
+          "pixel_y": 335,
+          "coefficient": 0.044706
+        },
+        {
+          "alpha_deg": 175,
+          "pixel_y": 344,
+          "coefficient": 0.023529
+        }
+      ]
+    },
+    {
+      "coefficient": "Cm",
+      "mach": 0.5,
+      "canard_roll_deg": -60,
+      "source_image": "Docs/Screenshot 2026-11-14 200238.jpg",
+      "source_sha256": "1f09a58072a2a57cf06b6a5ec7c1bd92f7731d6ee7592c8d64ae1b769eb8707f",
+      "review_view": "work/r11-20261204/fig6-cm.png",
+      "zero_pixel_y": 524.0,
+      "pixels_per_coefficient": 425.0,
+      "ordinate_read_bound_pixels": 8.0,
+      "angle_read_bound_deg": 1.0,
+      "source_measurement_bound": 0.0054,
+      "extraction": "Manual trace samples of plotted wind-tunnel curves; not original numerical measurements",
+      "rows": [
+        {
+          "alpha_deg": -10,
+          "pixel_y": 425,
+          "coefficient": 0.232941
+        },
+        {
+          "alpha_deg": 0,
+          "pixel_y": 402,
+          "coefficient": 0.287059
+        },
+        {
+          "alpha_deg": 10,
+          "pixel_y": 426,
+          "coefficient": 0.230588
+        },
+        {
+          "alpha_deg": 20,
+          "pixel_y": 435,
+          "coefficient": 0.209412
+        },
+        {
+          "alpha_deg": 30,
+          "pixel_y": 435,
+          "coefficient": 0.209412
+        },
+        {
+          "alpha_deg": 40,
+          "pixel_y": 431,
+          "coefficient": 0.218824
+        },
+        {
+          "alpha_deg": 50,
+          "pixel_y": 430,
+          "coefficient": 0.221176
+        },
+        {
+          "alpha_deg": 55,
+          "pixel_y": 432,
+          "coefficient": 0.216471
+        },
+        {
+          "alpha_deg": 60,
+          "pixel_y": 440,
+          "coefficient": 0.197647
+        },
+        {
+          "alpha_deg": 65,
+          "pixel_y": 434,
+          "coefficient": 0.211765
+        },
+        {
+          "alpha_deg": 70,
+          "pixel_y": 429,
+          "coefficient": 0.223529
+        },
+        {
+          "alpha_deg": 80,
+          "pixel_y": 427,
+          "coefficient": 0.228235
+        },
+        {
+          "alpha_deg": 90,
+          "pixel_y": 414,
+          "coefficient": 0.258824
+        },
+        {
+          "alpha_deg": 100,
+          "pixel_y": 432,
+          "coefficient": 0.216471
+        },
+        {
+          "alpha_deg": 110,
+          "pixel_y": 419,
+          "coefficient": 0.247059
+        },
+        {
+          "alpha_deg": 120,
+          "pixel_y": 448,
+          "coefficient": 0.178824
+        },
+        {
+          "alpha_deg": 125,
+          "pixel_y": 472,
+          "coefficient": 0.122353
+        },
+        {
+          "alpha_deg": 130,
+          "pixel_y": 465,
+          "coefficient": 0.138824
+        },
+        {
+          "alpha_deg": 140,
+          "pixel_y": 472,
+          "coefficient": 0.122353
+        },
+        {
+          "alpha_deg": 150,
+          "pixel_y": 479,
+          "coefficient": 0.105882
+        },
+        {
+          "alpha_deg": 155,
+          "pixel_y": 489,
+          "coefficient": 0.082353
+        },
+        {
+          "alpha_deg": 160,
+          "pixel_y": 508,
+          "coefficient": 0.037647
+        },
+        {
+          "alpha_deg": 170,
+          "pixel_y": 519,
+          "coefficient": 0.011765
+        },
+        {
+          "alpha_deg": 175,
+          "pixel_y": 523,
+          "coefficient": 0.002353
+        }
+      ]
+    },
+    {
+      "coefficient": "CN",
+      "mach": 0.5,
+      "canard_roll_deg": -30,
+      "source_image": "Docs/Screenshot 2026-11-14 200255.jpg",
+      "source_sha256": "f4aa1511fbb2b34a6d36a870ea2446783032ffa8b2e22d08aa26717ca833cce9",
+      "review_view": "work/r11-20261204/200255.png",
+      "zero_pixel_y": 559.0,
+      "pixels_per_coefficient": 427.0,
+      "ordinate_read_bound_pixels": 8.0,
+      "angle_read_bound_deg": 1.0,
+      "source_measurement_bound": 0.0087,
+      "extraction": "Manual trace samples of plotted wind-tunnel curves; not original numerical measurements",
+      "rows": [
+        {
+          "alpha_deg": -10,
+          "pixel_y": 614,
+          "coefficient": -0.128806
+        },
+        {
+          "alpha_deg": 0,
+          "pixel_y": 595,
+          "coefficient": -0.084309
+        },
+        {
+          "alpha_deg": 10,
+          "pixel_y": 426,
+          "coefficient": 0.311475
+        },
+        {
+          "alpha_deg": 20,
+          "pixel_y": 379,
+          "coefficient": 0.421546
+        },
+        {
+          "alpha_deg": 30,
+          "pixel_y": 326,
+          "coefficient": 0.545667
+        },
+        {
+          "alpha_deg": 40,
+          "pixel_y": 276,
+          "coefficient": 0.662763
+        },
+        {
+          "alpha_deg": 50,
+          "pixel_y": 239,
+          "coefficient": 0.749415
+        },
+        {
+          "alpha_deg": 55,
+          "pixel_y": 266,
+          "coefficient": 0.686183
+        },
+        {
+          "alpha_deg": 60,
+          "pixel_y": 324,
+          "coefficient": 0.550351
+        },
+        {
+          "alpha_deg": 65,
+          "pixel_y": 359,
+          "coefficient": 0.468384
+        },
+        {
+          "alpha_deg": 70,
+          "pixel_y": 318,
+          "coefficient": 0.564403
+        },
+        {
+          "alpha_deg": 80,
+          "pixel_y": 240,
+          "coefficient": 0.747073
+        },
+        {
+          "alpha_deg": 90,
+          "pixel_y": 207,
+          "coefficient": 0.824356
+        },
+        {
+          "alpha_deg": 100,
+          "pixel_y": 211,
+          "coefficient": 0.814988
+        },
+        {
+          "alpha_deg": 110,
+          "pixel_y": 264,
+          "coefficient": 0.690867
+        },
+        {
+          "alpha_deg": 120,
+          "pixel_y": 357,
+          "coefficient": 0.473068
+        },
+        {
+          "alpha_deg": 125,
+          "pixel_y": 379,
+          "coefficient": 0.421546
+        },
+        {
+          "alpha_deg": 130,
+          "pixel_y": 402,
+          "coefficient": 0.367681
+        },
+        {
+          "alpha_deg": 140,
+          "pixel_y": 442,
+          "coefficient": 0.274005
+        },
+        {
+          "alpha_deg": 150,
+          "pixel_y": 509,
+          "coefficient": 0.117096
+        },
+        {
+          "alpha_deg": 155,
+          "pixel_y": 530,
+          "coefficient": 0.067916
+        },
+        {
+          "alpha_deg": 160,
+          "pixel_y": 541,
+          "coefficient": 0.042155
+        },
+        {
+          "alpha_deg": 170,
+          "pixel_y": 565,
+          "coefficient": -0.014052
+        },
+        {
+          "alpha_deg": 175,
+          "pixel_y": 560,
+          "coefficient": -0.002342
+        }
+      ]
+    },
+    {
+      "coefficient": "CN",
+      "mach": 0.5,
+      "canard_roll_deg": -60,
+      "source_image": "Docs/Screenshot 2026-11-14 200255.jpg",
+      "source_sha256": "f4aa1511fbb2b34a6d36a870ea2446783032ffa8b2e22d08aa26717ca833cce9",
+      "review_view": "work/r11-20261204/200255.png",
+      "zero_pixel_y": 645.0,
+      "pixels_per_coefficient": 427.0,
+      "ordinate_read_bound_pixels": 8.0,
+      "angle_read_bound_deg": 1.0,
+      "source_measurement_bound": 0.0087,
+      "extraction": "Manual trace samples of plotted wind-tunnel curves; not original numerical measurements",
+      "rows": [
+        {
+          "alpha_deg": -10,
+          "pixel_y": 666,
+          "coefficient": -0.04918
+        },
+        {
+          "alpha_deg": 0,
+          "pixel_y": 674,
+          "coefficient": -0.067916
+        },
+        {
+          "alpha_deg": 10,
+          "pixel_y": 538,
+          "coefficient": 0.250585
+        },
+        {
+          "alpha_deg": 20,
+          "pixel_y": 512,
+          "coefficient": 0.311475
+        },
+        {
+          "alpha_deg": 30,
+          "pixel_y": 490,
+          "coefficient": 0.362998
+        },
+        {
+          "alpha_deg": 40,
+          "pixel_y": 465,
+          "coefficient": 0.421546
+        },
+        {
+          "alpha_deg": 50,
+          "pixel_y": 456,
+          "coefficient": 0.442623
+        },
+        {
+          "alpha_deg": 55,
+          "pixel_y": 475,
+          "coefficient": 0.398126
+        },
+        {
+          "alpha_deg": 60,
+          "pixel_y": 516,
+          "coefficient": 0.302108
+        },
+        {
+          "alpha_deg": 65,
+          "pixel_y": 545,
+          "coefficient": 0.234192
+        },
+        {
+          "alpha_deg": 70,
+          "pixel_y": 524,
+          "coefficient": 0.283372
+        },
+        {
+          "alpha_deg": 80,
+          "pixel_y": 457,
+          "coefficient": 0.440281
+        },
+        {
+          "alpha_deg": 90,
+          "pixel_y": 439,
+          "coefficient": 0.482436
+        },
+        {
+          "alpha_deg": 100,
+          "pixel_y": 444,
+          "coefficient": 0.470726
+        },
+        {
+          "alpha_deg": 110,
+          "pixel_y": 469,
+          "coefficient": 0.412178
+        },
+        {
+          "alpha_deg": 120,
+          "pixel_y": 551,
+          "coefficient": 0.220141
+        },
+        {
+          "alpha_deg": 125,
+          "pixel_y": 546,
+          "coefficient": 0.23185
+        },
+        {
+          "alpha_deg": 130,
+          "pixel_y": 557,
+          "coefficient": 0.206089
+        },
+        {
+          "alpha_deg": 140,
+          "pixel_y": 590,
+          "coefficient": 0.128806
+        },
+        {
+          "alpha_deg": 150,
+          "pixel_y": 624,
+          "coefficient": 0.04918
+        },
+        {
+          "alpha_deg": 155,
+          "pixel_y": 637,
+          "coefficient": 0.018735
+        },
+        {
+          "alpha_deg": 160,
+          "pixel_y": 645,
+          "coefficient": 0.0
+        },
+        {
+          "alpha_deg": 170,
+          "pixel_y": 651,
+          "coefficient": -0.014052
+        },
+        {
+          "alpha_deg": 175,
+          "pixel_y": 646,
+          "coefficient": -0.002342
+        }
+      ]
+    },
+    {
+      "coefficient": "CA",
+      "mach": 0.5,
+      "canard_roll_deg": -30,
+      "source_image": "Docs/Screenshot 2026-11-14 200255.jpg",
+      "source_sha256": "f4aa1511fbb2b34a6d36a870ea2446783032ffa8b2e22d08aa26717ca833cce9",
+      "review_view": "work/r11-20261204/fig6-ca.png",
+      "zero_pixel_y": 331.0,
+      "pixels_per_coefficient": 317.5,
+      "ordinate_read_bound_pixels": 8.0,
+      "angle_read_bound_deg": 1.0,
+      "source_measurement_bound": 0.0087,
+      "extraction": "Manual trace samples of plotted wind-tunnel curves; not original numerical measurements",
+      "rows": [
+        {
+          "alpha_deg": -10,
+          "pixel_y": 135,
+          "coefficient": 0.617323
+        },
+        {
+          "alpha_deg": 0,
+          "pixel_y": 127,
+          "coefficient": 0.64252
+        },
+        {
+          "alpha_deg": 10,
+          "pixel_y": 140,
+          "coefficient": 0.601575
+        },
+        {
+          "alpha_deg": 20,
+          "pixel_y": 160,
+          "coefficient": 0.538583
+        },
+        {
+          "alpha_deg": 30,
+          "pixel_y": 184,
+          "coefficient": 0.462992
+        },
+        {
+          "alpha_deg": 40,
+          "pixel_y": 220,
+          "coefficient": 0.349606
+        },
+        {
+          "alpha_deg": 50,
+          "pixel_y": 257,
+          "coefficient": 0.233071
+        },
+        {
+          "alpha_deg": 55,
+          "pixel_y": 266,
+          "coefficient": 0.204724
+        },
+        {
+          "alpha_deg": 60,
+          "pixel_y": 170,
+          "coefficient": 0.507087
+        },
+        {
+          "alpha_deg": 65,
+          "pixel_y": 114,
+          "coefficient": 0.683465
+        },
+        {
+          "alpha_deg": 70,
+          "pixel_y": 161,
+          "coefficient": 0.535433
+        },
+        {
+          "alpha_deg": 80,
+          "pixel_y": 204,
+          "coefficient": 0.4
+        },
+        {
+          "alpha_deg": 90,
+          "pixel_y": 236,
+          "coefficient": 0.299213
+        },
+        {
+          "alpha_deg": 100,
+          "pixel_y": 293,
+          "coefficient": 0.119685
+        },
+        {
+          "alpha_deg": 110,
+          "pixel_y": 372,
+          "coefficient": -0.129134
+        },
+        {
+          "alpha_deg": 120,
+          "pixel_y": 453,
+          "coefficient": -0.384252
+        },
+        {
+          "alpha_deg": 125,
+          "pixel_y": 509,
+          "coefficient": -0.56063
+        },
+        {
+          "alpha_deg": 130,
+          "pixel_y": 545,
+          "coefficient": -0.674016
+        },
+        {
+          "alpha_deg": 140,
+          "pixel_y": 598,
+          "coefficient": -0.840945
+        },
+        {
+          "alpha_deg": 150,
+          "pixel_y": 644,
+          "coefficient": -0.985827
+        },
+        {
+          "alpha_deg": 155,
+          "pixel_y": 640,
+          "coefficient": -0.973228
+        },
+        {
+          "alpha_deg": 160,
+          "pixel_y": 620,
+          "coefficient": -0.910236
+        },
+        {
+          "alpha_deg": 170,
+          "pixel_y": 626,
+          "coefficient": -0.929134
+        },
+        {
+          "alpha_deg": 175,
+          "pixel_y": 628,
+          "coefficient": -0.935433
+        }
+      ]
+    },
+    {
+      "coefficient": "CA",
+      "mach": 0.5,
+      "canard_roll_deg": -60,
+      "source_image": "Docs/Screenshot 2026-11-14 200255.jpg",
+      "source_sha256": "f4aa1511fbb2b34a6d36a870ea2446783032ffa8b2e22d08aa26717ca833cce9",
+      "review_view": "work/r11-20261204/fig6-ca.png",
+      "zero_pixel_y": 458.0,
+      "pixels_per_coefficient": 317.5,
+      "ordinate_read_bound_pixels": 8.0,
+      "angle_read_bound_deg": 1.0,
+      "source_measurement_bound": 0.0087,
+      "extraction": "Manual trace samples of plotted wind-tunnel curves; not original numerical measurements",
+      "rows": [
+        {
+          "alpha_deg": -10,
+          "pixel_y": 263,
+          "coefficient": 0.614173
+        },
+        {
+          "alpha_deg": 0,
+          "pixel_y": 256,
+          "coefficient": 0.63622
+        },
+        {
+          "alpha_deg": 10,
+          "pixel_y": 271,
+          "coefficient": 0.588976
+        },
+        {
+          "alpha_deg": 20,
+          "pixel_y": 290,
+          "coefficient": 0.529134
+        },
+        {
+          "alpha_deg": 30,
+          "pixel_y": 313,
+          "coefficient": 0.456693
+        },
+        {
+          "alpha_deg": 40,
+          "pixel_y": 351,
+          "coefficient": 0.337008
+        },
+        {
+          "alpha_deg": 50,
+          "pixel_y": 384,
+          "coefficient": 0.233071
+        },
+        {
+          "alpha_deg": 55,
+          "pixel_y": 403,
+          "coefficient": 0.173228
+        },
+        {
+          "alpha_deg": 60,
+          "pixel_y": 295,
+          "coefficient": 0.513386
+        },
+        {
+          "alpha_deg": 65,
+          "pixel_y": 244,
+          "coefficient": 0.674016
+        },
+        {
+          "alpha_deg": 70,
+          "pixel_y": 286,
+          "coefficient": 0.541732
+        },
+        {
+          "alpha_deg": 80,
+          "pixel_y": 330,
+          "coefficient": 0.40315
+        },
+        {
+          "alpha_deg": 90,
+          "pixel_y": 382,
+          "coefficient": 0.23937
+        },
+        {
+          "alpha_deg": 100,
+          "pixel_y": 441,
+          "coefficient": 0.053543
+        },
+        {
+          "alpha_deg": 110,
+          "pixel_y": 510,
+          "coefficient": -0.16378
+        },
+        {
+          "alpha_deg": 120,
+          "pixel_y": 589,
+          "coefficient": -0.412598
+        },
+        {
+          "alpha_deg": 125,
+          "pixel_y": 647,
+          "coefficient": -0.595276
+        },
+        {
+          "alpha_deg": 130,
+          "pixel_y": 687,
+          "coefficient": -0.72126
+        },
+        {
+          "alpha_deg": 140,
+          "pixel_y": 720,
+          "coefficient": -0.825197
+        },
+        {
+          "alpha_deg": 150,
+          "pixel_y": 777,
+          "coefficient": -1.004724
+        },
+        {
+          "alpha_deg": 155,
+          "pixel_y": 770,
+          "coefficient": -0.982677
+        },
+        {
+          "alpha_deg": 160,
+          "pixel_y": 748,
+          "coefficient": -0.913386
+        },
+        {
+          "alpha_deg": 170,
+          "pixel_y": 753,
+          "coefficient": -0.929134
+        },
+        {
+          "alpha_deg": 175,
+          "pixel_y": 757,
+          "coefficient": -0.941732
+        }
+      ]
+    },
+    {
+      "coefficient": "CY",
+      "mach": 0.5,
+      "canard_roll_deg": -30,
+      "source_image": "Docs/Screenshot 2026-11-14 200318.jpg",
+      "source_sha256": "c78dac593d242728de7af7a9d79e3a645b5fad559a96112f016ea3d8d6d043e8",
+      "review_view": "work/r11-20261204/200318.png",
+      "zero_pixel_y": 177.0,
+      "pixels_per_coefficient": 365.0,
+      "ordinate_read_bound_pixels": 8.0,
+      "angle_read_bound_deg": 1.0,
+      "source_measurement_bound": 0.0105,
+      "extraction": "Manual trace samples of plotted wind-tunnel curves; not original numerical measurements",
+      "rows": [
+        {
+          "alpha_deg": -10,
+          "pixel_y": 138,
+          "coefficient": 0.106849
+        },
+        {
+          "alpha_deg": 0,
+          "pixel_y": 170,
+          "coefficient": 0.019178
+        },
+        {
+          "alpha_deg": 10,
+          "pixel_y": 217,
+          "coefficient": -0.109589
+        },
+        {
+          "alpha_deg": 20,
+          "pixel_y": 230,
+          "coefficient": -0.145205
+        },
+        {
+          "alpha_deg": 30,
+          "pixel_y": 279,
+          "coefficient": -0.279452
+        },
+        {
+          "alpha_deg": 40,
+          "pixel_y": 317,
+          "coefficient": -0.383562
+        },
+        {
+          "alpha_deg": 50,
+          "pixel_y": 337,
+          "coefficient": -0.438356
+        },
+        {
+          "alpha_deg": 55,
+          "pixel_y": 340,
+          "coefficient": -0.446575
+        },
+        {
+          "alpha_deg": 60,
+          "pixel_y": 308,
+          "coefficient": -0.358904
+        },
+        {
+          "alpha_deg": 65,
+          "pixel_y": 294,
+          "coefficient": -0.320548
+        },
+        {
+          "alpha_deg": 70,
+          "pixel_y": 310,
+          "coefficient": -0.364384
+        },
+        {
+          "alpha_deg": 80,
+          "pixel_y": 358,
+          "coefficient": -0.49589
+        },
+        {
+          "alpha_deg": 90,
+          "pixel_y": 362,
+          "coefficient": -0.506849
+        },
+        {
+          "alpha_deg": 100,
+          "pixel_y": 353,
+          "coefficient": -0.482192
+        },
+        {
+          "alpha_deg": 110,
+          "pixel_y": 331,
+          "coefficient": -0.421918
+        },
+        {
+          "alpha_deg": 120,
+          "pixel_y": 305,
+          "coefficient": -0.350685
+        },
+        {
+          "alpha_deg": 125,
+          "pixel_y": 280,
+          "coefficient": -0.282192
+        },
+        {
+          "alpha_deg": 130,
+          "pixel_y": 254,
+          "coefficient": -0.210959
+        },
+        {
+          "alpha_deg": 140,
+          "pixel_y": 230,
+          "coefficient": -0.145205
+        },
+        {
+          "alpha_deg": 150,
+          "pixel_y": 204,
+          "coefficient": -0.073973
+        },
+        {
+          "alpha_deg": 155,
+          "pixel_y": 192,
+          "coefficient": -0.041096
+        },
+        {
+          "alpha_deg": 160,
+          "pixel_y": 181,
+          "coefficient": -0.010959
+        },
+        {
+          "alpha_deg": 170,
+          "pixel_y": 173,
+          "coefficient": 0.010959
+        },
+        {
+          "alpha_deg": 175,
+          "pixel_y": 175,
+          "coefficient": 0.005479
+        }
+      ]
+    },
+    {
+      "coefficient": "CY",
+      "mach": 0.5,
+      "canard_roll_deg": -60,
+      "source_image": "Docs/Screenshot 2026-11-14 200318.jpg",
+      "source_sha256": "c78dac593d242728de7af7a9d79e3a645b5fad559a96112f016ea3d8d6d043e8",
+      "review_view": "work/r11-20261204/200318.png",
+      "zero_pixel_y": 396.0,
+      "pixels_per_coefficient": 365.0,
+      "ordinate_read_bound_pixels": 8.0,
+      "angle_read_bound_deg": 1.0,
+      "source_measurement_bound": 0.0105,
+      "extraction": "Manual trace samples of plotted wind-tunnel curves; not original numerical measurements",
+      "rows": [
+        {
+          "alpha_deg": -10,
+          "pixel_y": 322,
+          "coefficient": 0.20274
+        },
+        {
+          "alpha_deg": 0,
+          "pixel_y": 392,
+          "coefficient": 0.010959
+        },
+        {
+          "alpha_deg": 10,
+          "pixel_y": 445,
+          "coefficient": -0.134247
+        },
+        {
+          "alpha_deg": 20,
+          "pixel_y": 484,
+          "coefficient": -0.241096
+        },
+        {
+          "alpha_deg": 30,
+          "pixel_y": 574,
+          "coefficient": -0.487671
+        },
+        {
+          "alpha_deg": 40,
+          "pixel_y": 617,
+          "coefficient": -0.605479
+        },
+        {
+          "alpha_deg": 50,
+          "pixel_y": 644,
+          "coefficient": -0.679452
+        },
+        {
+          "alpha_deg": 55,
+          "pixel_y": 650,
+          "coefficient": -0.69589
+        },
+        {
+          "alpha_deg": 60,
+          "pixel_y": 589,
+          "coefficient": -0.528767
+        },
+        {
+          "alpha_deg": 65,
+          "pixel_y": 564,
+          "coefficient": -0.460274
+        },
+        {
+          "alpha_deg": 70,
+          "pixel_y": 604,
+          "coefficient": -0.569863
+        },
+        {
+          "alpha_deg": 80,
+          "pixel_y": 680,
+          "coefficient": -0.778082
+        },
+        {
+          "alpha_deg": 90,
+          "pixel_y": 681,
+          "coefficient": -0.780822
+        },
+        {
+          "alpha_deg": 100,
+          "pixel_y": 671,
+          "coefficient": -0.753425
+        },
+        {
+          "alpha_deg": 110,
+          "pixel_y": 639,
+          "coefficient": -0.665753
+        },
+        {
+          "alpha_deg": 120,
+          "pixel_y": 568,
+          "coefficient": -0.471233
+        },
+        {
+          "alpha_deg": 125,
+          "pixel_y": 547,
+          "coefficient": -0.413699
+        },
+        {
+          "alpha_deg": 130,
+          "pixel_y": 522,
+          "coefficient": -0.345205
+        },
+        {
+          "alpha_deg": 140,
+          "pixel_y": 481,
+          "coefficient": -0.232877
+        },
+        {
+          "alpha_deg": 150,
+          "pixel_y": 428,
+          "coefficient": -0.087671
+        },
+        {
+          "alpha_deg": 155,
+          "pixel_y": 416,
+          "coefficient": -0.054795
+        },
+        {
+          "alpha_deg": 160,
+          "pixel_y": 405,
+          "coefficient": -0.024658
+        },
+        {
+          "alpha_deg": 170,
+          "pixel_y": 389,
+          "coefficient": 0.019178
+        },
+        {
+          "alpha_deg": 175,
+          "pixel_y": 392,
+          "coefficient": 0.010959
+        }
+      ]
+    },
+    {
+      "coefficient": "Cn",
+      "mach": 0.5,
+      "canard_roll_deg": -30,
+      "source_image": "Docs/Screenshot 2026-11-14 200318.jpg",
+      "source_sha256": "c78dac593d242728de7af7a9d79e3a645b5fad559a96112f016ea3d8d6d043e8",
+      "review_view": "work/r11-20261204/200318.png",
+      "zero_pixel_y": 1208.0,
+      "pixels_per_coefficient": 425.0,
+      "ordinate_read_bound_pixels": 8.0,
+      "angle_read_bound_deg": 1.0,
+      "source_measurement_bound": 0.0053,
+      "extraction": "Manual trace samples of plotted wind-tunnel curves; not original numerical measurements",
+      "rows": [
+        {
+          "alpha_deg": -10,
+          "pixel_y": 1224,
+          "coefficient": -0.037647
+        },
+        {
+          "alpha_deg": 0,
+          "pixel_y": 1208,
+          "coefficient": 0.0
+        },
+        {
+          "alpha_deg": 10,
+          "pixel_y": 1187,
+          "coefficient": 0.049412
+        },
+        {
+          "alpha_deg": 20,
+          "pixel_y": 1184,
+          "coefficient": 0.056471
+        },
+        {
+          "alpha_deg": 30,
+          "pixel_y": 1184,
+          "coefficient": 0.056471
+        },
+        {
+          "alpha_deg": 40,
+          "pixel_y": 1190,
+          "coefficient": 0.042353
+        },
+        {
+          "alpha_deg": 50,
+          "pixel_y": 1207,
+          "coefficient": 0.002353
+        },
+        {
+          "alpha_deg": 55,
+          "pixel_y": 1223,
+          "coefficient": -0.035294
+        },
+        {
+          "alpha_deg": 60,
+          "pixel_y": 1247,
+          "coefficient": -0.091765
+        },
+        {
+          "alpha_deg": 65,
+          "pixel_y": 1260,
+          "coefficient": -0.122353
+        },
+        {
+          "alpha_deg": 70,
+          "pixel_y": 1269,
+          "coefficient": -0.143529
+        },
+        {
+          "alpha_deg": 80,
+          "pixel_y": 1290,
+          "coefficient": -0.192941
+        },
+        {
+          "alpha_deg": 90,
+          "pixel_y": 1294,
+          "coefficient": -0.202353
+        },
+        {
+          "alpha_deg": 100,
+          "pixel_y": 1285,
+          "coefficient": -0.181176
+        },
+        {
+          "alpha_deg": 110,
+          "pixel_y": 1267,
+          "coefficient": -0.138824
+        },
+        {
+          "alpha_deg": 120,
+          "pixel_y": 1257,
+          "coefficient": -0.115294
+        },
+        {
+          "alpha_deg": 125,
+          "pixel_y": 1285,
+          "coefficient": -0.181176
+        },
+        {
+          "alpha_deg": 130,
+          "pixel_y": 1292,
+          "coefficient": -0.197647
+        },
+        {
+          "alpha_deg": 140,
+          "pixel_y": 1277,
+          "coefficient": -0.162353
+        },
+        {
+          "alpha_deg": 150,
+          "pixel_y": 1269,
+          "coefficient": -0.143529
+        },
+        {
+          "alpha_deg": 155,
+          "pixel_y": 1256,
+          "coefficient": -0.112941
+        },
+        {
+          "alpha_deg": 160,
+          "pixel_y": 1245,
+          "coefficient": -0.087059
+        },
+        {
+          "alpha_deg": 170,
+          "pixel_y": 1222,
+          "coefficient": -0.032941
+        },
+        {
+          "alpha_deg": 175,
+          "pixel_y": 1214,
+          "coefficient": -0.014118
+        }
+      ]
+    },
+    {
+      "coefficient": "Cn",
+      "mach": 0.5,
+      "canard_roll_deg": -60,
+      "source_image": "Docs/Screenshot 2026-11-14 200318.jpg",
+      "source_sha256": "c78dac593d242728de7af7a9d79e3a645b5fad559a96112f016ea3d8d6d043e8",
+      "review_view": "work/r11-20261204/200318.png",
+      "zero_pixel_y": 1378.0,
+      "pixels_per_coefficient": 425.0,
+      "ordinate_read_bound_pixels": 8.0,
+      "angle_read_bound_deg": 1.0,
+      "source_measurement_bound": 0.0053,
+      "extraction": "Manual trace samples of plotted wind-tunnel curves; not original numerical measurements",
+      "rows": [
+        {
+          "alpha_deg": -10,
+          "pixel_y": 1407,
+          "coefficient": -0.068235
+        },
+        {
+          "alpha_deg": 0,
+          "pixel_y": 1378,
+          "coefficient": 0.0
+        },
+        {
+          "alpha_deg": 10,
+          "pixel_y": 1343,
+          "coefficient": 0.082353
+        },
+        {
+          "alpha_deg": 20,
+          "pixel_y": 1332,
+          "coefficient": 0.108235
+        },
+        {
+          "alpha_deg": 30,
+          "pixel_y": 1327,
+          "coefficient": 0.12
+        },
+        {
+          "alpha_deg": 40,
+          "pixel_y": 1343,
+          "coefficient": 0.082353
+        },
+        {
+          "alpha_deg": 50,
+          "pixel_y": 1371,
+          "coefficient": 0.016471
+        },
+        {
+          "alpha_deg": 55,
+          "pixel_y": 1397,
+          "coefficient": -0.044706
+        },
+        {
+          "alpha_deg": 60,
+          "pixel_y": 1430,
+          "coefficient": -0.122353
+        },
+        {
+          "alpha_deg": 65,
+          "pixel_y": 1451,
+          "coefficient": -0.171765
+        },
+        {
+          "alpha_deg": 70,
+          "pixel_y": 1459,
+          "coefficient": -0.190588
+        },
+        {
+          "alpha_deg": 80,
+          "pixel_y": 1455,
+          "coefficient": -0.181176
+        },
+        {
+          "alpha_deg": 90,
+          "pixel_y": 1455,
+          "coefficient": -0.181176
+        },
+        {
+          "alpha_deg": 100,
+          "pixel_y": 1455,
+          "coefficient": -0.181176
+        },
+        {
+          "alpha_deg": 110,
+          "pixel_y": 1470,
+          "coefficient": -0.216471
+        },
+        {
+          "alpha_deg": 120,
+          "pixel_y": 1435,
+          "coefficient": -0.134118
+        },
+        {
+          "alpha_deg": 125,
+          "pixel_y": 1463,
+          "coefficient": -0.2
+        },
+        {
+          "alpha_deg": 130,
+          "pixel_y": 1481,
+          "coefficient": -0.242353
+        },
+        {
+          "alpha_deg": 140,
+          "pixel_y": 1480,
+          "coefficient": -0.24
+        },
+        {
+          "alpha_deg": 150,
+          "pixel_y": 1474,
+          "coefficient": -0.225882
+        },
+        {
+          "alpha_deg": 155,
+          "pixel_y": 1452,
+          "coefficient": -0.174118
+        },
+        {
+          "alpha_deg": 160,
+          "pixel_y": 1431,
+          "coefficient": -0.124706
+        },
+        {
+          "alpha_deg": 170,
+          "pixel_y": 1404,
+          "coefficient": -0.061176
+        },
+        {
+          "alpha_deg": 175,
+          "pixel_y": 1389,
+          "coefficient": -0.025882
+        }
+      ]
+    },
+    {
+      "coefficient": "Cl",
+      "mach": 0.5,
+      "canard_roll_deg": -30,
+      "source_image": "Docs/Screenshot 2026-11-14 200343.jpg",
+      "source_sha256": "8ad9eb904949296a595d15e039a791fe535288ef944621840331bb706322e141",
+      "review_view": "work/r11-20261204/200343.png",
+      "zero_pixel_y": 425.0,
+      "pixels_per_coefficient": 425.0,
+      "ordinate_read_bound_pixels": 8.0,
+      "angle_read_bound_deg": 1.0,
+      "source_measurement_bound": 0.0057,
+      "extraction": "Manual trace samples of plotted wind-tunnel curves; not original numerical measurements",
+      "rows": [
+        {
+          "alpha_deg": -10,
+          "pixel_y": 425,
+          "coefficient": 0.0
+        },
+        {
+          "alpha_deg": 0,
+          "pixel_y": 424,
+          "coefficient": 0.002353
+        },
+        {
+          "alpha_deg": 10,
+          "pixel_y": 425,
+          "coefficient": 0.0
+        },
+        {
+          "alpha_deg": 20,
+          "pixel_y": 425,
+          "coefficient": 0.0
+        },
+        {
+          "alpha_deg": 30,
+          "pixel_y": 425,
+          "coefficient": 0.0
+        },
+        {
+          "alpha_deg": 40,
+          "pixel_y": 425,
+          "coefficient": 0.0
+        },
+        {
+          "alpha_deg": 50,
+          "pixel_y": 426,
+          "coefficient": -0.002353
+        },
+        {
+          "alpha_deg": 55,
+          "pixel_y": 426,
+          "coefficient": -0.002353
+        },
+        {
+          "alpha_deg": 60,
+          "pixel_y": 425,
+          "coefficient": 0.0
+        },
+        {
+          "alpha_deg": 65,
+          "pixel_y": 425,
+          "coefficient": 0.0
+        },
+        {
+          "alpha_deg": 70,
+          "pixel_y": 428,
+          "coefficient": -0.007059
+        },
+        {
+          "alpha_deg": 80,
+          "pixel_y": 429,
+          "coefficient": -0.009412
+        },
+        {
+          "alpha_deg": 90,
+          "pixel_y": 426,
+          "coefficient": -0.002353
+        },
+        {
+          "alpha_deg": 100,
+          "pixel_y": 426,
+          "coefficient": -0.002353
+        },
+        {
+          "alpha_deg": 110,
+          "pixel_y": 425,
+          "coefficient": 0.0
+        },
+        {
+          "alpha_deg": 120,
+          "pixel_y": 425,
+          "coefficient": 0.0
+        },
+        {
+          "alpha_deg": 125,
+          "pixel_y": 425,
+          "coefficient": 0.0
+        },
+        {
+          "alpha_deg": 130,
+          "pixel_y": 425,
+          "coefficient": 0.0
+        },
+        {
+          "alpha_deg": 140,
+          "pixel_y": 425,
+          "coefficient": 0.0
+        },
+        {
+          "alpha_deg": 150,
+          "pixel_y": 426,
+          "coefficient": -0.002353
+        },
+        {
+          "alpha_deg": 155,
+          "pixel_y": 425,
+          "coefficient": 0.0
+        },
+        {
+          "alpha_deg": 160,
+          "pixel_y": 426,
+          "coefficient": -0.002353
+        },
+        {
+          "alpha_deg": 170,
+          "pixel_y": 425,
+          "coefficient": 0.0
+        },
+        {
+          "alpha_deg": 175,
+          "pixel_y": 425,
+          "coefficient": 0.0
+        }
+      ]
+    },
+    {
+      "coefficient": "Cl",
+      "mach": 0.5,
+      "canard_roll_deg": -60,
+      "source_image": "Docs/Screenshot 2026-11-14 200343.jpg",
+      "source_sha256": "8ad9eb904949296a595d15e039a791fe535288ef944621840331bb706322e141",
+      "review_view": "work/r11-20261204/200343.png",
+      "zero_pixel_y": 511.0,
+      "pixels_per_coefficient": 425.0,
+      "ordinate_read_bound_pixels": 8.0,
+      "angle_read_bound_deg": 1.0,
+      "source_measurement_bound": 0.0057,
+      "extraction": "Manual trace samples of plotted wind-tunnel curves; not original numerical measurements",
+      "rows": [
+        {
+          "alpha_deg": -10,
+          "pixel_y": 510,
+          "coefficient": 0.002353
+        },
+        {
+          "alpha_deg": 0,
+          "pixel_y": 510,
+          "coefficient": 0.002353
+        },
+        {
+          "alpha_deg": 10,
+          "pixel_y": 510,
+          "coefficient": 0.002353
+        },
+        {
+          "alpha_deg": 20,
+          "pixel_y": 511,
+          "coefficient": 0.0
+        },
+        {
+          "alpha_deg": 30,
+          "pixel_y": 511,
+          "coefficient": 0.0
+        },
+        {
+          "alpha_deg": 40,
+          "pixel_y": 511,
+          "coefficient": 0.0
+        },
+        {
+          "alpha_deg": 50,
+          "pixel_y": 515,
+          "coefficient": -0.009412
+        },
+        {
+          "alpha_deg": 55,
+          "pixel_y": 515,
+          "coefficient": -0.009412
+        },
+        {
+          "alpha_deg": 60,
+          "pixel_y": 514,
+          "coefficient": -0.007059
+        },
+        {
+          "alpha_deg": 65,
+          "pixel_y": 515,
+          "coefficient": -0.009412
+        },
+        {
+          "alpha_deg": 70,
+          "pixel_y": 516,
+          "coefficient": -0.011765
+        },
+        {
+          "alpha_deg": 80,
+          "pixel_y": 516,
+          "coefficient": -0.011765
+        },
+        {
+          "alpha_deg": 90,
+          "pixel_y": 516,
+          "coefficient": -0.011765
+        },
+        {
+          "alpha_deg": 100,
+          "pixel_y": 516,
+          "coefficient": -0.011765
+        },
+        {
+          "alpha_deg": 110,
+          "pixel_y": 512,
+          "coefficient": -0.002353
+        },
+        {
+          "alpha_deg": 120,
+          "pixel_y": 511,
+          "coefficient": 0.0
+        },
+        {
+          "alpha_deg": 125,
+          "pixel_y": 512,
+          "coefficient": -0.002353
+        },
+        {
+          "alpha_deg": 130,
+          "pixel_y": 512,
+          "coefficient": -0.002353
+        },
+        {
+          "alpha_deg": 140,
+          "pixel_y": 512,
+          "coefficient": -0.002353
+        },
+        {
+          "alpha_deg": 150,
+          "pixel_y": 511,
+          "coefficient": 0.0
+        },
+        {
+          "alpha_deg": 155,
+          "pixel_y": 512,
+          "coefficient": -0.002353
+        },
+        {
+          "alpha_deg": 160,
+          "pixel_y": 512,
+          "coefficient": -0.002353
+        },
+        {
+          "alpha_deg": 170,
+          "pixel_y": 512,
+          "coefficient": -0.002353
+        },
+        {
+          "alpha_deg": 175,
+          "pixel_y": 512,
+          "coefficient": -0.002353
+        }
+      ]
+    }
+  ],
+  "limitations": [
+    "Trace extraction has separate reading uncertainty; no flight-model accuracy claim",
+    "Between sampled angles interpolation is an engineering approximation, not additional measurements",
+    "No periodic extension, Mach extrapolation or arbitrary-roll continuation is implied",
+    "Wind-tunnel static roll near zero does not measure dynamic roll damping",
+    "Figure 6 rolls the canard assembly while the aft vehicle remains at zero roll; data are mathematically transferred to rolled axes"
+  ]
+}

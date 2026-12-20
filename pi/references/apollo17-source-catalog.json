@@ -1,0 +1,20 @@
+[
+  {
+    "file": "Apollo17-LM-final-eload.pdf",
+    "url": "https://www.ibiblio.org/apollo/Documents/padload_17_lm.pdf",
+    "sha256": "0d61ecfc382c0c4774a795610074e46a8d7b2524889153fdde78c754feeee777",
+    "status": "Verified P27 subset imported (LM REFSMMAT and CM/LM TEPHEM); complete mission load and flight alignment remain incomplete"
+  },
+  {
+    "file": "Apollo17-CM-final-eload.pdf",
+    "url": "https://www.ibiblio.org/apollo/Documents/padload_17_cm.pdf",
+    "sha256": "6b1a450e6af9ce2c43c801f5bf50ec6f9c4fbd585599c078d953b4eea11b67a1",
+    "status": "Verified P27 subset imported (LM REFSMMAT and CM/LM TEPHEM); complete mission load and flight alignment remain incomplete"
+  },
+  {
+    "file": "Apollo17-AS512-postflight-trajectory.pdf",
+    "url": "https://www.ibiblio.org/apollo/Documents/19760012111.pdf",
+    "sha256": "f9ee108e30f1374caccccca17ac6117188265499afd68d71f0d6474c20c8a231",
+    "status": "Archived source; numerical tables and loads not yet imported into flight computers"
+  }
+]

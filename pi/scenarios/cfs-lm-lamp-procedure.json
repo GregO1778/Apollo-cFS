@@ -1,0 +1,130 @@
+{
+  "name": "Original LM V35 under four-computer cFS stepping",
+  "duration": 4,
+  "events": [
+    {
+      "at": 1.0,
+      "computer": "LM",
+      "action": "input",
+      "address": 13,
+      "value": 18
+    },
+    {
+      "at": 1.24,
+      "computer": "LM",
+      "action": "input",
+      "address": 13,
+      "value": 0
+    },
+    {
+      "at": 1.4,
+      "computer": "LM",
+      "action": "input",
+      "address": 13,
+      "value": 17
+    },
+    {
+      "at": 1.64,
+      "computer": "LM",
+      "action": "input",
+      "address": 13,
+      "value": 0
+    },
+    {
+      "at": 1.8,
+      "computer": "LM",
+      "action": "input",
+      "address": 13,
+      "value": 3
+    },
+    {
+      "at": 2.04,
+      "computer": "LM",
+      "action": "input",
+      "address": 13,
+      "value": 0
+    },
+    {
+      "at": 2.2,
+      "computer": "LM",
+      "action": "input",
+      "address": 13,
+      "value": 5
+    },
+    {
+      "at": 2.44,
+      "computer": "LM",
+      "action": "input",
+      "address": 13,
+      "value": 0
+    },
+    {
+      "at": 2.6,
+      "computer": "LM",
+      "action": "input",
+      "address": 13,
+      "value": 28
+    },
+    {
+      "at": 2.84,
+      "computer": "LM",
+      "action": "input",
+      "address": 13,
+      "value": 0
+    }
+  ],
+  "checks": [
+    {
+      "at": 4,
+      "computer": "LM",
+      "path": [
+        "step_sequence"
+      ],
+      "equals": 200
+    },
+    {
+      "at": 4,
+      "computer": "CM",
+      "path": [
+        "step_sequence"
+      ],
+      "equals": 200
+    },
+    {
+      "at": 4,
+      "computer": "AGS",
+      "path": [
+        "step_sequence"
+      ],
+      "equals": 200
+    },
+    {
+      "at": 4,
+      "computer": "LVDC",
+      "path": [
+        "step_sequence"
+      ],
+      "equals": 200
+    },
+    {
+      "at": 4,
+      "computer": "LM",
+      "path": [
+        "state",
+        "relays",
+        10
+      ],
+      "equals": 21437
+    },
+    {
+      "at": 4,
+      "computer": "LM",
+      "path": [
+        "state",
+        "relays",
+        9
+      ],
+      "equals": 19389
+    }
+  ]
+}

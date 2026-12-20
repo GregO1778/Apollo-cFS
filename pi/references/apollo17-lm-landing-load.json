@@ -1,0 +1,992 @@
+{
+  "schema_version": 1,
+  "program": "Luminary210",
+  "source_file": "Apollo17-LM-final-eload.pdf",
+  "source_sha256": "0d61ecfc382c0c4774a795610074e46a8d7b2524889153fdde78c754feeee777",
+  "scope": "Landing guidance and ignition load subset; not a complete mission initialization",
+  "records": [
+    {
+      "name": "TLAND",
+      "address_octal": "2026",
+      "words_octal": [
+        "04663",
+        "20221"
+      ],
+      "scale_exponent": 28,
+      "printed_agc_value": "4.068980900e7",
+      "pdf_page": 9,
+      "status": "verified"
+    },
+    {
+      "name": "VELBIAS",
+      "address_octal": "2400",
+      "words_octal": [
+        "00001",
+        "36331"
+      ],
+      "scale_exponent": 6,
+      "printed_agc_value": "7.620000000e-3",
+      "pdf_page": 9,
+      "status": "verified"
+    },
+    {
+      "name": "RBRFGX",
+      "address_octal": "2402",
+      "words_octal": [
+        "77777",
+        "42227"
+      ],
+      "scale_exponent": 24,
+      "printed_agc_value": "-9.504757622e2",
+      "pdf_page": 9,
+      "status": "verified"
+    },
+    {
+      "name": "RAPFGX",
+      "address_octal": "2404",
+      "words_octal": [
+        "00000",
+        "01405"
+      ],
+      "scale_exponent": 24,
+      "printed_agc_value": "4.831080000e1",
+      "pdf_page": 9,
+      "status": "verified"
+    },
+    {
+      "name": "RBRFGZ",
+      "address_octal": "2406",
+      "words_octal": [
+        "77774",
+        "60122"
+      ],
+      "scale_exponent": 24,
+      "printed_agc_value": "-3.578791217e3",
+      "pdf_page": 9,
+      "status": "verified"
+    },
+    {
+      "name": "RAPFGZ",
+      "address_octal": "2410",
+      "words_octal": [
+        "77777",
+        "77572"
+      ],
+      "scale_exponent": 24,
+      "printed_agc_value": "-8.337925920",
+      "pdf_page": 10,
+      "status": "verified"
+    },
+    {
+      "name": "VBRFGX",
+      "address_octal": "2412",
+      "words_octal": [
+        "77766",
+        "55311"
+      ],
+      "scale_exponent": 10,
+      "printed_agc_value": "-5.988379997e-1",
+      "pdf_page": 10,
+      "status": "verified"
+    },
+    {
+      "name": "VAPFGX",
+      "address_octal": "2414",
+      "words_octal": [
+        "77777",
+        "72367"
+      ],
+      "scale_exponent": 10,
+      "printed_agc_value": "-1.077394848e-2",
+      "pdf_page": 10,
+      "status": "verified"
+    },
+    {
+      "name": "VBRFGZ",
+      "address_octal": "2416",
+      "words_octal": [
+        "77767",
+        "73603"
+      ],
+      "scale_exponent": 10,
+      "printed_agc_value": "-5.082843886e-1",
+      "pdf_page": 10,
+      "status": "verified"
+    },
+    {
+      "name": "VAPFGZ",
+      "address_octal": "2420",
+      "words_octal": [
+        "00000",
+        "00024"
+      ],
+      "scale_exponent": 10,
+      "printed_agc_value": "7.604912400e-5",
+      "pdf_page": 10,
+      "status": "verified"
+    },
+    {
+      "name": "ABRFGX",
+      "address_octal": "2422",
+      "words_octal": [
+        "77772",
+        "50265"
+      ],
+      "scale_exponent": -4,
+      "printed_agc_value": "-2.189220331e-5",
+      "pdf_page": 10,
+      "status": "verified"
+    },
+    {
+      "name": "AAPFGX",
+      "address_octal": "2424",
+      "words_octal": [
+        "00000",
+        "23567"
+      ],
+      "scale_exponent": -4,
+      "printed_agc_value": "2.352394584e-6",
+      "pdf_page": 10,
+      "status": "verified"
+    },
+    {
+      "name": "ABRFGZ",
+      "address_octal": "2426",
+      "words_octal": [
+        "77675",
+        "65140"
+      ],
+      "scale_exponent": -4,
+      "printed_agc_value": "-2.530586851e-4",
+      "pdf_page": 11,
+      "status": "verified"
+    },
+    {
+      "name": "AAPFGZ",
+      "address_octal": "2430",
+      "words_octal": [
+        "77773",
+        "51173"
+      ],
+      "scale_exponent": -4,
+      "printed_agc_value": "-1.797183096e-5",
+      "pdf_page": 11,
+      "status": "verified"
+    },
+    {
+      "name": "VBRFG*",
+      "address_octal": "2432",
+      "words_octal": [
+        "77755",
+        "65351"
+      ],
+      "scale_exponent": 13,
+      "printed_agc_value": "-9.149120640",
+      "pdf_page": 11,
+      "status": "blocked_source_conflict",
+      "reason": "Printed octal words decode to -9.16473388671875 m/cs, outside the quantization/rounding interval for printed -9.149120640 m/cs. Do not silently replace the words.",
+      "resolution": {
+        "words_octal": [
+          "77755",
+          "66351"
+        ],
+        "source_file": "Apollo17-landing-simulation.pdf",
+        "source_sha256": "f9015037d7f97bb84268328aee855ee70099f3353fb002ed8d929cccdf83469c",
+        "pdf_page": 32,
+        "printed_page": 26,
+        "source_url": "https://archive.org/details/apollo17landingd00miti",
+        "basis": "Visually verified original 1972-12-13 simulation load address 002433 is 66351, corroborating the decimal value in the final E-load. Original conflicting printed octal retained for audit."
+      }
+    },
+    {
+      "name": "VAPFG*",
+      "address_octal": "2434",
+      "words_octal": [
+        "00000",
+        "00055"
+      ],
+      "scale_exponent": 13,
+      "printed_agc_value": "1.368884232e-3",
+      "pdf_page": 11,
+      "status": "verified"
+    },
+    {
+      "name": "ABRFG*",
+      "address_octal": "2436",
+      "words_octal": [
+        "77161",
+        "77106"
+      ],
+      "scale_exponent": -4,
+      "printed_agc_value": "-1.518352117e-3",
+      "pdf_page": 11,
+      "status": "verified"
+    },
+    {
+      "name": "AAPFG*",
+      "address_octal": "2440",
+      "words_octal": [
+        "77743",
+        "67344"
+      ],
+      "scale_exponent": -4,
+      "printed_agc_value": "-1.078309858e-4",
+      "pdf_page": 11,
+      "status": "verified"
+    },
+    {
+      "name": "JBRFG*",
+      "address_octal": "2442",
+      "words_octal": [
+        "77541",
+        "63456"
+      ],
+      "scale_exponent": -21,
+      "printed_agc_value": "-4.609691263e-9",
+      "pdf_page": 11,
+      "status": "verified"
+    },
+    {
+      "name": "JAPFG*",
+      "address_octal": "2444",
+      "words_octal": [
+        "00704",
+        "04643"
+      ],
+      "scale_exponent": -21,
+      "printed_agc_value": "1.315931328e-8",
+      "pdf_page": 12,
+      "status": "verified"
+    },
+    {
+      "name": "GAINBRAK",
+      "address_octal": "2446",
+      "words_octal": [
+        "37777",
+        "37777"
+      ],
+      "scale_exponent": 0,
+      "printed_agc_value": "9.999999963e-1",
+      "pdf_page": 12,
+      "status": "verified"
+    },
+    {
+      "name": "GAINAPPR",
+      "address_octal": "2450",
+      "words_octal": [
+        "00000",
+        "00000"
+      ],
+      "scale_exponent": 0,
+      "printed_agc_value": "0",
+      "pdf_page": 12,
+      "status": "verified"
+    },
+    {
+      "name": "TCGFBRAK",
+      "address_octal": "2452",
+      "words_octal": [
+        "00567"
+      ],
+      "scale_exponent": 17,
+      "printed_agc_value": "3.000000000e3",
+      "pdf_page": 12,
+      "status": "verified"
+    },
+    {
+      "name": "TCGIBRAK",
+      "address_octal": "2453",
+      "words_octal": [
+        "25762"
+      ],
+      "scale_exponent": 17,
+      "printed_agc_value": "9.000000000e4",
+      "pdf_page": 12,
+      "status": "verified"
+    },
+    {
+      "name": "TCGFAPPR",
+      "address_octal": "2454",
+      "words_octal": [
+        "00113"
+      ],
+      "scale_exponent": 17,
+      "printed_agc_value": "6.000000000e2",
+      "pdf_page": 12,
+      "status": "verified"
+    },
+    {
+      "name": "TCGIAPPR",
+      "address_octal": "2455",
+      "words_octal": [
+        "04704"
+      ],
+      "scale_exponent": 17,
+      "printed_agc_value": "2.000000000e4",
+      "pdf_page": 12,
+      "status": "verified"
+    },
+    {
+      "name": "VIGN",
+      "address_octal": "2456",
+      "words_octal": [
+        "00416",
+        "12072"
+      ],
+      "scale_exponent": 10,
+      "printed_agc_value": "1.689475188e1",
+      "pdf_page": 12,
+      "status": "verified"
+    },
+    {
+      "name": "RIGNX",
+      "address_octal": "2460",
+      "words_octal": [
+        "77721",
+        "60557"
+      ],
+      "scale_exponent": 24,
+      "printed_agc_value": "-4.759300514e4",
+      "pdf_page": 12,
+      "status": "verified"
+    },
+    {
+      "name": "RIGNZ",
+      "address_octal": "2462",
+      "words_octal": [
+        "77065",
+        "41001"
+      ],
+      "scale_exponent": 24,
+      "printed_agc_value": "-4.699838606e5",
+      "pdf_page": 13,
+      "status": "verified"
+    },
+    {
+      "name": "KIGNX/B4",
+      "address_octal": "2464",
+      "words_octal": [
+        "77251",
+        "77371"
+      ],
+      "scale_exponent": 4,
+      "printed_agc_value": "-3.340000000e-1",
+      "pdf_page": 13,
+      "status": "verified"
+    },
+    {
+      "name": "KIGNY/B8",
+      "address_octal": "2466",
+      "words_octal": [
+        "76366",
+        "60601"
+      ],
+      "scale_exponent": -16,
+      "printed_agc_value": "-7.240813648e-7",
+      "pdf_page": 13,
+      "status": "verified"
+    },
+    {
+      "name": "KIGNV/B4",
+      "address_octal": "2470",
+      "words_octal": [
+        "71727",
+        "57777"
+      ],
+      "scale_exponent": 18,
+      "printed_agc_value": "-4.980000000e4",
+      "pdf_page": 13,
+      "status": "verified"
+    },
+    {
+      "name": "LRHMAX",
+      "address_octal": "3420",
+      "words_octal": [
+        "35610"
+      ],
+      "scale_exponent": 14,
+      "printed_agc_value": "1.524000000e4",
+      "pdf_page": 21,
+      "status": "verified"
+    },
+    {
+      "name": "LRWH",
+      "address_octal": "3421",
+      "words_octal": [
+        "13146"
+      ],
+      "scale_exponent": 0,
+      "printed_agc_value": "3.500000000e-1",
+      "pdf_page": 21,
+      "status": "verified"
+    },
+    {
+      "name": "ZOOMTIME",
+      "address_octal": "3422",
+      "words_octal": [
+        "05050"
+      ],
+      "scale_exponent": 14,
+      "printed_agc_value": "2.600000000e3",
+      "pdf_page": 21,
+      "status": "verified"
+    },
+    {
+      "name": "TENDBRAK",
+      "address_octal": "3423",
+      "words_octal": [
+        "01407"
+      ],
+      "scale_exponent": 17,
+      "printed_agc_value": "6.200000000e3",
+      "pdf_page": 21,
+      "status": "verified"
+    },
+    {
+      "name": "TENDAPPR",
+      "address_octal": "3424",
+      "words_octal": [
+        "00226"
+      ],
+      "scale_exponent": 17,
+      "printed_agc_value": "1.200000000e3",
+      "pdf_page": 21,
+      "status": "verified"
+    },
+    {
+      "name": "DELTTFAP",
+      "address_octal": "3425",
+      "words_octal": [
+        "76224"
+      ],
+      "scale_exponent": 17,
+      "printed_agc_value": "-7.000000000e3",
+      "pdf_page": 21,
+      "status": "verified"
+    },
+    {
+      "name": "LEADTIME",
+      "address_octal": "3426",
+      "words_octal": [
+        "77743"
+      ],
+      "scale_exponent": 17,
+      "printed_agc_value": "-2.200000000e2",
+      "pdf_page": 21,
+      "status": "verified"
+    },
+    {
+      "name": "RPCRTIME",
+      "address_octal": "3427",
+      "words_octal": [
+        "01407"
+      ],
+      "scale_exponent": 17,
+      "printed_agc_value": "6.200000000e3",
+      "pdf_page": 21,
+      "status": "verified"
+    },
+    {
+      "name": "RPCRTQSW",
+      "address_octal": "3430",
+      "words_octal": [
+        "57777"
+      ],
+      "scale_exponent": 1,
+      "printed_agc_value": "-1.000000000e0",
+      "pdf_page": 21,
+      "status": "verified"
+    },
+    {
+      "name": "TNEWA",
+      "address_octal": "3431",
+      "words_octal": [
+        "20000",
+        "00000"
+      ],
+      "scale_exponent": 28,
+      "printed_agc_value": "1.342177280e8",
+      "pdf_page": 21,
+      "status": "verified"
+    },
+    {
+      "name": "2LATE466",
+      "address_octal": "2477",
+      "words_octal": [
+        "00000",
+        "00226"
+      ],
+      "scale_exponent": 28,
+      "printed_agc_value": "150",
+      "pdf_page": 14,
+      "status": "verified"
+    },
+    {
+      "name": "DELQFIX",
+      "address_octal": "2503",
+      "words_octal": [
+        "00000",
+        "00750"
+      ],
+      "scale_exponent": 24,
+      "printed_agc_value": "30.48",
+      "pdf_page": 14,
+      "status": "verified"
+    },
+    {
+      "name": "LRVMAX",
+      "address_octal": "2511",
+      "words_octal": [
+        "01717"
+      ],
+      "scale_exponent": 7,
+      "printed_agc_value": "7.62",
+      "pdf_page": 14,
+      "status": "verified"
+    },
+    {
+      "name": "LRVF",
+      "address_octal": "2512",
+      "words_octal": [
+        "00116"
+      ],
+      "scale_exponent": 7,
+      "printed_agc_value": ".6096",
+      "pdf_page": 14,
+      "status": "verified"
+    },
+    {
+      "name": "LRWVZ",
+      "address_octal": "2513",
+      "words_octal": [
+        "11463"
+      ],
+      "scale_exponent": 0,
+      "printed_agc_value": ".3",
+      "pdf_page": 14,
+      "status": "verified"
+    },
+    {
+      "name": "LRWVY",
+      "address_octal": "2514",
+      "words_octal": [
+        "11463"
+      ],
+      "scale_exponent": 0,
+      "printed_agc_value": ".3",
+      "pdf_page": 14,
+      "status": "verified"
+    },
+    {
+      "name": "LRWVX",
+      "address_octal": "2515",
+      "words_octal": [
+        "11463"
+      ],
+      "scale_exponent": 0,
+      "printed_agc_value": ".3",
+      "pdf_page": 14,
+      "status": "verified"
+    },
+    {
+      "name": "LRWFZ",
+      "address_octal": "2516",
+      "words_octal": [
+        "06315"
+      ],
+      "scale_exponent": 0,
+      "printed_agc_value": ".2",
+      "pdf_page": 14,
+      "status": "verified"
+    },
+    {
+      "name": "LRWFY",
+      "address_octal": "2517",
+      "words_octal": [
+        "06315"
+      ],
+      "scale_exponent": 0,
+      "printed_agc_value": ".2",
+      "pdf_page": 14,
+      "status": "verified"
+    },
+    {
+      "name": "LRWFX",
+      "address_octal": "2520",
+      "words_octal": [
+        "06315"
+      ],
+      "scale_exponent": 0,
+      "printed_agc_value": ".2",
+      "pdf_page": 14,
+      "status": "verified"
+    },
+    {
+      "name": "LRWFF",
+      "address_octal": "2521",
+      "words_octal": [
+        "03146"
+      ],
+      "scale_exponent": 0,
+      "printed_agc_value": ".1",
+      "pdf_page": 14,
+      "status": "verified"
+    },
+    {
+      "name": "ABSC0",
+      "address_octal": "2522",
+      "words_octal": [
+        "70264"
+      ],
+      "scale_exponent": 18,
+      "printed_agc_value": "-62636.4",
+      "pdf_page": 15,
+      "status": "verified"
+    },
+    {
+      "name": "ABSC1",
+      "address_octal": "2523",
+      "words_octal": [
+        "75670"
+      ],
+      "scale_exponent": 18,
+      "printed_agc_value": "-17526",
+      "pdf_page": 15,
+      "status": "verified"
+    },
+    {
+      "name": "ABSC2",
+      "address_octal": "2524",
+      "words_octal": [
+        "76271"
+      ],
+      "scale_exponent": 18,
+      "printed_agc_value": "-13411.2",
+      "pdf_page": 15,
+      "status": "verified"
+    },
+    {
+      "name": "ABSC3",
+      "address_octal": "2525",
+      "words_octal": [
+        "76727"
+      ],
+      "scale_exponent": 18,
+      "printed_agc_value": "-8839.2",
+      "pdf_page": 15,
+      "status": "verified"
+    },
+    {
+      "name": "ABSC4",
+      "address_octal": "2526",
+      "words_octal": [
+        "77310"
+      ],
+      "scale_exponent": 18,
+      "printed_agc_value": "-4968.24",
+      "pdf_page": 15,
+      "status": "verified"
+    },
+    {
+      "name": "SLOPE0",
+      "address_octal": "2527",
+      "words_octal": [
+        "00001"
+      ],
+      "scale_exponent": 6,
+      "printed_agc_value": ".003378370000",
+      "pdf_page": 15,
+      "status": "verified"
+    },
+    {
+      "name": "SLOPE1",
+      "address_octal": "2530",
+      "words_octal": [
+        "77650"
+      ],
+      "scale_exponent": 6,
+      "printed_agc_value": "-.3407410000",
+      "pdf_page": 15,
+      "status": "verified"
+    },
+    {
+      "name": "SLOPE2",
+      "address_octal": "2531",
+      "words_octal": [
+        "00042"
+      ],
+      "scale_exponent": 6,
+      "printed_agc_value": ".1333333000",
+      "pdf_page": 15,
+      "status": "verified"
+    },
+    {
+      "name": "SLOPE3",
+      "address_octal": "2532",
+      "words_octal": [
+        "77712"
+      ],
+      "scale_exponent": 6,
+      "printed_agc_value": "-.2070860000",
+      "pdf_page": 15,
+      "status": "verified"
+    },
+    {
+      "name": "SLOPE4",
+      "address_octal": "2533",
+      "words_octal": [
+        "00004"
+      ],
+      "scale_exponent": 6,
+      "printed_agc_value": ".01411000000",
+      "pdf_page": 15,
+      "status": "verified"
+    },
+    {
+      "name": "RODSCALE",
+      "address_octal": "2534",
+      "words_octal": [
+        "14370"
+      ],
+      "scale_exponent": -7,
+      "printed_agc_value": ".003048000000",
+      "pdf_page": 15,
+      "status": "verified"
+    },
+    {
+      "name": "TAUROD",
+      "address_octal": "2535",
+      "words_octal": [
+        "11300",
+        "00000"
+      ],
+      "scale_exponent": 9,
+      "printed_agc_value": "150.0000000",
+      "pdf_page": 15,
+      "status": "verified"
+    },
+    {
+      "name": "LAG/TAU",
+      "address_octal": "2537",
+      "words_octal": [
+        "07356",
+        "34075"
+      ],
+      "scale_exponent": 0,
+      "printed_agc_value": ".2333300000",
+      "pdf_page": 16,
+      "status": "verified"
+    },
+    {
+      "name": "MINFORCE",
+      "address_octal": "2541",
+      "words_octal": [
+        "00001",
+        "27631"
+      ],
+      "scale_exponent": 12,
+      "printed_agc_value": ".4359257183",
+      "pdf_page": 16,
+      "status": "verified"
+    },
+    {
+      "name": "MAXFORCE",
+      "address_octal": "2543",
+      "words_octal": [
+        "00013",
+        "06551"
+      ],
+      "scale_exponent": 12,
+      "printed_agc_value": "2.802379617",
+      "pdf_page": 16,
+      "status": "verified"
+    },
+    {
+      "name": "J1PARM",
+      "address_octal": "2545",
+      "words_octal": [
+        "07017",
+        "03232"
+      ],
+      "scale_exponent": 23,
+      "printed_agc_value": "1842740.820",
+      "pdf_page": 16,
+      "status": "verified"
+    },
+    {
+      "name": "K1PARM",
+      "address_octal": "2547",
+      "words_octal": [
+        "73445",
+        "53142"
+      ],
+      "scale_exponent": 23,
+      "printed_agc_value": "-1160524.897",
+      "pdf_page": 16,
+      "status": "verified"
+    },
+    {
+      "name": "J2PARM",
+      "address_octal": "2551",
+      "words_octal": [
+        "07011",
+        "25247"
+      ],
+      "scale_exponent": 23,
+      "printed_agc_value": "1839957.204",
+      "pdf_page": 16,
+      "status": "verified"
+    },
+    {
+      "name": "K2PARM",
+      "address_octal": "2553",
+      "words_octal": [
+        "75532",
+        "55436"
+      ],
+      "scale_exponent": 23,
+      "printed_agc_value": "-609063.0280",
+      "pdf_page": 16,
+      "status": "verified"
+    },
+    {
+      "name": "THETCRIT",
+      "address_octal": "2555",
+      "words_octal": [
+        "00444",
+        "27621"
+      ],
+      "scale_exponent": 0,
+      "printed_agc_value": ".01786762995",
+      "pdf_page": 17,
+      "status": "verified"
+    },
+    {
+      "name": "RAMIN",
+      "address_octal": "2557",
+      "words_octal": [
+        "03324",
+        "02662"
+      ],
+      "scale_exponent": 24,
+      "printed_agc_value": "1790043.100",
+      "pdf_page": 17,
+      "status": "verified"
+    },
+    {
+      "name": "YLIM",
+      "address_octal": "2561",
+      "words_octal": [
+        "00016",
+        "32446"
+      ],
+      "scale_exponent": 24,
+      "printed_agc_value": "15186.40000",
+      "pdf_page": 17,
+      "status": "verified"
+    },
+    {
+      "name": "ABTRDOT",
+      "address_octal": "2563",
+      "words_octal": [
+        "00007",
+        "23346"
+      ],
+      "scale_exponent": 7,
+      "printed_agc_value": ".05943600000",
+      "pdf_page": 17,
+      "status": "verified"
+    },
+    {
+      "name": "COSTHET1",
+      "address_octal": "2565",
+      "words_octal": [
+        "00000",
+        "00000"
+      ],
+      "scale_exponent": 2,
+      "printed_agc_value": "0.0",
+      "pdf_page": 17,
+      "status": "verified"
+    },
+    {
+      "name": "COSTHET2",
+      "address_octal": "2567",
+      "words_octal": [
+        "06733",
+        "07535"
+      ],
+      "scale_exponent": 2,
+      "printed_agc_value": ".8660254037",
+      "pdf_page": 17,
+      "status": "verified"
+    },
+    {
+      "name": "DLAND",
+      "address_octal": "2631",
+      "words_octal": [
+        "00000",
+        "00000"
+      ],
+      "scale_exponent": 24,
+      "printed_agc_value": "0.0",
+      "pdf_page": 17,
+      "status": "verified"
+    },
+    {
+      "name": "LOWCRIT",
+      "address_octal": "2472",
+      "words_octal": [
+        "04114"
+      ],
+      "scale_exponent": 14,
+      "printed_agc_value": "2.124374401e3",
+      "pdf_page": 13,
+      "status": "verified"
+    },
+    {
+      "name": "HIGHCRIT",
+      "address_octal": "2473",
+      "words_octal": [
+        "04454"
+      ],
+      "scale_exponent": 14,
+      "printed_agc_value": "2.347992759e3",
+      "pdf_page": 13,
+      "status": "verified"
+    },
+    {
+      "name": "TAUHZ",
+      "address_octal": "2474",
+      "words_octal": [
+        "07640"
+      ],
+      "scale_exponent": 11,
+      "printed_agc_value": "5.000000000e2",
+      "pdf_page": 13,
+      "status": "verified"
+    },
+    {
+      "name": "QHZ",
+      "address_octal": "2475",
+      "words_octal": [
+        "14632"
+      ],
+      "scale_exponent": 0,
+      "printed_agc_value": "4.000000000e-1",
+      "pdf_page": 13,
+      "status": "verified"
+    },
+    {
+      "name": "AHZLIM",
+      "address_octal": "2476",
+      "words_octal": [
+        "00017"
+      ],
+      "scale_exponent": -4,
+      "printed_agc_value": "5.910010400e-5",
+      "pdf_page": 13,
+      "status": "verified"
+    }
+  ]
+}

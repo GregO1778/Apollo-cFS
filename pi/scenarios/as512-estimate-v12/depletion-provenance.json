@@ -1,0 +1,21 @@
+{
+  "source_file": "references/AS512-flight-evaluation-NASA-TM-X-69534.pdf",
+  "sha256": "8e543894efef0d9a3862ded599001d1d9c83b0e5684f85dbe85abd981f2eaa42",
+  "pdf_pages": [
+    86,
+    88,
+    229
+  ],
+  "cutoff_delay_s": 1.5,
+  "cutoff_lox_in_tank_kg": 635.0,
+  "cutoff_lox_below_tank_kg": 767.0,
+  "estimated_threshold_kg": 2453.1128370385295,
+  "assumed_lox_flow_kg_s": 700.7418913590196,
+  "estimates": [
+    "Constant low-mode four-outboard flow during delay",
+    "Lumped inventory threshold substitutes for unavailable liquid-level sensor trace",
+    "Existing finite thrust tail retained; pre-cutoff cavitation is not modeled"
+  ],
+  "historical_sensor_calibration_verified": false,
+  "reference_trajectory_used": false
+}

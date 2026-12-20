@@ -1,0 +1,75 @@
+{
+  "scope": "Verified transcription subset, not complete mission initialization",
+  "full_navigation_initialization_validated": false,
+  "sources": {
+    "LM": {
+      "file": "Apollo17-LM-final-eload.pdf",
+      "sha256": "0d61ecfc382c0c4774a795610074e46a8d7b2524889153fdde78c754feeee777",
+      "program": "Luminary210",
+      "matrix_pdf_pages": [
+        5,
+        6
+      ],
+      "matrix_address_octal": "1731",
+      "matrix_words_octal": [
+        "61124",
+        "73630",
+        "74533",
+        "54523",
+        "04773",
+        "21241",
+        "05701",
+        "05675",
+        "72446",
+        "52252",
+        "15666",
+        "36072",
+        "76641",
+        "64630",
+        "16534",
+        "27432",
+        "06177",
+        "37327"
+      ],
+      "matrix_printed_values": [
+        -0.92714005,
+        -0.20759329,
+        0.3119557,
+        0.36733196,
+        -0.33907191,
+        0.86608167,
+        -0.074017336,
+        0.91757031,
+        0.39062279
+      ],
+      "tephem_pdf_page": 5,
+      "tephem_address_octal": "1706",
+      "tephem_words_octal": [
+        "00020",
+        "34666",
+        "32260"
+      ],
+      "tephem_printed_centiseconds": 4537038000
+    },
+    "CM": {
+      "file": "Apollo17-CM-final-eload.pdf",
+      "sha256": "6b1a450e6af9ce2c43c801f5bf50ec6f9c4fbd585599c078d953b4eea11b67a1",
+      "program": "Artemis072",
+      "tephem_pdf_page": 6,
+      "tephem_address_octal": "1706",
+      "tephem_words_octal": [
+        "00020",
+        "33550",
+        "04000"
+      ],
+      "tephem_printed_centiseconds": 4527360000,
+      "note": "Document annotates this TEPHEM for midnight prior to Dec. 6, 1972. The next page stores tape revision/date information at REFSMMAT addresses; it is not a complete CM orientation matrix."
+    }
+  },
+  "unresolved": [
+    "Complete navigation E-load transcription and flight-phase compatibility remain unverified.",
+    "LM backup navigation update on PDF page 24 prints 000:55:37.53 but its two time words are both 37777; no replacement or mission epoch is inferred.",
+    "TEPHEM is an ephemeris reference parameter, not a direct TIME1/TIME2 clock-setting command.",
+    "Prelaunch flag values in a load table do not demonstrate a physical alignment procedure."
+  ]
+}

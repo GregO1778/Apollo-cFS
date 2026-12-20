@@ -1,0 +1,181 @@
+{
+  "schema_version": 1,
+  "scope": "Published navigation parameter subset; not a complete flight initialization",
+  "computers": {
+    "LM": {
+      "file": "Apollo17-LM-final-eload.pdf",
+      "sha256": "0d61ecfc382c0c4774a795610074e46a8d7b2524889153fdde78c754feeee777",
+      "program": "Luminary210",
+      "blocks": [
+        {
+          "name": "X789",
+          "address_octal": "1700",
+          "words_octal": [
+            "00000",
+            "00000",
+            "00000",
+            "00000",
+            "00000",
+            "00000"
+          ],
+          "scale_exponent": 3,
+          "printed_values": [
+            "0",
+            "0",
+            "0"
+          ],
+          "pdf_pages": [
+            4
+          ],
+          "units": "rad",
+          "status": "verified"
+        },
+        {
+          "name": "-AYO,AXO",
+          "address_octal": "1711",
+          "words_octal": [
+            "00001",
+            "36744",
+            "00000",
+            "06172"
+          ],
+          "scale_exponent": 0,
+          "printed_values": [
+            "1.200586557e-4",
+            "1.189857721e-5"
+          ],
+          "pdf_pages": [
+            5
+          ],
+          "units": "rad",
+          "status": "verified"
+        },
+        {
+          "name": "504LM",
+          "address_octal": "2012",
+          "words_octal": [
+            "00004",
+            "24336",
+            "00005",
+            "32552",
+            "77776",
+            "52362"
+          ],
+          "scale_exponent": 0,
+          "printed_values": [
+            "2.831146121e-4",
+            "3.561154008e-4",
+            "-1.020915806e-4"
+          ],
+          "pdf_pages": [
+            8
+          ],
+          "units": "rad",
+          "status": "verified"
+        },
+        {
+          "name": "RLS",
+          "address_octal": "2020",
+          "words_octal": [
+            "00252",
+            "31721",
+            "00145",
+            "23640",
+            "00110",
+            "37410"
+          ],
+          "scale_exponent": 27,
+          "printed_values": [
+            "1.399272335e6",
+            "8.324640931e5",
+            "5.978921114e5"
+          ],
+          "pdf_pages": [
+            8
+          ],
+          "units": "m in Moon-fixed reference axes",
+          "status": "verified"
+        }
+      ]
+    },
+    "CM": {
+      "file": "Apollo17-CM-final-eload.pdf",
+      "sha256": "6b1a450e6af9ce2c43c801f5bf50ec6f9c4fbd585599c078d953b4eea11b67a1",
+      "program": "Artemis072",
+      "blocks": [
+        {
+          "name": "UNITW",
+          "address_octal": "1711",
+          "words_octal": [
+            "00001",
+            "36744",
+            "00000",
+            "06172",
+            "37777",
+            "37776"
+          ],
+          "scale_exponent": 0,
+          "printed_values": [
+            "1.200586557e-4",
+            "1.189857721e-5",
+            "9.999999926e-1"
+          ],
+          "pdf_pages": [
+            6
+          ],
+          "units": "unitless",
+          "status": "verified"
+        },
+        {
+          "name": "504LM",
+          "address_octal": "2011",
+          "words_octal": [
+            "00004",
+            "24336",
+            "00005",
+            "32552",
+            "77776",
+            "52362"
+          ],
+          "scale_exponent": 0,
+          "printed_values": [
+            "2.831146121e-4",
+            "3.561154008e-4",
+            "-1.020915806e-4"
+          ],
+          "pdf_pages": [
+            8,
+            9
+          ],
+          "units": "rad",
+          "status": "verified",
+          "transcription_review": "2026-09-27: visually reviewed PDF page 9 (printed page 7). Address 2016 reads 52362; previous 52336 was a catalog transcription error, not a source conflict."
+        },
+        {
+          "name": "RLS",
+          "address_octal": "2025",
+          "words_octal": [
+            "00252",
+            "31721",
+            "00145",
+            "23640",
+            "00110",
+            "37410"
+          ],
+          "scale_exponent": 27,
+          "printed_values": [
+            "1.399272335e6",
+            "8.324640931e5",
+            "5.978921114e5"
+          ],
+          "pdf_pages": [
+            9,
+            10
+          ],
+          "units": "m in Moon-fixed reference axes",
+          "status": "verified"
+        }
+      ]
+    }
+  }
+}

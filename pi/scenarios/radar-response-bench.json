@@ -1,0 +1,149 @@
+{
+  "dry_mass_kg": 2500,
+  "fuel_kg": 0,
+  "body_rate_rad_s": [
+    0.01,
+    0.02,
+    0.03
+  ],
+  "rigid_body": {
+    "inertia_kg_m2": [
+      [
+        5166.666666666667,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        6266.666666666667,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        5700.0
+      ]
+    ],
+    "external_body_torque_nm": [
+      1,
+      2,
+      3
+    ],
+    "thrust_lever_body_m": [
+      0.2,
+      0,
+      0
+    ],
+    "provenance": "Synthetic conservation fixture; not Apollo calibration"
+  },
+  "attached_stage": {
+    "name": "Synthetic released body",
+    "dry_mass_kg": 500,
+    "fuel_kg": 0,
+    "separation_impulse_body_n_s": [
+      30,
+      10,
+      20
+    ],
+    "carries_landing_radar": true,
+    "rigid_separation": {
+      "retained_inertia_kg_m2": [
+        [
+          3000,
+          0,
+          0
+        ],
+        [
+          0,
+          4000,
+          0
+        ],
+        [
+          0,
+          0,
+          5000
+        ]
+      ],
+      "released_inertia_kg_m2": [
+        [
+          500,
+          0,
+          0
+        ],
+        [
+          0,
+          600,
+          0
+        ],
+        [
+          0,
+          0,
+          700
+        ]
+      ],
+      "com_separation_body_m": [
+        0,
+        0,
+        -2
+      ],
+      "application_point_body_m": [
+        0.3,
+        0.2,
+        -0.5
+      ],
+      "provenance": "Synthetic geometry"
+    }
+  },
+  "radar": {
+    "target_position_m": [
+      1000,
+      0,
+      1747400
+    ],
+    "target_velocity_m_s": [
+      0.5,
+      0,
+      0
+    ],
+    "surface_rotation_rad_s": [
+      0,
+      1e-05,
+      0
+    ],
+    "rendezvous_acquisition": {
+      "boresight_body": [
+        1,
+        0,
+        0
+      ],
+      "capture_half_angle_deg": 5,
+      "acquisition_seconds": 0.04,
+      "maximum_range_m": 2000,
+      "calibration_source": "Analytic test fixture, not flight calibration",
+      "dynamics": {
+        "slew_rate_deg_s": 10,
+        "tracking_half_angle_deg": 10,
+        "loss_seconds": 0.1,
+        "search_rate_deg_s": 30,
+        "search_half_angle_deg": 20
+      }
+    },
+    "electronics": {
+      "sample_period_s": 0.02,
+      "latency_s": 0.04,
+      "max_age_s": 0.1,
+      "bias_counts": {
+        "1": 2,
+        "7": -1
+      },
+      "scale_error": {
+        "2": 0.0001
+      },
+      "noise_std_counts": {
+        "1": 0.3
+      },
+      "seed": 42,
+      "provenance": "Synthetic test fixture"
+    }
+  }
+}

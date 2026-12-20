@@ -1,0 +1,13 @@
+{
+  "source_file": "original/programs/AS512/EVENTS_PROCESSOR.lvdc",
+  "source_sha256": "471401294e688e71600249235b60aebe86d851e56a26f76ff9200c6e0a5f6a65",
+  "routine": "L.E50 / LE50",
+  "instruction": "PIO 172 (octal)",
+  "following_halt_address": "4/16/0/053 (octal)",
+  "behavior": "Zero the three modeled attitude ladder commands at the output cycle; keep LE50 a flight failure",
+  "limits": [
+    "No analog clamp transient model",
+    "No unverified release/reset sequence: subsequent ladder writes fault",
+    "Only the three modeled attitude-command axes are represented"
+  ]
+}

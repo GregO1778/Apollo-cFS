@@ -1,0 +1,509 @@
+{
+  "schema_version": 1,
+  "source": {
+    "file": "references/Apollo17-APE-data-book.pdf",
+    "sha256": "e06e482428d1c7c96c1db8e41893e8c5692fc89c8f9a5a3de0f4e2968003613d",
+    "url": "https://apollo.im-ldi.com/SUPPORT_DATA/Apollo17_APE_Data_Book.pdf",
+    "report": "JSC-08573 / 73-FM-178",
+    "date": "1974-02-22",
+    "review": "Visual transcription of initial-vector pages from rendered source; original PDF page order retained, including swapped printed 3-2/3-3 pages"
+  },
+  "scope": "Fourteen sparse CM lunar-orbit reconstructed vectors; not a continuous trajectory, LM trajectory, powered-flight history, or direct raw measurement",
+  "definitions": {
+    "frame_pdf_pages": [
+      5,
+      7
+    ],
+    "velocity_semantics": "Inertial velocity components resolved on instantaneous selenographic axes, not coordinate derivatives in a rotating frame",
+    "base_time_printed": "1973-12-07 05:33:00",
+    "base_time_status": "Year conflicts with 1972 dated output sheets. Absolute epoch requires explicit reviewed resolution; no automatic one-year correction.",
+    "libration_model": "RTCC (Koziell)",
+    "ephemeris": "JPL DE19",
+    "lunar_potential": "L-1",
+    "lunar_radius_km": "1738.09",
+    "source_uncertainty_status": "Camera-angle and clock assumptions are not a position/velocity reconstruction accuracy statement"
+  },
+  "states": [
+    {
+      "id": "ape-mapping-rev-2",
+      "revolution": 2,
+      "pdf_page": 10,
+      "printed_page": "3-2",
+      "printed_time_from_base": "89:09:44.06",
+      "frame": "selenographic_instantaneous_inertial",
+      "position_km": [
+        "1618.8228",
+        "964.2463",
+        "675.1559"
+      ],
+      "velocity_km_s": [
+        ".8698",
+        "-1.2692",
+        "-.0665"
+      ],
+      "position_m": [
+        "1618822.8000",
+        "964246.3000",
+        "675155.9000"
+      ],
+      "velocity_m_s": [
+        "869.8000",
+        "-1269.2000",
+        "-66.5000"
+      ],
+      "source_type": "postflight_one_revolution_fit_with_analytically_constrained_orbit_energy",
+      "measurement_uncertainty": null,
+      "printed_rounding_allowance_m": "0.05",
+      "printed_rounding_allowance_m_s": "0.05",
+      "anomalies": [],
+      "used_by_simulation": false
+    },
+    {
+      "id": "ape-mapping-rev-14",
+      "revolution": 14,
+      "pdf_page": 16,
+      "printed_page": "3-9",
+      "printed_time_from_base": "112:16:04.86469",
+      "frame": "selenographic_instantaneous_inertial",
+      "position_km": [
+        "1494.5024",
+        "890.1942",
+        "634.0940"
+      ],
+      "velocity_km_s": [
+        ".8184",
+        "-1.4057",
+        ".0055"
+      ],
+      "position_m": [
+        "1494502.4000",
+        "890194.2000",
+        "634094.0000"
+      ],
+      "velocity_m_s": [
+        "818.4000",
+        "-1405.7000",
+        "5.5000"
+      ],
+      "source_type": "postflight_one_revolution_fit_with_analytically_constrained_orbit_energy",
+      "measurement_uncertainty": null,
+      "printed_rounding_allowance_m": "0.05",
+      "printed_rounding_allowance_m_s": "0.05",
+      "anomalies": [],
+      "used_by_simulation": false
+    },
+    {
+      "id": "ape-mapping-rev-15",
+      "revolution": 15,
+      "pdf_page": 23,
+      "printed_page": "3-16",
+      "printed_time_from_base": "114:14:42.19471",
+      "frame": "selenographic_instantaneous_inertial",
+      "position_km": [
+        "1494.3165",
+        "890.0835",
+        "633.5526"
+      ],
+      "velocity_km_s": [
+        ".8157",
+        "-1.4075",
+        ".0143"
+      ],
+      "position_m": [
+        "1494316.5000",
+        "890083.5000",
+        "633552.6000"
+      ],
+      "velocity_m_s": [
+        "815.7000",
+        "-1407.5000",
+        "14.3000"
+      ],
+      "source_type": "postflight_one_revolution_fit_with_analytically_constrained_orbit_energy",
+      "measurement_uncertainty": null,
+      "printed_rounding_allowance_m": "0.05",
+      "printed_rounding_allowance_m_s": "0.05",
+      "anomalies": [],
+      "used_by_simulation": false
+    },
+    {
+      "id": "ape-mapping-rev-24",
+      "revolution": 24,
+      "pdf_page": 30,
+      "printed_page": "3-23",
+      "printed_time_from_base": "132:02:02.05295",
+      "frame": "selenographic_instantaneous_inertial",
+      "position_km": [
+        "1496.5185",
+        "891.3591",
+        "622.2548"
+      ],
+      "velocity_km_s": [
+        ".7902",
+        "-1.4203",
+        ".0931"
+      ],
+      "position_m": [
+        "1496518.5000",
+        "891359.1000",
+        "622254.8000"
+      ],
+      "velocity_m_s": [
+        "790.2000",
+        "-1420.3000",
+        "93.1000"
+      ],
+      "source_type": "postflight_one_revolution_fit_with_analytically_constrained_orbit_energy",
+      "measurement_uncertainty": null,
+      "printed_rounding_allowance_m": "0.05",
+      "printed_rounding_allowance_m_s": "0.05",
+      "anomalies": [],
+      "used_by_simulation": false
+    },
+    {
+      "id": "ape-mapping-rev-27",
+      "revolution": 27,
+      "pdf_page": 37,
+      "printed_page": "3-30",
+      "printed_time_from_base": "137:57:43.60791",
+      "frame": "selenographic_instantaneous_inertial",
+      "position_km": [
+        "1497.9383",
+        "892.2408",
+        "615.5754"
+      ],
+      "velocity_km_s": [
+        ".7817",
+        "-1.4326",
+        ".1191"
+      ],
+      "position_m": [
+        "1497938.3000",
+        "892240.8000",
+        "615575.4000"
+      ],
+      "velocity_m_s": [
+        "781.7000",
+        "-1432.6000",
+        "119.1000"
+      ],
+      "source_type": "postflight_one_revolution_fit_with_analytically_constrained_orbit_energy",
+      "measurement_uncertainty": null,
+      "printed_rounding_allowance_m": "0.05",
+      "printed_rounding_allowance_m_s": "0.05",
+      "anomalies": [],
+      "used_by_simulation": false
+    },
+    {
+      "id": "ape-mapping-rev-28",
+      "revolution": 28,
+      "pdf_page": 44,
+      "printed_page": "3-37",
+      "printed_time_from_base": "139:56:16.12701",
+      "frame": "selenographic_instantaneous_inertial",
+      "position_km": [
+        "1498.5950",
+        "892.6319",
+        "613.0724"
+      ],
+      "velocity_km_s": [
+        ".7790",
+        "-1.4244",
+        ".1278"
+      ],
+      "position_m": [
+        "1498595.0000",
+        "892631.9000",
+        "613072.4000"
+      ],
+      "velocity_m_s": [
+        "779.0000",
+        "-1424.4000",
+        "127.8000"
+      ],
+      "source_type": "postflight_one_revolution_fit_with_analytically_constrained_orbit_energy",
+      "measurement_uncertainty": null,
+      "printed_rounding_allowance_m": "0.05",
+      "printed_rounding_allowance_m_s": "0.05",
+      "anomalies": [],
+      "used_by_simulation": false
+    },
+    {
+      "id": "ape-mapping-rev-29",
+      "revolution": 29,
+      "pdf_page": 51,
+      "printed_page": "3-44",
+      "printed_time_from_base": "14:54:48.39248",
+      "frame": "selenographic_instantaneous_inertial",
+      "position_km": [
+        "1429.2959",
+        "893.0494",
+        "610.4121"
+      ],
+      "velocity_km_s": [
+        ".7762",
+        "-1.4252",
+        ".1364"
+      ],
+      "position_m": [
+        "1429295.9000",
+        "893049.4000",
+        "610412.1000"
+      ],
+      "velocity_m_s": [
+        "776.2000",
+        "-1425.2000",
+        "136.4000"
+      ],
+      "source_type": "postflight_one_revolution_fit_with_analytically_constrained_orbit_energy",
+      "measurement_uncertainty": null,
+      "printed_rounding_allowance_m": "0.05",
+      "printed_rounding_allowance_m_s": "0.05",
+      "anomalies": [
+        "Printed 14-hour epoch conflicts with the surrounding 141-hour photographic sequence; no correction applied",
+        "Printed X=1429.2959 km is retained; suspected inconsistency is not replaced with an inferred value"
+      ],
+      "used_by_simulation": false
+    },
+    {
+      "id": "ape-mapping-rev-36",
+      "revolution": 36,
+      "pdf_page": 58,
+      "printed_page": "3-51",
+      "printed_time_from_base": "155:44:31.95470",
+      "frame": "selenographic_instantaneous_inertial",
+      "position_km": [
+        "1505.8475",
+        "896.9519",
+        "587.5814"
+      ],
+      "velocity_km_s": [
+        ".7583",
+        "-1.4280",
+        ".1960"
+      ],
+      "position_m": [
+        "1505847.5000",
+        "896951.9000",
+        "587581.4000"
+      ],
+      "velocity_m_s": [
+        "758.3000",
+        "-1428.0000",
+        "196.0000"
+      ],
+      "source_type": "postflight_one_revolution_fit_with_analytically_constrained_orbit_energy",
+      "measurement_uncertainty": null,
+      "printed_rounding_allowance_m": "0.05",
+      "printed_rounding_allowance_m_s": "0.05",
+      "anomalies": [],
+      "used_by_simulation": false
+    },
+    {
+      "id": "ape-mapping-rev-38",
+      "revolution": 38,
+      "pdf_page": 65,
+      "printed_page": "3-58",
+      "printed_time_from_base": "159:41:31.75961",
+      "frame": "selenographic_instantaneous_inertial",
+      "position_km": [
+        "1508.0142",
+        "898.2424",
+        "579.6272"
+      ],
+      "velocity_km_s": [
+        ".7535",
+        "-1.4281",
+        ".2127"
+      ],
+      "position_m": [
+        "1508014.2000",
+        "898242.4000",
+        "579627.2000"
+      ],
+      "velocity_m_s": [
+        "753.5000",
+        "-1428.1000",
+        "212.7000"
+      ],
+      "source_type": "postflight_one_revolution_fit_with_analytically_constrained_orbit_energy",
+      "measurement_uncertainty": null,
+      "printed_rounding_allowance_m": "0.05",
+      "printed_rounding_allowance_m_s": "0.05",
+      "anomalies": [],
+      "used_by_simulation": false
+    },
+    {
+      "id": "ape-mapping-rev-49",
+      "revolution": 49,
+      "pdf_page": 72,
+      "printed_page": "3-65",
+      "printed_time_from_base": "181:25:11.1075",
+      "frame": "selenographic_instantaneous_inertial",
+      "position_km": [
+        "1488.5866",
+        "886.6705",
+        "649.3576"
+      ],
+      "velocity_km_s": [
+        ".7256",
+        "-1.4287",
+        ".2875"
+      ],
+      "position_m": [
+        "1488586.6000",
+        "886670.5000",
+        "649357.6000"
+      ],
+      "velocity_m_s": [
+        "725.6000",
+        "-1428.7000",
+        "287.5000"
+      ],
+      "source_type": "postflight_one_revolution_fit_with_analytically_constrained_orbit_energy",
+      "measurement_uncertainty": null,
+      "printed_rounding_allowance_m": "0.05",
+      "printed_rounding_allowance_m_s": "0.05",
+      "anomalies": [],
+      "used_by_simulation": false
+    },
+    {
+      "id": "ape-mapping-rev-62",
+      "revolution": 62,
+      "pdf_page": 79,
+      "printed_page": "3-72",
+      "printed_time_from_base": "207:09:58.94921",
+      "frame": "selenographic_instantaneous_inertial",
+      "position_km": [
+        "1513.7465",
+        "901.6569",
+        "566.6613"
+      ],
+      "velocity_km_s": [
+        ".6941",
+        "-1.4169",
+        ".4033"
+      ],
+      "position_m": [
+        "1513746.5000",
+        "901656.9000",
+        "566661.3000"
+      ],
+      "velocity_m_s": [
+        "694.1000",
+        "-1416.9000",
+        "403.3000"
+      ],
+      "source_type": "postflight_one_revolution_fit_with_analytically_constrained_orbit_energy",
+      "measurement_uncertainty": null,
+      "printed_rounding_allowance_m": "0.05",
+      "printed_rounding_allowance_m_s": "0.05",
+      "anomalies": [],
+      "used_by_simulation": false
+    },
+    {
+      "id": "ape-mapping-rev-65",
+      "revolution": 65,
+      "pdf_page": 86,
+      "printed_page": "3-79",
+      "printed_time_from_base": "213:06:41.13411",
+      "frame": "selenographic_instantaneous_inertial",
+      "position_km": [
+        "1520.1005",
+        "905.4417",
+        "543.3302"
+      ],
+      "velocity_km_s": [
+        ".6897",
+        "-1.4117",
+        ".4284"
+      ],
+      "position_m": [
+        "1520100.5000",
+        "905441.7000",
+        "543330.2000"
+      ],
+      "velocity_m_s": [
+        "689.7000",
+        "-1411.7000",
+        "428.4000"
+      ],
+      "source_type": "postflight_one_revolution_fit_with_analytically_constrained_orbit_energy",
+      "measurement_uncertainty": null,
+      "printed_rounding_allowance_m": "0.05",
+      "printed_rounding_allowance_m_s": "0.05",
+      "anomalies": [],
+      "used_by_simulation": false
+    },
+    {
+      "id": "ape-mapping-rev-66",
+      "revolution": 66,
+      "pdf_page": 94,
+      "printed_page": "3-86",
+      "printed_time_from_base": "115:05:35.15633",
+      "frame": "selenographic_instantaneous_inertial",
+      "position_km": [
+        "1522.2772",
+        "906.7382",
+        "535.1852"
+      ],
+      "velocity_km_s": [
+        ".6884",
+        "-1.4098",
+        ".4365"
+      ],
+      "position_m": [
+        "1522277.2000",
+        "906738.2000",
+        "535185.2000"
+      ],
+      "velocity_m_s": [
+        "688.4000",
+        "-1409.8000",
+        "436.5000"
+      ],
+      "source_type": "postflight_one_revolution_fit_with_analytically_constrained_orbit_energy",
+      "measurement_uncertainty": null,
+      "printed_rounding_allowance_m": "0.05",
+      "printed_rounding_allowance_m_s": "0.05",
+      "anomalies": [
+        "Printed 115-hour epoch conflicts with the 214-215-hour photographic sequence; no correction applied"
+      ],
+      "used_by_simulation": false
+    },
+    {
+      "id": "ape-mapping-rev-74",
+      "revolution": 74,
+      "pdf_page": 101,
+      "printed_page": "3-93",
+      "printed_time_from_base": "230:56:45.08191",
+      "frame": "selenographic_instantaneous_inertial",
+      "position_km": [
+        "1539.6136",
+        "917.0646",
+        "463.1958"
+      ],
+      "velocity_km_s": [
+        ".6839",
+        "-1.3913",
+        ".4984"
+      ],
+      "position_m": [
+        "1539613.6000",
+        "917064.6000",
+        "463195.8000"
+      ],
+      "velocity_m_s": [
+        "683.9000",
+        "-1391.3000",
+        "498.4000"
+      ],
+      "source_type": "postflight_one_revolution_fit_with_analytically_constrained_orbit_energy",
+      "measurement_uncertainty": null,
+      "printed_rounding_allowance_m": "0.05",
+      "printed_rounding_allowance_m_s": "0.05",
+      "anomalies": [],
+      "used_by_simulation": false
+    }
+  ]
+}

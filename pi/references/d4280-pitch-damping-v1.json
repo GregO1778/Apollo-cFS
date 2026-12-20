@@ -1,0 +1,644 @@
+{
+  "schema_version": 1,
+  "report": "NASA TN D-4280",
+  "figure": "16(a)",
+  "source_image": "Docs/Screenshot 2026-11-14 195409.jpg",
+  "source_sha256": "c896104c7be496cae18433bbb9b37b4fe8f6acbb47a24467d1f76bd590cbe8d5",
+  "reference_diameter_m": 3.9116,
+  "reference_cg_x_over_d": -0.104,
+  "reference_cg_z_over_d": 0.0,
+  "canard_roll_deg": 0,
+  "quantity": "Cm_q + Cm_alpha_dot",
+  "units": "rad^-1",
+  "model_inertia_slug_ft2": 0.251,
+  "uncertainty": "The report does not assign a pointwise uncertainty; accuracy is demonstrated through time-history comparison. Plot reading error is separate.",
+  "curves": [
+    {
+      "mach": 0.5,
+      "zero_pixel_y": 210,
+      "pixels_per_coefficient": 18.0,
+      "read_error_pixels": 12.0,
+      "rows": [
+        {
+          "alpha_deg": 0,
+          "pixel_y": 269,
+          "value": -3.277778,
+          "source_class": "source_curve_with_analytical_estimates"
+        },
+        {
+          "alpha_deg": 10,
+          "pixel_y": 234,
+          "value": -1.333333,
+          "source_class": "source_curve_with_analytical_estimates"
+        },
+        {
+          "alpha_deg": 20,
+          "pixel_y": 243,
+          "value": -1.833333,
+          "source_class": "source_curve_with_analytical_estimates"
+        },
+        {
+          "alpha_deg": 30,
+          "pixel_y": 270,
+          "value": -3.333333,
+          "source_class": "source_curve_with_analytical_estimates"
+        },
+        {
+          "alpha_deg": 40,
+          "pixel_y": 278,
+          "value": -3.777778,
+          "source_class": "source_curve_with_analytical_estimates"
+        },
+        {
+          "alpha_deg": 60,
+          "pixel_y": 286,
+          "value": -4.222222,
+          "source_class": "source_curve_with_analytical_estimates"
+        },
+        {
+          "alpha_deg": 80,
+          "pixel_y": 293,
+          "value": -4.611111,
+          "source_class": "source_curve_with_analytical_estimates"
+        },
+        {
+          "alpha_deg": 100,
+          "pixel_y": 305,
+          "value": -5.277778,
+          "source_class": "test_derived_curve"
+        },
+        {
+          "alpha_deg": 120,
+          "pixel_y": 317,
+          "value": -5.944444,
+          "source_class": "test_derived_curve"
+        },
+        {
+          "alpha_deg": 130,
+          "pixel_y": 312,
+          "value": -5.666667,
+          "source_class": "test_derived_curve"
+        },
+        {
+          "alpha_deg": 140,
+          "pixel_y": 292,
+          "value": -4.555556,
+          "source_class": "test_derived_curve"
+        },
+        {
+          "alpha_deg": 145,
+          "pixel_y": 268,
+          "value": -3.222222,
+          "source_class": "test_derived_curve"
+        },
+        {
+          "alpha_deg": 150,
+          "pixel_y": 244,
+          "value": -1.888889,
+          "source_class": "test_derived_curve"
+        },
+        {
+          "alpha_deg": 155,
+          "pixel_y": 222,
+          "value": -0.666667,
+          "source_class": "test_derived_curve"
+        },
+        {
+          "alpha_deg": 160,
+          "pixel_y": 195,
+          "value": 0.833333,
+          "source_class": "test_derived_curve"
+        },
+        {
+          "alpha_deg": 165,
+          "pixel_y": 172,
+          "value": 2.111111,
+          "source_class": "test_derived_curve"
+        },
+        {
+          "alpha_deg": 170,
+          "pixel_y": 154,
+          "value": 3.111111,
+          "source_class": "test_derived_curve"
+        },
+        {
+          "alpha_deg": 175,
+          "pixel_y": 169,
+          "value": 2.277778,
+          "source_class": "test_derived_curve"
+        },
+        {
+          "alpha_deg": 180,
+          "pixel_y": 187,
+          "value": 1.277778,
+          "source_class": "test_derived_curve"
+        },
+        {
+          "alpha_deg": 190,
+          "pixel_y": 216,
+          "value": -0.333333,
+          "source_class": "test_derived_curve"
+        },
+        {
+          "alpha_deg": 200,
+          "pixel_y": 252,
+          "value": -2.333333,
+          "source_class": "test_derived_curve"
+        },
+        {
+          "alpha_deg": 210,
+          "pixel_y": 335,
+          "value": -6.944444,
+          "source_class": "test_derived_curve"
+        },
+        {
+          "alpha_deg": 220,
+          "pixel_y": 365,
+          "value": -8.611111,
+          "source_class": "test_derived_curve"
+        },
+        {
+          "alpha_deg": 230,
+          "pixel_y": 356,
+          "value": -8.111111,
+          "source_class": "test_derived_curve"
+        },
+        {
+          "alpha_deg": 240,
+          "pixel_y": 329,
+          "value": -6.611111,
+          "source_class": "test_derived_curve"
+        },
+        {
+          "alpha_deg": 250,
+          "pixel_y": 302,
+          "value": -5.111111,
+          "source_class": "test_derived_curve"
+        },
+        {
+          "alpha_deg": 260,
+          "pixel_y": 283,
+          "value": -4.055556,
+          "source_class": "source_curve_with_analytical_estimates"
+        },
+        {
+          "alpha_deg": 280,
+          "pixel_y": 281,
+          "value": -3.944444,
+          "source_class": "source_curve_with_analytical_estimates"
+        },
+        {
+          "alpha_deg": 300,
+          "pixel_y": 284,
+          "value": -4.111111,
+          "source_class": "source_curve_with_analytical_estimates"
+        },
+        {
+          "alpha_deg": 320,
+          "pixel_y": 278,
+          "value": -3.777778,
+          "source_class": "source_curve_with_analytical_estimates"
+        },
+        {
+          "alpha_deg": 340,
+          "pixel_y": 236,
+          "value": -1.444444,
+          "source_class": "source_curve_with_analytical_estimates"
+        },
+        {
+          "alpha_deg": 350,
+          "pixel_y": 235,
+          "value": -1.388889,
+          "source_class": "source_curve_with_analytical_estimates"
+        },
+        {
+          "alpha_deg": 360,
+          "pixel_y": 267,
+          "value": -3.166667,
+          "source_class": "source_curve_with_analytical_estimates"
+        }
+      ]
+    },
+    {
+      "mach": 0.7,
+      "zero_pixel_y": 388,
+      "pixels_per_coefficient": 18.0,
+      "read_error_pixels": 12.0,
+      "rows": [
+        {
+          "alpha_deg": 0,
+          "pixel_y": 451,
+          "value": -3.5,
+          "source_class": "source_curve_with_analytical_estimates"
+        },
+        {
+          "alpha_deg": 10,
+          "pixel_y": 412,
+          "value": -1.333333,
+          "source_class": "source_curve_with_analytical_estimates"
+        },
+        {
+          "alpha_deg": 20,
+          "pixel_y": 427,
+          "value": -2.166667,
+          "source_class": "source_curve_with_analytical_estimates"
+        },
+        {
+          "alpha_deg": 30,
+          "pixel_y": 448,
+          "value": -3.333333,
+          "source_class": "source_curve_with_analytical_estimates"
+        },
+        {
+          "alpha_deg": 40,
+          "pixel_y": 456,
+          "value": -3.777778,
+          "source_class": "source_curve_with_analytical_estimates"
+        },
+        {
+          "alpha_deg": 60,
+          "pixel_y": 464,
+          "value": -4.222222,
+          "source_class": "source_curve_with_analytical_estimates"
+        },
+        {
+          "alpha_deg": 80,
+          "pixel_y": 476,
+          "value": -4.888889,
+          "source_class": "source_curve_with_analytical_estimates"
+        },
+        {
+          "alpha_deg": 100,
+          "pixel_y": 515,
+          "value": -7.055556,
+          "source_class": "test_derived_curve"
+        },
+        {
+          "alpha_deg": 120,
+          "pixel_y": 556,
+          "value": -9.333333,
+          "source_class": "test_derived_curve"
+        },
+        {
+          "alpha_deg": 130,
+          "pixel_y": 568,
+          "value": -10.0,
+          "source_class": "test_derived_curve"
+        },
+        {
+          "alpha_deg": 140,
+          "pixel_y": 435,
+          "value": -2.611111,
+          "source_class": "test_derived_curve"
+        },
+        {
+          "alpha_deg": 145,
+          "pixel_y": 385,
+          "value": 0.166667,
+          "source_class": "test_derived_curve"
+        },
+        {
+          "alpha_deg": 150,
+          "pixel_y": 340,
+          "value": 2.666667,
+          "source_class": "test_derived_curve"
+        },
+        {
+          "alpha_deg": 155,
+          "pixel_y": 297,
+          "value": 5.055556,
+          "source_class": "test_derived_curve"
+        },
+        {
+          "alpha_deg": 160,
+          "pixel_y": 260,
+          "value": 7.111111,
+          "source_class": "test_derived_curve"
+        },
+        {
+          "alpha_deg": 165,
+          "pixel_y": 255,
+          "value": 7.388889,
+          "source_class": "test_derived_curve"
+        },
+        {
+          "alpha_deg": 170,
+          "pixel_y": 275,
+          "value": 6.277778,
+          "source_class": "test_derived_curve"
+        },
+        {
+          "alpha_deg": 175,
+          "pixel_y": 314,
+          "value": 4.111111,
+          "source_class": "test_derived_curve"
+        },
+        {
+          "alpha_deg": 180,
+          "pixel_y": 345,
+          "value": 2.388889,
+          "source_class": "test_derived_curve"
+        },
+        {
+          "alpha_deg": 190,
+          "pixel_y": 405,
+          "value": -0.944444,
+          "source_class": "test_derived_curve"
+        },
+        {
+          "alpha_deg": 200,
+          "pixel_y": 515,
+          "value": -7.055556,
+          "source_class": "test_derived_curve"
+        },
+        {
+          "alpha_deg": 210,
+          "pixel_y": 597,
+          "value": -11.611111,
+          "source_class": "test_derived_curve"
+        },
+        {
+          "alpha_deg": 220,
+          "pixel_y": 587,
+          "value": -11.055556,
+          "source_class": "test_derived_curve"
+        },
+        {
+          "alpha_deg": 230,
+          "pixel_y": 550,
+          "value": -9.0,
+          "source_class": "test_derived_curve"
+        },
+        {
+          "alpha_deg": 240,
+          "pixel_y": 510,
+          "value": -6.777778,
+          "source_class": "test_derived_curve"
+        },
+        {
+          "alpha_deg": 250,
+          "pixel_y": 467,
+          "value": -4.388889,
+          "source_class": "test_derived_curve"
+        },
+        {
+          "alpha_deg": 260,
+          "pixel_y": 460,
+          "value": -4.0,
+          "source_class": "source_curve_with_analytical_estimates"
+        },
+        {
+          "alpha_deg": 280,
+          "pixel_y": 462,
+          "value": -4.111111,
+          "source_class": "source_curve_with_analytical_estimates"
+        },
+        {
+          "alpha_deg": 300,
+          "pixel_y": 466,
+          "value": -4.333333,
+          "source_class": "source_curve_with_analytical_estimates"
+        },
+        {
+          "alpha_deg": 320,
+          "pixel_y": 452,
+          "value": -3.555556,
+          "source_class": "source_curve_with_analytical_estimates"
+        },
+        {
+          "alpha_deg": 340,
+          "pixel_y": 414,
+          "value": -1.444444,
+          "source_class": "source_curve_with_analytical_estimates"
+        },
+        {
+          "alpha_deg": 350,
+          "pixel_y": 421,
+          "value": -1.833333,
+          "source_class": "source_curve_with_analytical_estimates"
+        },
+        {
+          "alpha_deg": 360,
+          "pixel_y": 448,
+          "value": -3.333333,
+          "source_class": "source_curve_with_analytical_estimates"
+        }
+      ]
+    },
+    {
+      "mach": 0.8,
+      "zero_pixel_y": 569,
+      "pixels_per_coefficient": 18.0,
+      "read_error_pixels": 12.0,
+      "rows": [
+        {
+          "alpha_deg": 0,
+          "pixel_y": 631,
+          "value": -3.444444,
+          "source_class": "source_curve_with_analytical_estimates"
+        },
+        {
+          "alpha_deg": 10,
+          "pixel_y": 589,
+          "value": -1.111111,
+          "source_class": "source_curve_with_analytical_estimates"
+        },
+        {
+          "alpha_deg": 20,
+          "pixel_y": 602,
+          "value": -1.833333,
+          "source_class": "source_curve_with_analytical_estimates"
+        },
+        {
+          "alpha_deg": 30,
+          "pixel_y": 630,
+          "value": -3.388889,
+          "source_class": "source_curve_with_analytical_estimates"
+        },
+        {
+          "alpha_deg": 40,
+          "pixel_y": 640,
+          "value": -3.944444,
+          "source_class": "source_curve_with_analytical_estimates"
+        },
+        {
+          "alpha_deg": 60,
+          "pixel_y": 646,
+          "value": -4.277778,
+          "source_class": "source_curve_with_analytical_estimates"
+        },
+        {
+          "alpha_deg": 80,
+          "pixel_y": 646,
+          "value": -4.277778,
+          "source_class": "source_curve_with_analytical_estimates"
+        },
+        {
+          "alpha_deg": 100,
+          "pixel_y": 654,
+          "value": -4.722222,
+          "source_class": "test_derived_curve"
+        },
+        {
+          "alpha_deg": 120,
+          "pixel_y": 680,
+          "value": -6.166667,
+          "source_class": "test_derived_curve"
+        },
+        {
+          "alpha_deg": 130,
+          "pixel_y": 709,
+          "value": -7.777778,
+          "source_class": "test_derived_curve"
+        },
+        {
+          "alpha_deg": 140,
+          "pixel_y": 747,
+          "value": -9.888889,
+          "source_class": "test_derived_curve"
+        },
+        {
+          "alpha_deg": 145,
+          "pixel_y": 733,
+          "value": -9.111111,
+          "source_class": "test_derived_curve"
+        },
+        {
+          "alpha_deg": 150,
+          "pixel_y": 686,
+          "value": -6.5,
+          "source_class": "test_derived_curve"
+        },
+        {
+          "alpha_deg": 155,
+          "pixel_y": 544,
+          "value": 1.388889,
+          "source_class": "test_derived_curve"
+        },
+        {
+          "alpha_deg": 160,
+          "pixel_y": 469,
+          "value": 5.555556,
+          "source_class": "test_derived_curve"
+        },
+        {
+          "alpha_deg": 165,
+          "pixel_y": 392,
+          "value": 9.833333,
+          "source_class": "test_derived_curve"
+        },
+        {
+          "alpha_deg": 170,
+          "pixel_y": 473,
+          "value": 5.333333,
+          "source_class": "test_derived_curve"
+        },
+        {
+          "alpha_deg": 175,
+          "pixel_y": 497,
+          "value": 4.0,
+          "source_class": "test_derived_curve"
+        },
+        {
+          "alpha_deg": 180,
+          "pixel_y": 547,
+          "value": 1.222222,
+          "source_class": "test_derived_curve"
+        },
+        {
+          "alpha_deg": 190,
+          "pixel_y": 640,
+          "value": -3.944444,
+          "source_class": "test_derived_curve"
+        },
+        {
+          "alpha_deg": 200,
+          "pixel_y": 696,
+          "value": -7.055556,
+          "source_class": "test_derived_curve"
+        },
+        {
+          "alpha_deg": 210,
+          "pixel_y": 708,
+          "value": -7.722222,
+          "source_class": "test_derived_curve"
+        },
+        {
+          "alpha_deg": 220,
+          "pixel_y": 706,
+          "value": -7.611111,
+          "source_class": "test_derived_curve"
+        },
+        {
+          "alpha_deg": 230,
+          "pixel_y": 696,
+          "value": -7.055556,
+          "source_class": "test_derived_curve"
+        },
+        {
+          "alpha_deg": 240,
+          "pixel_y": 679,
+          "value": -6.111111,
+          "source_class": "test_derived_curve"
+        },
+        {
+          "alpha_deg": 250,
+          "pixel_y": 663,
+          "value": -5.222222,
+          "source_class": "test_derived_curve"
+        },
+        {
+          "alpha_deg": 260,
+          "pixel_y": 644,
+          "value": -4.166667,
+          "source_class": "source_curve_with_analytical_estimates"
+        },
+        {
+          "alpha_deg": 280,
+          "pixel_y": 639,
+          "value": -3.888889,
+          "source_class": "source_curve_with_analytical_estimates"
+        },
+        {
+          "alpha_deg": 300,
+          "pixel_y": 638,
+          "value": -3.833333,
+          "source_class": "source_curve_with_analytical_estimates"
+        },
+        {
+          "alpha_deg": 320,
+          "pixel_y": 623,
+          "value": -3.0,
+          "source_class": "source_curve_with_analytical_estimates"
+        },
+        {
+          "alpha_deg": 340,
+          "pixel_y": 590,
+          "value": -1.166667,
+          "source_class": "source_curve_with_analytical_estimates"
+        },
+        {
+          "alpha_deg": 350,
+          "pixel_y": 594,
+          "value": -1.388889,
+          "source_class": "source_curve_with_analytical_estimates"
+        },
+        {
+          "alpha_deg": 360,
+          "pixel_y": 612,
+          "value": -2.388889,
+          "source_class": "source_curve_with_analytical_estimates"
+        }
+      ]
+    }
+  ],
+  "status": "REVIEWED_PLOT_TRACE_WITH_EXPLICIT_LIMITATIONS",
+  "limitations": [
+    "Positive coefficient is negative damping; never clamp to zero",
+    "Combined pitch derivative cannot determine roll damping or separately identify pitch-rate and incidence-rate derivatives",
+    "Model inertia and reduced-frequency effects prevent claiming this is a universal full-scale derivative",
+    "Dashed parts are author analytical estimates, not measurements",
+    "A 12-pixel ordinate reading allowance describes this extraction only, not test accuracy, interpolation error or full-scale transfer"
+  ],
+  "review": "Manual ordinate extraction overlaid against supplied Figure 16(a); preserves destabilizing sign; no independent pointwise measurement uncertainty supplied"
+}

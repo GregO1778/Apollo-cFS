@@ -1,0 +1,8 @@
+{
+  "position_m": [1747400, 0, 0],
+  "velocity_m_s": [0, -1600, 0],
+  "epoch_seconds": 0,
+  "sphere": "moon",
+  "reference_frame": "agc_reference_inertial",
+  "provenance": "Synthetic physical-unit transport fixture; not an Apollo 17 mission initial state or validated orbit"
+}

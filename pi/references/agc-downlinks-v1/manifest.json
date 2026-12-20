@@ -1,0 +1,67 @@
+{
+  "repository_commit": "97e8a9da7afd5b538e01134c852c4682a2b3a5c0",
+  "source": "https://github.com/virtualagc/virtualagc/tree/97e8a9da7afd5b538e01134c852c4682a2b3a5c0/yaAGC",
+  "archive_sha256": "9dae24075d96d86ebb0718e317d6c44c78358392318dc09e6b5a16934d8f1fc4",
+  "files": [
+    {
+      "path": "ddd-version-aliases.tsv",
+      "sha256": "33a743bea2bff1dc425c08439a5a2bb6a6727ce7d2245a72c7bbc82cc5b3c4f5"
+    },
+    {
+      "path": "DecodeDigitalDownlink.c",
+      "sha256": "d7378fb0fdc0bc602ac08127dfc88d97716a2e43beb7aca21bea9e3bcd7ff11b"
+    },
+    {
+      "path": "DecodeDigitalDownlinkHardcodes.c",
+      "sha256": "eac6310d0e67408b046c4cfdf384faf264fcbb91c7ef015b9b25909aa4accbb9"
+    },
+    {
+      "path": "agc_engine.h",
+      "sha256": "8faf37332826692acbfba6fa211d94439b0868800545e9cda6941454086450c2"
+    },
+    {
+      "path": "ddd-77773-Artemis072.tsv",
+      "sha256": "434b646d7b6ce80f2e198d567c4c77517fa0d42794dc70a5988dc0e95f40bb00"
+    },
+    {
+      "path": "ddd-77776-Artemis072.tsv",
+      "sha256": "639f182f009760bfc8049f9db720fb3bc8129491f8b7de008bcd66b72f4d7117"
+    },
+    {
+      "path": "ddd-77774-Artemis072.tsv",
+      "sha256": "ac20fe95d7352932067598faee9bb0ede224553c9890ba93e9bdd8e3bf759ed7"
+    },
+    {
+      "path": "ddd-77777-Artemis072.tsv",
+      "sha256": "d0c201f8ec5ef8f8bbaed869c720725d239d8a891d78695422d4b5bbeb952ee0"
+    },
+    {
+      "path": "ddd-77775-Artemis072.tsv",
+      "sha256": "0666ddb0a4c6d908306e1aa9f79477ec7ddd1a476fea97fc824fbb413614e755"
+    },
+    {
+      "path": "ddd-77772-Luminary210.tsv",
+      "sha256": "3c426ee6d53274121664a18c461ea7adc81a3a0ddf7f4c05b0f679dc160246a5"
+    },
+    {
+      "path": "ddd-77776-Luminary210.tsv",
+      "sha256": "48ff91ac1b78833c48ca1b6a278d7d479898d9202177850cc042cd5b86b46e58"
+    },
+    {
+      "path": "ddd-77773-Luminary210.tsv",
+      "sha256": "341bbf1300f353c096735bd664c4bc5d845211ed0fd9590357ae07dc6ef7b3da"
+    },
+    {
+      "path": "ddd-77774-Luminary210.tsv",
+      "sha256": "8124e4969ccdd5aae0ef273eb8665fa2884b806d98d281e1a23e64edbeb8c9f2"
+    },
+    {
+      "path": "ddd-77775-Luminary210.tsv",
+      "sha256": "6a50e865039e2490244ebf89a3bd9c26c12fdafdb762fb5400186f05ee526ed4"
+    },
+    {
+      "path": "ddd-77777-Luminary210.tsv",
+      "sha256": "aab93feaaae1e3cb63aa33439f31a4fa577e6a4733f21d348ba0cc94ca64fba8"
+    }
+  ]
+}

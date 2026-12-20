@@ -1,0 +1,193 @@
+{
+  "clock": {
+    "range_time_zero_utc": "1972-12-07T05:33:00Z",
+    "grr_range_seconds": -16.96,
+    "preflight_gmt_seconds": 19963.04,
+    "encoded_preflight_gmt_seconds": 19963.0390625,
+    "encoding_error_seconds": -0.0009375000008731149,
+    "physical_grr_timing_verified": false
+  },
+  "initial_iu": {
+    "range_seconds": -16.96,
+    "frame": "PACSS13",
+    "position_m": [
+      6373381.813216249,
+      17953.6368546246,
+      471.0732226698601
+    ],
+    "velocity_m_s": [
+      0.0,
+      -10.718357530290863,
+      408.50018535607217
+    ],
+    "acceleration_m_s2": [
+      -0.026160527609466584,
+      -0.014263262620117102,
+      -0.00037424401209901637
+    ],
+    "provenance": "AS-512 report PACSS10/13; Fischer 1960 ellipsoid; archived GFP Earth rate",
+    "flight_calibration_verified": false
+  },
+  "frame": "PACSS13",
+  "flight_calibration_verified": false,
+  "limitations": [
+    "Caller vehicle, mounting and pad values remain unqualified",
+    "GM uses original GFP P.MU; supplied gravity harmonics are not inferred",
+    "No historical states are injected after initialization"
+  ],
+  "reconstruction_status": "engineering_APS_candidate_not_calibrated",
+  "mass_reconciliation": {
+    "component_sum_kg": 2961858.0000000005,
+    "printed_ignition_vehicle_kg": 2961860.0,
+    "difference_kg": -1.9999999995343387,
+    "status": "cross_unit_reconciled_with_rounding",
+    "source": "Tables 16-1/16-2, PDF pages 227/228; stage total verified against pounds, LOX derived by inventory balance",
+    "reference": {
+      "source_file": "references/AS512-flight-evaluation-NASA-TM-X-69534.pdf",
+      "sha256": "8e543894efef0d9a3862ded599001d1d9c83b0e5684f85dbe85abd981f2eaa42",
+      "pdf_pages": [
+        227,
+        228
+      ],
+      "printed_pages": [
+        "16-3",
+        "16-4"
+      ],
+      "visually_reviewed": true,
+      "published": {
+        "sic_total_kg": 2285680.0,
+        "sic_total_lbm": 5039062.0,
+        "vehicle_total_kg": 2961860.0,
+        "sic_other_inventory_kg": {
+          "dry": 130342.0,
+          "oxidizer_below_tank": 21126.0,
+          "oxidizer_ullage": 191.0,
+          "fuel_in_tank": 645190.0,
+          "fuel_below_tank": 4318.0,
+          "fuel_ullage": 30.0,
+          "nitrogen": 36.0,
+          "helium": 288.0,
+          "frost": 635.0,
+          "retro_propellant": 1026.0,
+          "other": 239.0
+        }
+      },
+      "derived": {
+        "oxidizer_in_tank_kg": 1482259.0
+      },
+      "limitations": [
+        "The scanned kilogram LOX entry appears as 1492255, inconsistent with the stage total and pounds table (about 3.268 million lbm).",
+        "Use stage total minus all other kilogram inventory rows for LOX: 1482259 kg. This is derived, not a claim to read the damaged pounds digits exactly.",
+        "Listed rounded upper-stage components sum 2 kg below vehicle total; retain component sum, do not hide it in a tank.",
+        "Ancillary gases/frost/retro mass remains lumped inert until physical loss models are connected."
+      ]
+    }
+  },
+  "data_partition": {
+    "initialization": [
+      "GRR IU state and clocks",
+      "Initial component inventories"
+    ],
+    "calibration": [
+      "F1 standard performance table"
+    ],
+    "held_out": [
+      "Post-GRR trajectory state series",
+      "Cutoff and separation event times",
+      "Parking-orbit and injection checkpoints"
+    ],
+    "fit_performed": false,
+    "holdout_evaluated": false,
+    "policy": "Any future use of held-out values to tune parameters must reclassify those values as calibration and select a new validation subset before claiming independent validation."
+  },
+  "assumptions": {
+    "measured_or_published": [
+      "Table 16 initial mass inventories",
+      "Table 5-2 standard F1 performance at 35-38 s",
+      "GRR clock, IU reference position and Earth rotation",
+      "Table 16-10 axial dry centers and IU station",
+      "AS-512 Table 7-4 initial APS inventories; SA-507 manual section 6 nominal 150/70 lbf jets, 70 ms minimum firing and one-degree deadband (not AS-512 calibration)",
+      "NASA TM X-69534 p6-3 S-II high total thrust/flow and low four-engine thrust",
+      "S-IVB Table7-1 thrust/component flows and first start/cutoff impulse integrals; S-II valve and buildup times p6-3"
+    ],
+    "derived": [
+      "Initial inert remainder = reported stage mass minus listed fuel and oxidizer",
+      "Payload combines IU and spacecraft",
+      "COM pose from rigid IU lever"
+    ],
+    "estimated": [
+      "All inertia tensors; tank centers and fixed liquid geometry",
+      "Ancillary mass lumped with dry structure; no frost/vent mass loss",
+      "SII/SIVB performance, nozzle areas and all engine response times",
+      "Engine placement, center assignment and gimbal allocation",
+      "FCC gains, absence of bending/slosh filters, actuator lag/limits",
+      "ST124 mounting/sign/counter mapping",
+      "Exponential atmosphere, zero wind and constant drag area",
+      "Separation impulses/delays and breakwire travel",
+      "Mass at GRR approximated by ground-ignition inventory",
+      "APS lumped shared reservoirs separated from inert inventory; positions and inertias estimated",
+      "APS exhaust velocity 2850 m/s, valve lag 20/30 ms, rate gain 4 s and relay hysteresis estimated",
+      "S-II low-mode Isp 421.6 s, equal engine split, 0.5 s EMR response, pressurization flow lumped with propellant",
+      "Lumped S-IVB settling/chill/start-charge readiness thresholds and dynamics; previous-slice longitudinal specific-force feedback",
+      "J-2 first-order response fitted to impulse integrals; S-IVB three-second ignition delay and open-mode constant fuel-flow/Isp approximation"
+    ],
+    "unimplemented": [
+      "APS separate fuel/oxidizer feed, redundant valve/electrical failures and gas/vent circuits",
+      "Two-phase settling, pressure/feed/vent dynamics and ignition/mainstage transient reconstruction",
+      "LES/spacecraft jettison mass changes",
+      "Timed resolver conversion"
+    ],
+    "validation_policy": "No trajectory measurements used for fitting yet; do not claim calibrated or independently validated."
+  },
+  "sii_mixture_reference": {
+    "source_file": "references/AS512-flight-evaluation-NASA-TM-X-69534.pdf",
+    "sha256": "8e543894efef0d9a3862ded599001d1d9c83b0e5684f85dbe85abd981f2eaa42",
+    "pdf_page": 84,
+    "printed_page": "6-3",
+    "visually_reviewed": true,
+    "source_type": "postflight propulsion reconstruction",
+    "published": {
+      "high_total_thrust_lbf": 1156694.0,
+      "high_total_flow_lbm_s": 2743.4,
+      "high_specific_impulse_s": 421.6,
+      "high_sample_seconds_after_ESC": 61.0,
+      "four_engine_low_thrust_lbf": 787009.0,
+      "low_sample_seconds_after_ESC": 351.0
+    },
+    "limitations": [
+      "Total flow includes pressurization; current lumped model attributes it to propellant draw",
+      "High and low samples are at different elapsed times; no reconstructed continuous curve",
+      "Per-engine equal split and low-mode specific impulse must be estimated",
+      "No trajectory endpoint was used to determine these values"
+    ]
+  },
+  "sivb_performance_reference": {
+    "source_file": "references/AS512-flight-evaluation-NASA-TM-X-69534.pdf",
+    "sha256": "8e543894efef0d9a3862ded599001d1d9c83b0e5684f85dbe85abd981f2eaa42",
+    "pdf_pages": [
+      99,
+      103
+    ],
+    "printed_pages": [
+      "7-2",
+      "7-6"
+    ],
+    "table_7_1_visually_reviewed": true,
+    "published": {
+      "thrust_lbf": 205797.0,
+      "fuel_flow_lbm_s": 79.96,
+      "oxidizer_flow_lbm_s": 401.26,
+      "specific_impulse_s": 427.7,
+      "start_integral_lbf_s": 187271.0,
+      "start_integral_duration_s": 2.5,
+      "cutoff_integral_lbf_s": 46401.0
+    },
+    "limitations": [
+      "First-burn standard-altitude performance point, not continuous reconstructed engine history",
+      "First-order rise/fall chosen to match published impulse integrals; waveform is estimated",
+      "Three-second ESC-to-valve delay is an engineering estimate",
+      "Open-valve 4.5 mixture modeled with constant fuel flow and Isp; not measured open-mode performance",
+      "No trajectory coordinates used for fitting"
+    ]
+  }
+}

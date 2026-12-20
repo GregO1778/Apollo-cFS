@@ -1,0 +1,82 @@
+{
+  "source": "references/AS512-flight-evaluation-NASA-TM-X-69534.pdf",
+  "source_sha256": "8e543894efef0d9a3862ded599001d1d9c83b0e5684f85dbe85abd981f2eaa42",
+  "figure": "9-4, PDF148",
+  "published_predicted_vent_mass_kg": 1056.8702221,
+  "published_estimated_actual_vent_mass_kg": 995.63525215,
+  "nominal_impulse_ns": 799184.3986398394,
+  "effective_exhaust_velocity_m_s": 756.1802593433475,
+  "configuration": {
+    "thrust_curve": [
+      [
+        0.0,
+        266.89329691563
+      ],
+      [
+        238.2,
+        177.92886461042
+      ],
+      [
+        438.2,
+        133.446648457815
+      ],
+      [
+        738.2,
+        115.65376199677299
+      ],
+      [
+        1238.2,
+        108.98142957388224
+      ],
+      [
+        2238.2,
+        97.860875535731
+      ],
+      [
+        3238.2,
+        77.84387826705874
+      ],
+      [
+        4238.2,
+        68.94743503653774
+      ],
+      [
+        5238.2,
+        66.7233242289075
+      ],
+      [
+        6238.2,
+        66.7233242289075
+      ],
+      [
+        7238.2,
+        62.27510261364699
+      ],
+      [
+        8238.2,
+        53.37865938312599
+      ],
+      [
+        8738.2,
+        48.9304377678655
+      ],
+      [
+        10259.0,
+        48.9304377678655
+      ]
+    ],
+    "exhaust_velocity_m_s": 756.1802593433475,
+    "location_body_m": [
+      67.0,
+      0.0,
+      0.0
+    ],
+    "direction_body": [
+      1.0,
+      0.0,
+      0.0
+    ],
+    "provenance": "TM X-69534 Fig9-4 PDF148 visually read OT nominal prediction, approx +/-2 lbf chart reading; age relative to original valve opening. Initial truncated peak estimated60lbf; final11lbf held beyond chart. Mean exhaust speed derived from integrated nominal impulse and section7.5 predicted2330lbm hydrogen loss over10259s; effective mean, not nozzle gas calibration. Estimated symmetric axial resultant at body x67m. No historical trajectory fitting; no tank thermal/pressure cycling qualification."
+  },
+  "trajectory_holdouts_used": false
+}

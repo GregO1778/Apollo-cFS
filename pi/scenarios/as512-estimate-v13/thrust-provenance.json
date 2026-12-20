@@ -1,0 +1,21 @@
+{
+  "source_file": "references/AS512-flight-evaluation-NASA-TM-X-69534.pdf",
+  "source_sha256": "8e543894efef0d9a3862ded599001d1d9c83b0e5684f85dbe85abd981f2eaa42",
+  "pdf_pages": [
+    70,
+    72
+  ],
+  "sea_stage_thrust_n": 34500000.0,
+  "vacuum_stage_thrust_n": 40200000.0,
+  "chart_reading_uncertainty_n": 200000.0,
+  "equivalent_exit_area_m2": 11.250925240562546,
+  "assumptions": [
+    "Sea-level/site thrust represented by one constant",
+    "Near-CECO high-altitude thrust treated as vacuum endpoint",
+    "Original relative engine thrust ratios retained",
+    "Intermediate pressure response linear in modeled ambient pressure",
+    "Chart resolution uncertainty is an estimate, not a measured error distribution"
+  ],
+  "reference_trajectory_used": false,
+  "historical_trajectory_validated": false
+}

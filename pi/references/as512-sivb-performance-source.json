@@ -1,0 +1,29 @@
+{
+  "source_file": "references/AS512-flight-evaluation-NASA-TM-X-69534.pdf",
+  "sha256": "8e543894efef0d9a3862ded599001d1d9c83b0e5684f85dbe85abd981f2eaa42",
+  "pdf_pages": [
+    99,
+    103
+  ],
+  "printed_pages": [
+    "7-2",
+    "7-6"
+  ],
+  "table_7_1_visually_reviewed": true,
+  "published": {
+    "thrust_lbf": 205797.0,
+    "fuel_flow_lbm_s": 79.96,
+    "oxidizer_flow_lbm_s": 401.26,
+    "specific_impulse_s": 427.7,
+    "start_integral_lbf_s": 187271.0,
+    "start_integral_duration_s": 2.5,
+    "cutoff_integral_lbf_s": 46401.0
+  },
+  "limitations": [
+    "First-burn standard-altitude performance point, not continuous reconstructed engine history",
+    "First-order rise/fall chosen to match published impulse integrals; waveform is estimated",
+    "Three-second ESC-to-valve delay is an engineering estimate",
+    "Open-valve 4.5 mixture modeled with constant fuel flow and Isp; not measured open-mode performance",
+    "No trajectory coordinates used for fitting"
+  ]
+}

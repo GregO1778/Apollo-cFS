@@ -1,0 +1,497 @@
+{
+  "vehicle": {
+    "dry_mass_kg": 10000.0,
+    "dry_inertia_kg_m2": [
+      [
+        20000,
+        0,
+        0
+      ],
+      [
+        0,
+        60000,
+        0
+      ],
+      [
+        0,
+        0,
+        60000
+      ]
+    ],
+    "fuel_inertia_per_kg_m2": [
+      [
+        0.1,
+        0,
+        0
+      ],
+      [
+        0,
+        0.1,
+        0
+      ],
+      [
+        0,
+        0,
+        0.1
+      ]
+    ],
+    "position_m": [
+      2000000.0,
+      0.0,
+      0.0
+    ],
+    "velocity_m_s": [
+      0.0,
+      1500.0,
+      0.0
+    ],
+    "body_to_inertial": [
+      1,
+      0,
+      0,
+      0
+    ],
+    "body_rate_rad_s": [
+      0,
+      0,
+      0
+    ],
+    "rcs": {
+      "fuel_kg": 600.0,
+      "enabled": true,
+      "jets": [
+        {
+          "name": "SM-CH5-B1",
+          "channel": 5,
+          "bit": 1,
+          "direction_body": [
+            1,
+            0.0,
+            0.0
+          ],
+          "location_body_m": [
+            0.0,
+            0.2524317541579807,
+            1.984005597142489
+          ],
+          "thrust_n": 444.822,
+          "isp_s": 290.0,
+          "time_constant_s": 0.01
+        },
+        {
+          "name": "SM-CH5-B2",
+          "channel": 5,
+          "bit": 2,
+          "direction_body": [
+            -1,
+            0.0,
+            0.0
+          ],
+          "location_body_m": [
+            0.0,
+            0.2524317541579807,
+            1.984005597142489
+          ],
+          "thrust_n": 444.822,
+          "isp_s": 290.0,
+          "time_constant_s": 0.01
+        },
+        {
+          "name": "SM-CH5-B3",
+          "channel": 5,
+          "bit": 3,
+          "direction_body": [
+            -1,
+            0.0,
+            0.0
+          ],
+          "location_body_m": [
+            0.0,
+            -0.2524317541579807,
+            -1.984005597142489
+          ],
+          "thrust_n": 444.822,
+          "isp_s": 290.0,
+          "time_constant_s": 0.01
+        },
+        {
+          "name": "SM-CH5-B4",
+          "channel": 5,
+          "bit": 4,
+          "direction_body": [
+            1,
+            0.0,
+            0.0
+          ],
+          "location_body_m": [
+            0.0,
+            -0.2524317541579807,
+            -1.984005597142489
+          ],
+          "thrust_n": 444.822,
+          "isp_s": 290.0,
+          "time_constant_s": 0.01
+        },
+        {
+          "name": "SM-CH5-B5",
+          "channel": 5,
+          "bit": 5,
+          "direction_body": [
+            1,
+            0.0,
+            0.0
+          ],
+          "location_body_m": [
+            0.0,
+            -1.984005597142489,
+            0.2524317541579807
+          ],
+          "thrust_n": 444.822,
+          "isp_s": 290.0,
+          "time_constant_s": 0.01
+        },
+        {
+          "name": "SM-CH5-B6",
+          "channel": 5,
+          "bit": 6,
+          "direction_body": [
+            -1,
+            0.0,
+            0.0
+          ],
+          "location_body_m": [
+            0.0,
+            -1.984005597142489,
+            0.2524317541579807
+          ],
+          "thrust_n": 444.822,
+          "isp_s": 290.0,
+          "time_constant_s": 0.01
+        },
+        {
+          "name": "SM-CH5-B7",
+          "channel": 5,
+          "bit": 7,
+          "direction_body": [
+            -1,
+            0.0,
+            0.0
+          ],
+          "location_body_m": [
+            0.0,
+            1.984005597142489,
+            -0.2524317541579807
+          ],
+          "thrust_n": 444.822,
+          "isp_s": 290.0,
+          "time_constant_s": 0.01
+        },
+        {
+          "name": "SM-CH5-B8",
+          "channel": 5,
+          "bit": 8,
+          "direction_body": [
+            1,
+            0.0,
+            0.0
+          ],
+          "location_body_m": [
+            0.0,
+            1.984005597142489,
+            -0.2524317541579807
+          ],
+          "thrust_n": 444.822,
+          "isp_s": 290.0,
+          "time_constant_s": 0.01
+        },
+        {
+          "name": "SM-CH6-B1",
+          "channel": 6,
+          "bit": 1,
+          "direction_body": [
+            0,
+            0.12621587707899035,
+            0.9920027985712445
+          ],
+          "location_body_m": [
+            0.0,
+            1.984005597142489,
+            -0.2524317541579807
+          ],
+          "thrust_n": 444.822,
+          "isp_s": 290.0,
+          "time_constant_s": 0.01
+        },
+        {
+          "name": "SM-CH6-B2",
+          "channel": 6,
+          "bit": 2,
+          "direction_body": [
+            0,
+            -0.12621587707899035,
+            -0.9920027985712445
+          ],
+          "location_body_m": [
+            0.0,
+            1.984005597142489,
+            -0.2524317541579807
+          ],
+          "thrust_n": 444.822,
+          "isp_s": 290.0,
+          "time_constant_s": 0.01
+        },
+        {
+          "name": "SM-CH6-B3",
+          "channel": 6,
+          "bit": 3,
+          "direction_body": [
+            0,
+            -0.12621587707899035,
+            -0.9920027985712445
+          ],
+          "location_body_m": [
+            0.0,
+            -1.984005597142489,
+            0.2524317541579807
+          ],
+          "thrust_n": 444.822,
+          "isp_s": 290.0,
+          "time_constant_s": 0.01
+        },
+        {
+          "name": "SM-CH6-B4",
+          "channel": 6,
+          "bit": 4,
+          "direction_body": [
+            0,
+            0.12621587707899035,
+            0.9920027985712445
+          ],
+          "location_body_m": [
+            0.0,
+            -1.984005597142489,
+            0.2524317541579807
+          ],
+          "thrust_n": 444.822,
+          "isp_s": 290.0,
+          "time_constant_s": 0.01
+        },
+        {
+          "name": "SM-CH6-B5",
+          "channel": 6,
+          "bit": 5,
+          "direction_body": [
+            0,
+            0.9920027985712445,
+            -0.12621587707899035
+          ],
+          "location_body_m": [
+            0.0,
+            -0.2524317541579807,
+            -1.984005597142489
+          ],
+          "thrust_n": 444.822,
+          "isp_s": 290.0,
+          "time_constant_s": 0.01
+        },
+        {
+          "name": "SM-CH6-B6",
+          "channel": 6,
+          "bit": 6,
+          "direction_body": [
+            0,
+            -0.9920027985712445,
+            0.12621587707899035
+          ],
+          "location_body_m": [
+            0.0,
+            -0.2524317541579807,
+            -1.984005597142489
+          ],
+          "thrust_n": 444.822,
+          "isp_s": 290.0,
+          "time_constant_s": 0.01
+        },
+        {
+          "name": "SM-CH6-B7",
+          "channel": 6,
+          "bit": 7,
+          "direction_body": [
+            0,
+            -0.9920027985712445,
+            0.12621587707899035
+          ],
+          "location_body_m": [
+            0.0,
+            0.2524317541579807,
+            1.984005597142489
+          ],
+          "thrust_n": 444.822,
+          "isp_s": 290.0,
+          "time_constant_s": 0.01
+        },
+        {
+          "name": "SM-CH6-B8",
+          "channel": 6,
+          "bit": 8,
+          "direction_body": [
+            0,
+            0.9920027985712445,
+            -0.12621587707899035
+          ],
+          "location_body_m": [
+            0.0,
+            0.2524317541579807,
+            1.984005597142489
+          ],
+          "thrust_n": 444.822,
+          "isp_s": 290.0,
+          "time_constant_s": 0.01
+        }
+      ],
+      "provenance": "Synthetic jet fixture"
+    },
+    "mu_m3_s2": 4902800000000.0,
+    "radius_m": 1737400.0,
+    "gravity": null,
+    "computer_control_enabled": true,
+    "provenance": "Estimated 10,600 kg CM/SM control bench, ideal mounts and source quad roll; no historical trajectory initialization",
+    "navigation": {
+      "stable_to_inertial": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "imu_to_body": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "location_body_m": [
+        0,
+        0,
+        0
+      ],
+      "calibration": {},
+      "fine_torquer": {
+        "radians_per_pulse": [
+          1e-05,
+          1e-05,
+          1e-05
+        ],
+        "provenance": "Explicit synthetic fine-torquer scale"
+      },
+      "provenance": "Synthetic CM IMU centered mount/alignment; Artemis PIPA scale, no flight calibration",
+      "coarse_servo": {
+        "rate_rad_s": 0.3490658503988659,
+        "lag_s": 0.05,
+        "provenance": "Engineering estimate: 20 deg/s saturated first-order servo, 50 ms lag; source-derived four CDU counts per command pulse"
+      }
+    },
+    "third_body_ephemeris": {
+      "frame": "Shared synthetic inertial axes",
+      "epoch": "Simulation zero",
+      "provenance": "Two-body local Taylor engineering fixture",
+      "bodies": [
+        {
+          "name": "Earth",
+          "mu_m3_s2": 398600000000000.0,
+          "records": [
+            {
+              "seconds": 0.0,
+              "position_m": [
+                384400000.0,
+                0.0,
+                0.0
+              ],
+              "velocity_m_s": [
+                -0.0,
+                0.0,
+                0.0
+              ]
+            },
+            {
+              "seconds": 1.0,
+              "position_m": [
+                384399999.99863464,
+                0.0,
+                0.0
+              ],
+              "velocity_m_s": [
+                -0.002730736496517134,
+                0.0,
+                0.0
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "destination": {
+    "mu_m3_s2": 398600000000000.0,
+    "radius_m": 6378166.0,
+    "gravity": null,
+    "third_body_ephemeris": {
+      "frame": "Shared synthetic inertial axes",
+      "epoch": "Simulation zero",
+      "provenance": "Two-body local Taylor engineering fixture",
+      "bodies": [
+        {
+          "name": "Moon",
+          "mu_m3_s2": 4902800000000.0,
+          "records": [
+            {
+              "seconds": 0.0,
+              "position_m": [
+                -384400000.0,
+                0.0,
+                0.0
+              ],
+              "velocity_m_s": [
+                0.0,
+                0.0,
+                0.0
+              ]
+            },
+            {
+              "seconds": 1.0,
+              "position_m": [
+                -384399999.99863464,
+                0.0,
+                0.0
+              ],
+              "velocity_m_s": [
+                0.002730736496517134,
+                0.0,
+                0.0
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "handoff": {
+    "origin_position_m": [
+      384400000.0,
+      0.0,
+      0.0
+    ],
+    "origin_velocity_m_s": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "origin_acceleration_m_s2": [
+      -0.002730736496517134,
+      0.0,
+      0.0
+    ],
+    "frame_basis": "Same nonrotating axes and simulation epoch",
+    "acceleration_tolerance_m_s2": 1e-12,
+    "gradient_tolerance_s2": 1e-18
+  }
+}

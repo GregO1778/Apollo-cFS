@@ -1,0 +1,145 @@
+{
+  "schema_version": 1,
+  "source_file": "Apollo17-AS512-postflight-trajectory.pdf",
+  "source_sha256": "f9ee108e30f1374caccccca17ac6117188265499afd68d71f0d6474c20c8a231",
+  "report": "D5-15560-12, April 11 1973",
+  "range_time_zero_utc": "1972-12-07T05:33:00Z",
+  "clock_source_pdf_page": 19,
+  "altitude_reference": "Fischer 1960 ellipsoid",
+  "velocity_reference": "space-fixed speed",
+  "events": [
+    {
+      "name": "guidance_reference_release",
+      "range_seconds": "-16.960",
+      "pdf_page": 38,
+      "printed_page": "2-20"
+    },
+    {
+      "name": "first_motion",
+      "range_seconds": "0.2",
+      "pdf_page": 38,
+      "printed_page": "2-20"
+    },
+    {
+      "name": "timebase_1",
+      "range_seconds": "0.6",
+      "pdf_page": 38,
+      "printed_page": "2-20"
+    },
+    {
+      "name": "mach_1",
+      "range_seconds": "67.5",
+      "pdf_page": 38,
+      "printed_page": "2-20"
+    },
+    {
+      "name": "maximum_dynamic_pressure",
+      "range_seconds": "82.5",
+      "pdf_page": 38,
+      "printed_page": "2-20"
+    },
+    {
+      "name": "sic_center_cutoff",
+      "range_seconds": "139.30",
+      "pdf_page": 38,
+      "printed_page": "2-20"
+    },
+    {
+      "name": "sic_outboard_cutoff",
+      "range_seconds": "161.20",
+      "pdf_page": 38,
+      "printed_page": "2-20"
+    },
+    {
+      "name": "sic_separation_command",
+      "range_seconds": "162.9",
+      "pdf_page": 38,
+      "printed_page": "2-20"
+    },
+    {
+      "name": "sii_center_cutoff",
+      "range_seconds": "461.21",
+      "pdf_page": 38,
+      "printed_page": "2-20"
+    },
+    {
+      "name": "sii_outboard_cutoff",
+      "range_seconds": "559.66",
+      "pdf_page": 38,
+      "printed_page": "2-20"
+    },
+    {
+      "name": "sii_separation_command",
+      "range_seconds": "560.6",
+      "pdf_page": 38,
+      "printed_page": "2-20"
+    },
+    {
+      "name": "sivb_first_guidance_cutoff",
+      "range_seconds": "702.65",
+      "pdf_page": 38,
+      "printed_page": "2-20"
+    },
+    {
+      "name": "parking_orbit_insertion",
+      "range_seconds": "712.65",
+      "pdf_page": 38,
+      "printed_page": "2-20"
+    },
+    {
+      "name": "sivb_restart_preparation",
+      "range_seconds": "10978.6",
+      "pdf_page": 38,
+      "printed_page": "2-20"
+    },
+    {
+      "name": "sivb_reignition_stdv_open",
+      "range_seconds": "11556.6",
+      "pdf_page": 38,
+      "printed_page": "2-20"
+    },
+    {
+      "name": "sivb_second_guidance_cutoff",
+      "range_seconds": "11907.64",
+      "pdf_page": 38,
+      "printed_page": "2-20"
+    },
+    {
+      "name": "translunar_injection",
+      "range_seconds": "11917.64",
+      "pdf_page": 38,
+      "printed_page": "2-20"
+    },
+    {
+      "name": "csm_initial_separation",
+      "range_seconds": "13347.6",
+      "pdf_page": 38,
+      "printed_page": "2-20"
+    }
+  ],
+  "states": [
+    {
+      "event": "parking_orbit_insertion",
+      "range_seconds": "712.65",
+      "altitude_m": 170500.0,
+      "speed_m_s": 7804.1,
+      "pdf_page": 42,
+      "printed_page": "2-24"
+    },
+    {
+      "event": "translunar_injection",
+      "range_seconds": "11917.64",
+      "altitude_m": 313700.0,
+      "speed_m_s": 10837.3,
+      "pdf_page": 44,
+      "printed_page": "2-26"
+    }
+  ],
+  "limitations": [
+    "Printed precision is not a flight uncertainty budget.",
+    "Spent-stage trajectories in this report are simulated, not tracked (PDF page 18).",
+    "Event matching does not validate the intervening trajectory or flight control.",
+    "Tables 2-I and 2-V give insertion time 712.65 s; OCR of the summary paragraph reads 712.55 s. Tables are authoritative for this transcription.",
+    "Separation actual time is 162.9 s, visually checked against Table 2-IV; low-resolution OCR reads 162.3."
+  ]
+}

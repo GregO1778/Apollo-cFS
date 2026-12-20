@@ -1,0 +1,39 @@
+"""Exhaustive original FP8 FDAIL encoding, with isolated synthetic inputs."""
+import ctypes,hashlib,os,shutil,subprocess,tempfile,unittest
+from pathlib import Path
+
+class OriginalFdaiEncodingTests(unittest.TestCase):
+ def test_all_representable_unit_direction_cosines_match_original_limiter(self):
+  root=Path(__file__).resolve().parents[1]/'original';v=root/'vendor';image=root/'programs/FP8/FP8.bin'
+  self.assertEqual(hashlib.sha256(image.read_bytes()).hexdigest(),'ff441d4d4e5c20ab5b3d50a7ee5fe86576563496babe288530880afb235e1806')
+  with tempfile.TemporaryDirectory() as temp:
+   folder=Path(temp);source=folder/'fixture.c';source.write_text('''#include "ags_host.c"
+unsigned fdai_limiter_fixture(int input){
+ cpu.ProgramCounter=04724;cpu.Accumulator=input&0777777;cpu.Quotient=0410000|07700;
+ cpu.Halt=0;cpu.Overflow=0;cpu.Index=0;cpu.CycleCounter=0;cpu.Next20msSignal=20480;
+ for(int i=0;i<20;i++){
+  if(cpu_step(1))return ~0u;
+  if(cpu.ProgramCounter==07700)return (unsigned)cpu.Accumulator&0777400;
+ }
+ return ~1u;
+}
+''')
+   cc=os.environ.get('CC') or (__import__('shutil').which('gcc') if os.name=='nt' else shutil.which('gcc'))
+   if not cc:raise RuntimeError('C compiler required for original routine qualification')
+   binary=folder/('fixture.dll' if os.name=='nt' else 'fixture.so')
+   built=subprocess.run([cc,'-O2','-fcommon','-shared','-static-libgcc' if os.name=='nt' else '-fPIC','-I'+str(root),'-I'+str(v/'yaAGS'),'-I'+str(v/'yaAGC'),str(source),str(v/'yaAGS/aea_engine.c'),str(v/'yaAGS/aea_engine_init.c'),'-o',str(binary),'-lm'],capture_output=True,text=True)
+   self.assertEqual(built.returncode,0,built.stderr);lib=ctypes.CDLL(str(binary))
+   try:
+    lib.cpu_load.argtypes=[ctypes.c_char_p];self.assertEqual(lib.cpu_load(str(image).encode()),0)
+    fn=lib.fdai_limiter_fixture;fn.argtypes=[ctypes.c_int];fn.restype=ctypes.c_uint
+    for raw in range(-65536,65537):
+     actual=fn(raw);expected=(0o400000 if raw<0 else 0)|min(0o377400,((abs(raw)+64)*2)&~255)
+     self.assertEqual(actual,expected,raw)
+     value=(-1 if actual&0o400000 else 1)*(actual&0o377777)/131072
+     self.assertLessEqual(abs(value-raw/65536),1/512)
+   finally:
+    if os.name=='nt':
+     import _ctypes
+     _ctypes.FreeLibrary(lib._handle)
+
+if __name__=='__main__':unittest.main()

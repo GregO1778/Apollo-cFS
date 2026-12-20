@@ -1,0 +1,86 @@
+{
+  "rate_gain_s": [
+    3.487334885402048,
+    11.647368654783637,
+    8.234938257496708
+  ],
+  "inventory_corners": [
+    {
+      "propellant_fraction": 1.0,
+      "inertia": [
+        [
+          767134.5809280889,
+          0.0,
+          3.1133630316986256
+        ],
+        [
+          0.0,
+          13483916.29366935,
+          0.0
+        ],
+        [
+          3.1133630316986256,
+          0.0,
+          13480658.1197181
+        ]
+      ],
+      "center_m": [
+        77.39968268137626,
+        0.0,
+        1.7473251437277703e-06
+      ],
+      "restoring_torque_nm": [
+        4403.739399107894,
+        6939.013994272224,
+        13878.027988544449
+      ],
+      "rate_gain_s": [
+        3.487334885402048,
+        11.647368654783637,
+        8.234938257496708
+      ]
+    },
+    {
+      "propellant_fraction": 0.0,
+      "inertia": [
+        [
+          175900.14592718403,
+          0.0,
+          5.860634781244383
+        ],
+        [
+          0.0,
+          3940776.735891129,
+          0.0
+        ],
+        [
+          5.860634781244383,
+          0.0,
+          3937518.5619407827
+        ]
+      ],
+      "center_m": [
+        86.57649699564733,
+        0.0,
+        4.771004082999022e-06
+      ],
+      "restoring_torque_nm": [
+        4403.739399107894,
+        13062.089563068104,
+        26124.17912613621
+      ],
+      "rate_gain_s": [
+        1.6699019581296144,
+        4.589372047565861,
+        3.2438342878291575
+      ]
+    }
+  ],
+  "engineering_estimate": true,
+  "historical_calibration": false,
+  "limitations": [
+    "Relay linearization omits pulse limit cycles and cross-axis coupling",
+    "Configuration inertia, jet placement and switching threshold are estimates",
+    "Full original-controlled execution remains required"
+  ]
+}

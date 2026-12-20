@@ -1,0 +1,26 @@
+{
+  "source_file": "references/Saturn-FCC-AS501-manual.pdf",
+  "url": "https://www.ibiblio.org/apollo/Documents/fcc_manual_as501.pdf",
+  "sha256": "66a8979029ea1700afb57117c09585847b9e91a5d0013b3b46d9591dc9d68ba7",
+  "title": "Technical Manual Flight Control Computer (S-IU-501)",
+  "date": "1966-07-15",
+  "ibm_number": "66-966-0025",
+  "msfc_number": "III-5-510-21",
+  "pages": 68,
+  "visually_reviewed_pages": [
+    {
+      "pdf_page": 33,
+      "printed_page": "2-7",
+      "findings": [
+        "Signal gains depend on scaling resistor networks; S-IC switchpoints 1/2 and S-II switchpoints 3/4 change attenuation.",
+        "Stage transitions select separate bending-mode filter paths.",
+        "S-IVB first and second burn operation is described as the same functional arrangement."
+      ]
+    }
+  ],
+  "limitations": [
+    "Earlier S-IU-501 hardware, not verified AS-512 configuration.",
+    "This reviewed page describes gain switching but does not establish numerical AS-512 coefficients.",
+    "No values from this source have been installed as flight calibration."
+  ]
+}

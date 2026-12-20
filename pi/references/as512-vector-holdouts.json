@@ -1,0 +1,400 @@
+{
+  "schema_version": 1,
+  "source_file": "references/Apollo17-AS512-postflight-trajectory.pdf",
+  "source_sha256": "f9ee108e30f1374caccccca17ac6117188265499afd68d71f0d6474c20c8a231",
+  "report": "D5-15560-12 Appendix B, tables B-II and B-VI",
+  "frame": "PACSS13",
+  "reference_point": "IU",
+  "time_basis": "range_seconds",
+  "source_review": "Visual transcription of rotated page scans; Appendix B page B-1 identifies these as postflight reconstruction, not flight-computer telemetry",
+  "rounding": {
+    "position_component_m": 0.5,
+    "velocity_component_m_s": 0.05
+  },
+  "use": "Independent diagnostic holdouts; never initialize or force the plant from these rows",
+  "records": [
+    {
+      "range_seconds": 15,
+      "pdf_page": 124,
+      "position_m": [
+        6373613.0,
+        17618.0,
+        13520.0
+      ],
+      "velocity_m_s": [
+        35.1,
+        -9.3,
+        407.8
+      ]
+    },
+    {
+      "range_seconds": 20,
+      "pdf_page": 124,
+      "position_m": [
+        6373826.0,
+        17569.0,
+        15560.0
+      ],
+      "velocity_m_s": [
+        50.5,
+        -10.0,
+        408.4
+      ]
+    },
+    {
+      "range_seconds": 30,
+      "pdf_page": 124,
+      "position_m": [
+        6374504.0,
+        17465.0,
+        19671.0
+      ],
+      "velocity_m_s": [
+        86.3,
+        -10.9,
+        415.4
+      ]
+    },
+    {
+      "range_seconds": 40,
+      "pdf_page": 124,
+      "position_m": [
+        6375575.0,
+        17349.0,
+        23905.0
+      ],
+      "velocity_m_s": [
+        129.4,
+        -12.2,
+        433.6
+      ]
+    },
+    {
+      "range_seconds": 50,
+      "pdf_page": 124,
+      "position_m": [
+        6377116.0,
+        17221.0,
+        28393.0
+      ],
+      "velocity_m_s": [
+        180.0,
+        -13.3,
+        466.5
+      ]
+    },
+    {
+      "range_seconds": 100,
+      "pdf_page": 126,
+      "position_m": [
+        6393975.0,
+        16681.0,
+        61391.0
+      ],
+      "velocity_m_s": [
+        506.5,
+        -11.0,
+        967.1
+      ]
+    },
+    {
+      "range_seconds": 120,
+      "pdf_page": 126,
+      "position_m": [
+        6405445.0,
+        16412.0,
+        84757.0
+      ],
+      "velocity_m_s": [
+        642.8,
+        -16.2,
+        1390.6
+      ]
+    },
+    {
+      "range_seconds": 139.3,
+      "pdf_page": 127,
+      "position_m": [
+        6419233.0,
+        16047.999999999998,
+        116621.0
+      ],
+      "velocity_m_s": [
+        789,
+        -21.8,
+        1937.1
+      ]
+    },
+    {
+      "range_seconds": 161.2,
+      "pdf_page": 127,
+      "position_m": [
+        6437634.0,
+        15545.0,
+        165951.0
+      ],
+      "velocity_m_s": [
+        897.2,
+        -24,
+        2597.8
+      ]
+    },
+    {
+      "range_seconds": 350,
+      "pdf_page": 130,
+      "position_m": [
+        6491469.0,
+        11957.0,
+        786637.0
+      ],
+      "velocity_m_s": [
+        -312.3,
+        -10.9,
+        4118.4
+      ]
+    },
+    {
+      "range_seconds": 400,
+      "pdf_page": 130,
+      "position_m": [
+        6467321.0,
+        11497.0,
+        1006149.0
+      ],
+      "velocity_m_s": [
+        -658.5,
+        -7.7,
+        4676.7
+      ]
+    },
+    {
+      "range_seconds": 559.66,
+      "pdf_page": 132,
+      "position_m": [
+        6259611.0,
+        10396.0,
+        1916372.0
+      ],
+      "velocity_m_s": [
+        -2016.6,
+        -8.2,
+        6692.9
+      ]
+    },
+    {
+      "range_seconds": 700,
+      "pdf_page": 134,
+      "position_m": [
+        5879397.0,
+        8935.0,
+        2875589.0
+      ],
+      "velocity_m_s": [
+        -3422.8,
+        -13.9,
+        6992.4
+      ]
+    },
+    {
+      "range_seconds": 702.65,
+      "pdf_page": 134,
+      "position_m": [
+        5870290.0,
+        8897.0,
+        2894127.0
+      ],
+      "velocity_m_s": [
+        -3450.0,
+        -14.2,
+        6998.1
+      ]
+    },
+    {
+      "range_seconds": 712.65,
+      "pdf_page": 134,
+      "position_m": [
+        5835363.0,
+        8755.0,
+        2963914.0
+      ],
+      "velocity_m_s": [
+        -3533.8,
+        -14.2,
+        6958.1
+      ]
+    },
+    {
+      "range_seconds": 10978.6,
+      "pdf_page": 159,
+      "position_m": [
+        6482637.0,
+        23097.0,
+        972046.0
+      ],
+      "velocity_m_s": [
+        -1155.1,
+        48.9,
+        7711.3
+      ]
+    },
+    {
+      "range_seconds": 11000,
+      "pdf_page": 159,
+      "position_m": [
+        6455821.0,
+        24136.0,
+        1136735.0
+      ],
+      "velocity_m_s": [
+        -1351.2,
+        48.3,
+        7679.4
+      ]
+    },
+    {
+      "range_seconds": 11200,
+      "pdf_page": 159,
+      "position_m": [
+        6006157.0,
+        33259.0,
+        2626162.0
+      ],
+      "velocity_m_s": [
+        -3124.3,
+        42.4,
+        7144.6
+      ]
+    },
+    {
+      "range_seconds": 11360,
+      "pdf_page": 159,
+      "position_m": [
+        5400725.0,
+        39537.0,
+        3716977.0
+      ],
+      "velocity_m_s": [
+        -4420.4,
+        35.8,
+        6424.5
+      ]
+    },
+    {
+      "range_seconds": 11856,
+      "pdf_page": 164,
+      "position_m": [
+        2147650.0,
+        49411.0,
+        6264497.0
+      ],
+      "velocity_m_s": [
+        -9362,
+        -0.9,
+        4122.3
+      ]
+    },
+    {
+      "range_seconds": 11900,
+      "pdf_page": 164,
+      "position_m": [
+        1721996.0,
+        49239.0,
+        6442189.0
+      ],
+      "velocity_m_s": [
+        -9995.9,
+        -7.4,
+        3950
+      ]
+    },
+    {
+      "range_seconds": 11907.64,
+      "pdf_page": 164,
+      "position_m": [
+        1645189.0,
+        49177.0,
+        6472250.0
+      ],
+      "velocity_m_s": [
+        -10111.5,
+        -9,
+        3919.6
+      ]
+    },
+    {
+      "range_seconds": 11917.64,
+      "pdf_page": 164,
+      "position_m": [
+        1543933.0,
+        49083.0,
+        6511022.0
+      ],
+      "velocity_m_s": [
+        -10136.4,
+        -9.7,
+        3834.1
+      ]
+    },
+    {
+      "range_seconds": 12150,
+      "pdf_page": 165,
+      "position_m": [
+        -837782.0,
+        45157.0,
+        7173411.0
+      ],
+      "velocity_m_s": [
+        -10248.8,
+        -23.6,
+        1909.9
+      ]
+    },
+    {
+      "range_seconds": 12500,
+      "pdf_page": 165,
+      "position_m": [
+        -4318314.0,
+        34268.0,
+        7436468.0
+      ],
+      "velocity_m_s": [
+        -9535.7,
+        -37.1,
+        -232.5
+      ]
+    },
+    {
+      "range_seconds": 13000,
+      "pdf_page": 165,
+      "position_m": [
+        -8739371.0,
+        13419.0,
+        6871344.0
+      ],
+      "velocity_m_s": [
+        -8167.4,
+        -44.4,
+        -1807.0
+      ]
+    },
+    {
+      "range_seconds": 13200,
+      "pdf_page": 165,
+      "position_m": [
+        -10323836.0,
+        4444.0,
+        6474189.0
+      ],
+      "velocity_m_s": [
+        -7656.0,
+        -45.2,
+        -2145.7
+      ]
+    }
+  ],
+  "limitations": [
+    "Selected six-component checkpoints, not every row of the published trajectory",
+    "Selected checkpoints include ascent, pre-restart coast, late second burn and injection; intermediate parking orbit and early second burn are not yet transcribed",
+    "No acceptance budget is inferred from reconstruction uncertainty or measured simulation residuals"
+  ]
+}

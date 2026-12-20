@@ -1,0 +1,33 @@
+{
+  "armed": false,
+  "main_engine_control": "pgns",
+  "dry_mass_kg": 2500,
+  "fuel_kg": 10,
+  "descent_engine": {
+    "max_thrust_n": 40000,
+    "isp_s": 300,
+    "fraction_per_pulse": 0.001,
+    "initial_fraction": 0.5,
+    "minimum_fraction": 0.1,
+    "response_s": 0.1,
+    "provenance": "Synthetic DPS acceptance values, not flight calibration"
+  },
+  "attached_stage": {
+    "name": "Synthetic descent stage",
+    "dry_mass_kg": 500,
+    "fuel_kg": 0,
+    "separation_impulse_body_n_s": [
+      30,
+      0,
+      0
+    ],
+    "carries_landing_radar": true,
+    "carries_descent_engine": true
+  },
+  "ascent_engine": {
+    "thrust_n": 15000,
+    "isp_s": 300,
+    "control": "selected",
+    "provenance": "Synthetic handover diagnostic; not Apollo calibration"
+  }
+}

@@ -1,0 +1,539 @@
+{
+  "passed": true,
+  "full_mission_validated": false,
+  "checks": [
+    {
+      "at": 2.0,
+      "computer": "LM",
+      "path": [
+        "state",
+        "pgns_initialization",
+        "reference_matrix_valid"
+      ],
+      "equals": 0,
+      "actual": 0,
+      "passed": true
+    },
+    {
+      "at": 112.0,
+      "computer": "LM",
+      "path": [
+        "state",
+        "pgns_initialization",
+        "reference_matrix_valid"
+      ],
+      "equals": 0,
+      "actual": 0,
+      "passed": true
+    },
+    {
+      "at": 158.0,
+      "computer": "LM",
+      "path": [
+        "state",
+        "pgns_initialization",
+        "reference_matrix_valid"
+      ],
+      "equals": 0,
+      "actual": 0,
+      "passed": true
+    },
+    {
+      "at": 195.3,
+      "computer": "LM",
+      "path": [
+        "state",
+        "pgns_initialization",
+        "reference_matrix_valid"
+      ],
+      "equals": 0,
+      "actual": 0,
+      "passed": true
+    },
+    {
+      "at": 198.6,
+      "computer": "LM",
+      "path": [
+        "state",
+        "pgns_initialization",
+        "reference_matrix_valid"
+      ],
+      "equals": 1,
+      "actual": 1,
+      "passed": true
+    },
+    {
+      "at": 203.7,
+      "computer": "LM",
+      "path": [
+        "state",
+        "pgns_initialization",
+        "reference_matrix_valid"
+      ],
+      "equals": 1,
+      "actual": 1,
+      "passed": true
+    },
+    {
+      "at": 226.3,
+      "computer": "LM",
+      "path": [
+        "state",
+        "pgns_initialization",
+        "reference_matrix_valid"
+      ],
+      "equals": 1,
+      "actual": 1,
+      "passed": true
+    },
+    {
+      "at": 226.3,
+      "computer": "LM",
+      "path": [
+        "state",
+        "relays",
+        8
+      ],
+      "equals": 16409,
+      "actual": 16409,
+      "passed": true
+    },
+    {
+      "at": 226.3,
+      "computer": "LM",
+      "path": [
+        "state",
+        "relays",
+        7
+      ],
+      "equals": 14447,
+      "actual": 14447,
+      "passed": true
+    },
+    {
+      "at": 226.3,
+      "computer": "LM",
+      "path": [
+        "state",
+        "relays",
+        6
+      ],
+      "equals": 12988,
+      "actual": 12988,
+      "passed": true
+    },
+    {
+      "at": 226.3,
+      "computer": "LM",
+      "path": [
+        "state",
+        "relays",
+        9
+      ],
+      "equals": 19135,
+      "actual": 19135,
+      "passed": true
+    },
+    {
+      "at": 226.3,
+      "computer": "LM",
+      "path": [
+        "state",
+        "relays",
+        10
+      ],
+      "equals": 21182,
+      "actual": 21182,
+      "passed": true
+    },
+    {
+      "at": 226.3,
+      "computer": "LM",
+      "path": [
+        "state",
+        "throttle",
+        "positive"
+      ],
+      "equals": 0,
+      "actual": 0,
+      "passed": true
+    },
+    {
+      "at": 226.3,
+      "computer": "LM",
+      "path": [
+        "state",
+        "throttle",
+        "negative"
+      ],
+      "equals": 0,
+      "actual": 0,
+      "passed": true
+    },
+    {
+      "at": 226.3,
+      "computer": "LM",
+      "path": [
+        "state",
+        "throttle",
+        "active"
+      ],
+      "equals": 0,
+      "actual": 0,
+      "passed": true
+    }
+  ],
+  "input_sha256": null,
+  "images": {
+    "LM": {
+      "bin/agc-electrical.so": "e29cef98fb7cd6c1999b426cca577df29a72862193fbe85b8619f8c83bc09834",
+      "programs/Luminary210/Luminary210.bin": "416cb5504424b6941614fd974a8c950c6217ae98ae01331ee0c759ab42561c76"
+    },
+    "CM": {
+      "bin/agc-electrical.so": "e29cef98fb7cd6c1999b426cca577df29a72862193fbe85b8619f8c83bc09834",
+      "programs/Artemis072/Artemis072.bin": "4f875ead7787e0e2c8119a75d3eade81308a6a6da6310c3bd3c6d73d86e3378a"
+    }
+  },
+  "final_computers": {
+    "LM": {
+      "state": {
+        "cycles": 19310933,
+        "pc": 1685,
+        "a": 1735,
+        "l": 1735,
+        "q": 654,
+        "eb": 512,
+        "fb": 1024,
+        "interrupt": 0,
+        "output_writes": 456184,
+        "relays": [
+          0,
+          2748,
+          4207,
+          6841,
+          8885,
+          10933,
+          12988,
+          14447,
+          16409,
+          19135,
+          21182,
+          23451,
+          24834,
+          0,
+          0,
+          0
+        ],
+        "throttle": {
+          "positive": 0,
+          "negative": 0,
+          "zero": 1,
+          "counter": 0,
+          "active": 0
+        },
+        "channel14": 0,
+        "channel5": 0,
+        "channel6": 0,
+        "channel11": 8304,
+        "channel12": 1,
+        "cdu_zero_assertions": 1,
+        "cdu_zero_cycle": 217155,
+        "channel13": 64,
+        "channel30": 7935,
+        "channel32": 32767,
+        "channel33": 32767,
+        "input31": 32767,
+        "rhc": [
+          0,
+          0,
+          0
+        ],
+        "radar": {
+          "requests": 0,
+          "misses": 0,
+          "selection": 0,
+          "word": 0,
+          "ready_mask": 0,
+          "samples": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "sensors": {
+          "pipa": [
+            32767,
+            32767,
+            32767
+          ],
+          "cdu": [
+            0,
+            0,
+            0
+          ]
+        },
+        "dsky": {
+          "program": "63",
+          "verb": "05",
+          "noun": "09",
+          "registers": [
+            " 21406",
+            " 00000",
+            " 21406"
+          ]
+        },
+        "pgns_initialization": {
+          "reference_matrix_valid": 1,
+          "reference_matrix": [
+            8192,
+            0,
+            32767,
+            28137,
+            0,
+            3498,
+            0,
+            4634,
+            8192,
+            32767,
+            32767,
+            20305,
+            32767,
+            29275,
+            0,
+            12460,
+            8192,
+            32767
+          ],
+          "update_request": 0,
+          "lm_state_vector": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "csm_state_vector": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "flight_alignment_validated": false
+        },
+        "program_name": "Luminary210",
+        "kind": "agc",
+        "seconds": 226.29999609375,
+        "loaded": true,
+        "environment": "Computer bench: spacecraft sensors and vehicle dynamics are not connected"
+      }
+    },
+    "CM": {
+      "state": {
+        "cycles": 19310933,
+        "pc": 2775,
+        "a": 5127,
+        "l": 0,
+        "q": 639,
+        "eb": 512,
+        "fb": 1024,
+        "interrupt": 1,
+        "output_writes": 488274,
+        "relays": [
+          0,
+          2048,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          22528,
+          24832,
+          0,
+          0,
+          0
+        ],
+        "throttle": {
+          "positive": 0,
+          "negative": 0,
+          "zero": 0,
+          "counter": 0,
+          "active": 0
+        },
+        "channel14": 0,
+        "channel5": 0,
+        "channel6": 0,
+        "channel11": 0,
+        "channel12": 0,
+        "cdu_zero_assertions": 0,
+        "cdu_zero_cycle": 0,
+        "channel13": 64,
+        "channel30": 16383,
+        "channel32": 32767,
+        "channel33": 32767,
+        "input31": 32767,
+        "rhc": [
+          0,
+          0,
+          0
+        ],
+        "radar": {
+          "requests": 0,
+          "misses": 0,
+          "selection": 0,
+          "word": 0,
+          "ready_mask": 0,
+          "samples": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "sensors": {
+          "pipa": [
+            0,
+            0,
+            0
+          ],
+          "cdu": [
+            0,
+            0,
+            0
+          ]
+        },
+        "optics": [
+          0,
+          0
+        ],
+        "dsky": {
+          "program": "  ",
+          "verb": "  ",
+          "noun": "  ",
+          "registers": [
+            "      ",
+            "      ",
+            "      "
+          ]
+        },
+        "pgns_initialization": {
+          "reference_matrix_valid": 0,
+          "reference_matrix": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "update_request": 0,
+          "lm_state_vector": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "csm_state_vector": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "flight_alignment_validated": false
+        },
+        "program_name": "Artemis072",
+        "kind": "agc",
+        "seconds": 226.29999609375,
+        "loaded": true,
+        "environment": "Computer bench: spacecraft sensors and vehicle dynamics are not connected"
+      }
+    }
+  },
+  "entry_assessment": {
+    "passed": true,
+    "procedure_passed": true,
+    "display": {
+      "program": "63",
+      "verb": "05",
+      "noun": "09",
+      "registers": [
+        " 21406",
+        " 00000",
+        " 21406"
+      ]
+    },
+    "expected_alarm_octal": "21406",
+    "reference_matrix_valid": 1,
+    "flight_ready": false,
+    "full_mission_validated": false
+  },
+  "source_sha256": {
+    "THE_LUNAR_LANDING.agc": "8d78532d6d98398c604302dcc03e1e1ea7b2762c17b65dea328b96537ed2f26d",
+    "IMU_MODE_SWITCHING_ROUTINES.agc": "23472ffda8eb4d1a9b3a7123f5cbd3f7dd144ef787d90e8b838f6ffb3ca3a927",
+    "LUNAR_LANDING_GUIDANCE_EQUATIONS.agc": "c0192b408c4f8140a33051846e365f6552bbaba9d6c10a8c9114e6123cc91a07",
+    "ASSEMBLY_AND_OPERATION_INFORMATION.agc": "f79b79a9bbc6ca1074159b700bcee8deb81bdfcccd189087af391db206b0319b"
+  }
+}

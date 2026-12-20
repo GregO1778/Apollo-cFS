@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "source_file": "references/Apollo17-AS512-postflight-trajectory.pdf",
+  "source_sha256": "f9ee108e30f1374caccccca17ac6117188265499afd68d71f0d6474c20c8a231",
+  "report": "D5-15560-12, section 3.5",
+  "pdf_page": 55,
+  "printed_page": "3-8",
+  "component_frame": "PACSS10",
+  "reference_point": "IU",
+  "meaning": "Conservatively estimated reconstruction uncertainties, not an independently approved simulation acceptance budget",
+  "records": [
+    {
+      "name": "sic_outboard_cutoff",
+      "start_s": 161.2,
+      "end_s": 161.2,
+      "position_component_m": 70.0,
+      "velocity_component_m_s": 0.4
+    },
+    {
+      "name": "sii_outboard_cutoff",
+      "start_s": 559.66,
+      "end_s": 559.66,
+      "position_component_m": 360.0,
+      "velocity_component_m_s": 0.7
+    },
+    {
+      "name": "parking_orbit",
+      "start_s": 712.65,
+      "end_s": 10978.6,
+      "position_component_m": 500.0,
+      "velocity_component_m_s": 1.0,
+      "radius_m": 300.0,
+      "speed_m_s": 0.5
+    },
+    {
+      "name": "translunar_orbit",
+      "start_s": 11917.64,
+      "end_s": 13347.6,
+      "position_component_m": 2000.0,
+      "velocity_component_m_s": 2.0,
+      "radius_m": 1500.0,
+      "speed_m_s": 1.5
+    }
+  ],
+  "limitations": [
+    "No continuous ascent or restart uncertainty envelope is inferred between these records",
+    "Radius uncertainty is not ellipsoidal altitude uncertainty",
+    "Frame-specific component bounds cannot be applied unchanged to PACSS13",
+    "The reconstruction combines tracking and onboard guidance measurements; it is not independent of every onboard sensor",
+    "These uncertainties do not cover model error, transcription, interpolation or timing error"
+  ]
+}

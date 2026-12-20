@@ -1,0 +1,48 @@
+{
+  "source_file": "references/AS512-flight-evaluation-NASA-TM-X-69534.pdf",
+  "source_sha256": "8e543894efef0d9a3862ded599001d1d9c83b0e5684f85dbe85abd981f2eaa42",
+  "source_title": "MPR-SAT-FE-73-1 Saturn V Launch Vehicle Flight Evaluation Report AS-512",
+  "pdf_page": 71,
+  "printed_page": "5-6",
+  "table": "5-2",
+  "conditions": "Reconstruction analysis reduced to standard sea-level and pump inlet conditions; 35 to 38 second time slice",
+  "flight_time_history": false,
+  "engine_rows": [
+    {
+      "engine_number": 1,
+      "thrust_1000_lbf": 1516,
+      "total_flow_lbm_s": 5722,
+      "mixture_ratio_lox_fuel": 2.248
+    },
+    {
+      "engine_number": 2,
+      "thrust_1000_lbf": 1515,
+      "total_flow_lbm_s": 5702,
+      "mixture_ratio_lox_fuel": 2.284
+    },
+    {
+      "engine_number": 3,
+      "thrust_1000_lbf": 1523,
+      "total_flow_lbm_s": 5742,
+      "mixture_ratio_lox_fuel": 2.257
+    },
+    {
+      "engine_number": 4,
+      "thrust_1000_lbf": 1524,
+      "total_flow_lbm_s": 5742,
+      "mixture_ratio_lox_fuel": 2.263
+    },
+    {
+      "engine_number": 5,
+      "thrust_1000_lbf": 1521,
+      "total_flow_lbm_s": 5741,
+      "mixture_ratio_lox_fuel": 2.28
+    }
+  ],
+  "limitations": [
+    "No startup/shutdown response constants in this table",
+    "No engine mount or center-engine assignment supplied by this table",
+    "No altitude correction, covariance or uncertainty limits in this table",
+    "Reference values must not be treated as the complete flight history"
+  ]
+}

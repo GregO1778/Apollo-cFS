@@ -1,0 +1,58 @@
+{
+  "armed": false,
+  "main_engine_control": "pgns",
+  "dry_mass_kg": 10000,
+  "fuel_kg": 100,
+  "descent_engine": {
+    "max_thrust_n": 40000,
+    "isp_s": 300,
+    "fraction_per_pulse": 0.001,
+    "initial_fraction": 0.5,
+    "minimum_fraction": 0.1,
+    "response_s": 0.1,
+    "provenance": "Synthetic DPS acceptance values, not flight calibration"
+  },
+  "rigid_body": {
+    "inertia_kg_m2": [
+      [
+        20000,
+        0,
+        0
+      ],
+      [
+        0,
+        20000,
+        0
+      ],
+      [
+        0,
+        0,
+        20000
+      ]
+    ],
+    "external_body_torque_nm": [
+      0,
+      0,
+      0
+    ],
+    "thrust_lever_body_m": [
+      0.2,
+      0,
+      0
+    ],
+    "provenance": "Synthetic thrust lever and inertia"
+  },
+  "instrument_locations": {
+    "pipa_body_m": [
+      0.2,
+      0,
+      0
+    ],
+    "asa_body_m": [
+      0,
+      0.2,
+      0
+    ],
+    "provenance": "Synthetic sensor mounts"
+  }
+}

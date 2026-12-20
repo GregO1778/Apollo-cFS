@@ -1,0 +1,108 @@
+{
+  "name": "Dual AGC synthetic P27 initialization; no physical alignment",
+  "provenance": "Synthetic software acceptance values; not Apollo 17 initial conditions or reconstructed spacecraft attitudes.",
+  "reference_frame": "agc_reference_inertial",
+  "epoch_definition": "Synthetic AGC clock zero at test start; no historical epoch correspondence.",
+  "computers": {
+    "LM": {
+      "program": "Luminary210",
+      "reference_matrix": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "states": {
+        "LM": {
+          "position_m": [
+            1747400,
+            0,
+            0
+          ],
+          "velocity_m_s": [
+            0,
+            -1600,
+            0
+          ],
+          "epoch_seconds": 0,
+          "sphere": "moon"
+        },
+        "CSM": {
+          "position_m": [
+            0,
+            1847400,
+            0
+          ],
+          "velocity_m_s": [
+            1500,
+            0,
+            0
+          ],
+          "epoch_seconds": 0,
+          "sphere": "moon"
+        }
+      }
+    },
+    "CM": {
+      "program": "Artemis072",
+      "reference_matrix": [
+        [
+          0,
+          -1,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "states": {
+        "LM": {
+          "position_m": [
+            1747400,
+            0,
+            0
+          ],
+          "velocity_m_s": [
+            0,
+            -1600,
+            0
+          ],
+          "epoch_seconds": 0,
+          "sphere": "moon"
+        },
+        "CSM": {
+          "position_m": [
+            0,
+            1847400,
+            0
+          ],
+          "velocity_m_s": [
+            1500,
+            0,
+            0
+          ],
+          "epoch_seconds": 0,
+          "sphere": "moon"
+        }
+      }
+    }
+  }
+}

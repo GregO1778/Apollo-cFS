@@ -1,0 +1,201 @@
+{
+  "name": "Original Luminary V40 N20 drives AGS common zero",
+  "duration": 5,
+  "events": [
+    {
+      "at": 0.5,
+      "computer": "AGS",
+      "action": "ags_packet",
+      "address": 0,
+      "value": 42
+    },
+    {
+      "at": 0.5,
+      "computer": "AGS",
+      "action": "ags_packet",
+      "address": 1,
+      "value": 42
+    },
+    {
+      "at": 0.5,
+      "computer": "AGS",
+      "action": "ags_packet",
+      "address": 2,
+      "value": 42
+    },
+    {
+      "at": 1.0,
+      "computer": "LM",
+      "action": "input",
+      "address": 13,
+      "value": 18
+    },
+    {
+      "at": 1.24,
+      "computer": "LM",
+      "action": "input",
+      "address": 13,
+      "value": 0
+    },
+    {
+      "at": 1.4,
+      "computer": "LM",
+      "action": "input",
+      "address": 13,
+      "value": 17
+    },
+    {
+      "at": 1.64,
+      "computer": "LM",
+      "action": "input",
+      "address": 13,
+      "value": 0
+    },
+    {
+      "at": 1.8,
+      "computer": "LM",
+      "action": "input",
+      "address": 13,
+      "value": 4
+    },
+    {
+      "at": 2.04,
+      "computer": "LM",
+      "action": "input",
+      "address": 13,
+      "value": 0
+    },
+    {
+      "at": 2.2,
+      "computer": "LM",
+      "action": "input",
+      "address": 13,
+      "value": 16
+    },
+    {
+      "at": 2.44,
+      "computer": "LM",
+      "action": "input",
+      "address": 13,
+      "value": 0
+    },
+    {
+      "at": 2.6,
+      "computer": "LM",
+      "action": "input",
+      "address": 13,
+      "value": 31
+    },
+    {
+      "at": 2.84,
+      "computer": "LM",
+      "action": "input",
+      "address": 13,
+      "value": 0
+    },
+    {
+      "at": 3.0,
+      "computer": "LM",
+      "action": "input",
+      "address": 13,
+      "value": 2
+    },
+    {
+      "at": 3.24,
+      "computer": "LM",
+      "action": "input",
+      "address": 13,
+      "value": 0
+    },
+    {
+      "at": 3.4,
+      "computer": "LM",
+      "action": "input",
+      "address": 13,
+      "value": 16
+    },
+    {
+      "at": 3.64,
+      "computer": "LM",
+      "action": "input",
+      "address": 13,
+      "value": 0
+    },
+    {
+      "at": 3.8,
+      "computer": "LM",
+      "action": "input",
+      "address": 13,
+      "value": 28
+    },
+    {
+      "at": 4.04,
+      "computer": "LM",
+      "action": "input",
+      "address": 13,
+      "value": 0
+    }
+  ],
+  "checks": [
+    {
+      "at": 1,
+      "computer": "AGS",
+      "path": [
+        "state",
+        "angle_inputs",
+        0
+      ],
+      "equals": 168
+    },
+    {
+      "at": 5,
+      "computer": "AGS",
+      "path": [
+        "state",
+        "angle_inputs",
+        0
+      ],
+      "equals": 0
+    },
+    {
+      "at": 1,
+      "computer": "AGS",
+      "path": [
+        "state",
+        "angle_inputs",
+        1
+      ],
+      "equals": 168
+    },
+    {
+      "at": 5,
+      "computer": "AGS",
+      "path": [
+        "state",
+        "angle_inputs",
+        1
+      ],
+      "equals": 0
+    },
+    {
+      "at": 1,
+      "computer": "AGS",
+      "path": [
+        "state",
+        "angle_inputs",
+        2
+      ],
+      "equals": 168
+    },
+    {
+      "at": 5,
+      "computer": "AGS",
+      "path": [
+        "state",
+        "angle_inputs",
+        2
+      ],
+      "equals": 0
+    }
+  ]
+}

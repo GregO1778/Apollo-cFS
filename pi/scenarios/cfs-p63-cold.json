@@ -1,0 +1,406 @@
+{
+  "name": "Luminary P63 rejection: uninitialized IMU",
+  "duration": 22.6,
+  "events": [
+    {
+      "at": 2.0,
+      "computer": "LM",
+      "action": "input",
+      "address": 13,
+      "value": 18
+    },
+    {
+      "at": 2.2,
+      "computer": "LM",
+      "action": "input",
+      "address": 13,
+      "value": 0
+    },
+    {
+      "at": 2.3,
+      "computer": "LM",
+      "action": "input",
+      "address": 13,
+      "value": 17
+    },
+    {
+      "at": 2.5,
+      "computer": "LM",
+      "action": "input",
+      "address": 13,
+      "value": 0
+    },
+    {
+      "at": 2.6,
+      "computer": "LM",
+      "action": "input",
+      "address": 13,
+      "value": 3
+    },
+    {
+      "at": 2.8,
+      "computer": "LM",
+      "action": "input",
+      "address": 13,
+      "value": 0
+    },
+    {
+      "at": 2.9,
+      "computer": "LM",
+      "action": "input",
+      "address": 13,
+      "value": 7
+    },
+    {
+      "at": 3.1,
+      "computer": "LM",
+      "action": "input",
+      "address": 13,
+      "value": 0
+    },
+    {
+      "at": 3.2,
+      "computer": "LM",
+      "action": "input",
+      "address": 13,
+      "value": 28
+    },
+    {
+      "at": 3.4,
+      "computer": "LM",
+      "action": "input",
+      "address": 13,
+      "value": 0
+    },
+    {
+      "at": 3.5,
+      "computer": "LM",
+      "action": "input",
+      "address": 13,
+      "value": 16
+    },
+    {
+      "at": 3.7,
+      "computer": "LM",
+      "action": "input",
+      "address": 13,
+      "value": 0
+    },
+    {
+      "at": 3.8,
+      "computer": "LM",
+      "action": "input",
+      "address": 13,
+      "value": 16
+    },
+    {
+      "at": 4.0,
+      "computer": "LM",
+      "action": "input",
+      "address": 13,
+      "value": 0
+    },
+    {
+      "at": 4.1,
+      "computer": "LM",
+      "action": "input",
+      "address": 13,
+      "value": 28
+    },
+    {
+      "at": 4.3,
+      "computer": "LM",
+      "action": "input",
+      "address": 13,
+      "value": 0
+    },
+    {
+      "at": 7.4,
+      "computer": "LM",
+      "action": "input",
+      "address": 13,
+      "value": 17
+    },
+    {
+      "at": 7.6,
+      "computer": "LM",
+      "action": "input",
+      "address": 13,
+      "value": 0
+    },
+    {
+      "at": 7.7,
+      "computer": "LM",
+      "action": "input",
+      "address": 13,
+      "value": 3
+    },
+    {
+      "at": 7.9,
+      "computer": "LM",
+      "action": "input",
+      "address": 13,
+      "value": 0
+    },
+    {
+      "at": 8.0,
+      "computer": "LM",
+      "action": "input",
+      "address": 13,
+      "value": 7
+    },
+    {
+      "at": 8.2,
+      "computer": "LM",
+      "action": "input",
+      "address": 13,
+      "value": 0
+    },
+    {
+      "at": 8.3,
+      "computer": "LM",
+      "action": "input",
+      "address": 13,
+      "value": 28
+    },
+    {
+      "at": 8.5,
+      "computer": "LM",
+      "action": "input",
+      "address": 13,
+      "value": 0
+    },
+    {
+      "at": 8.6,
+      "computer": "LM",
+      "action": "input",
+      "address": 13,
+      "value": 6
+    },
+    {
+      "at": 8.8,
+      "computer": "LM",
+      "action": "input",
+      "address": 13,
+      "value": 0
+    },
+    {
+      "at": 8.9,
+      "computer": "LM",
+      "action": "input",
+      "address": 13,
+      "value": 3
+    },
+    {
+      "at": 9.1,
+      "computer": "LM",
+      "action": "input",
+      "address": 13,
+      "value": 0
+    },
+    {
+      "at": 9.2,
+      "computer": "LM",
+      "action": "input",
+      "address": 13,
+      "value": 28
+    },
+    {
+      "at": 9.4,
+      "computer": "LM",
+      "action": "input",
+      "address": 13,
+      "value": 0
+    },
+    {
+      "at": 17.5,
+      "computer": "LM",
+      "action": "input",
+      "address": 13,
+      "value": 17
+    },
+    {
+      "at": 17.7,
+      "computer": "LM",
+      "action": "input",
+      "address": 13,
+      "value": 0
+    },
+    {
+      "at": 17.8,
+      "computer": "LM",
+      "action": "input",
+      "address": 13,
+      "value": 16
+    },
+    {
+      "at": 18.0,
+      "computer": "LM",
+      "action": "input",
+      "address": 13,
+      "value": 0
+    },
+    {
+      "at": 18.1,
+      "computer": "LM",
+      "action": "input",
+      "address": 13,
+      "value": 5
+    },
+    {
+      "at": 18.3,
+      "computer": "LM",
+      "action": "input",
+      "address": 13,
+      "value": 0
+    },
+    {
+      "at": 18.4,
+      "computer": "LM",
+      "action": "input",
+      "address": 13,
+      "value": 31
+    },
+    {
+      "at": 18.6,
+      "computer": "LM",
+      "action": "input",
+      "address": 13,
+      "value": 0
+    },
+    {
+      "at": 18.7,
+      "computer": "LM",
+      "action": "input",
+      "address": 13,
+      "value": 16
+    },
+    {
+      "at": 18.9,
+      "computer": "LM",
+      "action": "input",
+      "address": 13,
+      "value": 0
+    },
+    {
+      "at": 19.0,
+      "computer": "LM",
+      "action": "input",
+      "address": 13,
+      "value": 9
+    },
+    {
+      "at": 19.2,
+      "computer": "LM",
+      "action": "input",
+      "address": 13,
+      "value": 0
+    },
+    {
+      "at": 19.3,
+      "computer": "LM",
+      "action": "input",
+      "address": 13,
+      "value": 28
+    },
+    {
+      "at": 19.5,
+      "computer": "LM",
+      "action": "input",
+      "address": 13,
+      "value": 0
+    }
+  ],
+  "checks": [
+    {
+      "at": 22.6,
+      "computer": "LM",
+      "path": [
+        "state",
+        "pgns_initialization",
+        "reference_matrix_valid"
+      ],
+      "equals": 0
+    },
+    {
+      "at": 22.6,
+      "computer": "LM",
+      "path": [
+        "state",
+        "relays",
+        8
+      ],
+      "equals": 16405
+    },
+    {
+      "at": 22.6,
+      "computer": "LM",
+      "path": [
+        "state",
+        "relays",
+        7
+      ],
+      "equals": 15033
+    },
+    {
+      "at": 22.6,
+      "computer": "LM",
+      "path": [
+        "state",
+        "relays",
+        6
+      ],
+      "equals": 12405
+    },
+    {
+      "at": 22.6,
+      "computer": "LM",
+      "path": [
+        "state",
+        "relays",
+        9
+      ],
+      "equals": 19135
+    },
+    {
+      "at": 22.6,
+      "computer": "LM",
+      "path": [
+        "state",
+        "relays",
+        10
+      ],
+      "equals": 21182
+    },
+    {
+      "at": 22.6,
+      "computer": "LM",
+      "path": [
+        "state",
+        "throttle",
+        "positive"
+      ],
+      "equals": 0
+    },
+    {
+      "at": 22.6,
+      "computer": "LM",
+      "path": [
+        "state",
+        "throttle",
+        "negative"
+      ],
+      "equals": 0
+    },
+    {
+      "at": 22.6,
+      "computer": "LM",
+      "path": [
+        "state",
+        "throttle",
+        "active"
+      ],
+      "equals": 0
+    }
+  ]
+}

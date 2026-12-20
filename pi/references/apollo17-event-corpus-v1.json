@@ -1,0 +1,451 @@
+{
+  "schema_version": 1,
+  "mission": "Apollo 17",
+  "source": {
+    "file": "references/Apollo17-mission-report.pdf",
+    "sha256": "198678144d0a2cf6ef31a8e02d0935e3f4d52b1d6dea26de120df810687e4872",
+    "url": "https://ntrs.nasa.gov/citations/19730015117",
+    "report": "JSC-07904",
+    "pdf_pages": [
+      17,
+      20,
+      21
+    ],
+    "printed_pages": [
+      "2-1",
+      "3-2",
+      "3-3"
+    ],
+    "review": "Visual check of rendered pages 20 and 21; introduction clock definition extracted from page 17"
+  },
+  "clock": {
+    "range_zero_utc": "1972-12-07T05:33:00Z",
+    "basis": "elapsed seconds from range zero without onboard time update",
+    "onboard_update_range_seconds": "234000",
+    "onboard_increment_s": "9600",
+    "comparison_apply_onboard_update": false
+  },
+  "events": [
+    {
+      "id": "liftoff",
+      "printed_time": "00:00:00.6",
+      "range_seconds": "0.6",
+      "printed_resolution_s": "0.1",
+      "measurement_uncertainty_s": null,
+      "definition": "IU umbilical disconnect indicated by launch telemetry; not first vehicle motion",
+      "classification": "comparison_reference"
+    },
+    {
+      "id": "parking_orbit_insertion",
+      "printed_time": "00:11:53",
+      "range_seconds": "713",
+      "printed_resolution_s": "1",
+      "measurement_uncertainty_s": null,
+      "definition": "S-IVB first cutoff plus 10 seconds",
+      "classification": "comparison_reference"
+    },
+    {
+      "id": "tli_maneuver_start",
+      "printed_time": "03:12:37",
+      "range_seconds": "11557",
+      "printed_resolution_s": "1",
+      "measurement_uncertainty_s": null,
+      "definition": "Start tank discharge valve opens to pump fuel; not TLI cutoff",
+      "classification": "comparison_reference"
+    },
+    {
+      "id": "sivb_csm_separation",
+      "printed_time": "03:42:29",
+      "range_seconds": "13349",
+      "printed_resolution_s": "1",
+      "measurement_uncertainty_s": null,
+      "definition": "Analysis of air-to-ground timing transcript",
+      "classification": "comparison_reference"
+    },
+    {
+      "id": "translunar_docking",
+      "printed_time": "03:56:45",
+      "range_seconds": "14205",
+      "printed_resolution_s": "1",
+      "measurement_uncertainty_s": null,
+      "definition": "Analysis of air-to-ground timing transcript",
+      "classification": "comparison_reference"
+    },
+    {
+      "id": "spacecraft_ejection",
+      "printed_time": "04:45:00",
+      "range_seconds": "17100",
+      "printed_resolution_s": "1",
+      "measurement_uncertainty_s": null,
+      "definition": "Analysis of air-to-ground timing transcript",
+      "classification": "comparison_reference"
+    },
+    {
+      "id": "midcourse_1_ignition",
+      "printed_time": "35:30:00",
+      "range_seconds": "127800",
+      "printed_resolution_s": "1",
+      "measurement_uncertainty_s": null,
+      "definition": "Engine-on time indicated by onboard/ground computers",
+      "classification": "comparison_reference"
+    },
+    {
+      "id": "mission_clock_update",
+      "printed_time": "65:00:00",
+      "range_seconds": "234000",
+      "printed_resolution_s": "1",
+      "measurement_uncertainty_s": null,
+      "definition": "Onboard timer adjustment +02:40:00; report elapsed times remain unadjusted",
+      "classification": "comparison_reference"
+    },
+    {
+      "id": "sim_door_jettison",
+      "printed_time": "81:32:40",
+      "range_seconds": "293560",
+      "printed_resolution_s": "1",
+      "measurement_uncertainty_s": null,
+      "definition": "Analysis of air-to-ground timing transcript",
+      "classification": "comparison_reference"
+    },
+    {
+      "id": "loi_ignition",
+      "printed_time": "86:14:23",
+      "range_seconds": "310463",
+      "printed_resolution_s": "1",
+      "measurement_uncertainty_s": null,
+      "definition": "Engine-on time indicated by onboard/ground computers",
+      "classification": "comparison_reference"
+    },
+    {
+      "id": "sivb_lunar_impact",
+      "printed_time": "86:59:41",
+      "range_seconds": "313181",
+      "printed_resolution_s": "1",
+      "measurement_uncertainty_s": null,
+      "definition": "Telemetry loss of signal",
+      "classification": "comparison_reference"
+    },
+    {
+      "id": "doi_1_ignition",
+      "printed_time": "90:31:37",
+      "range_seconds": "325897",
+      "printed_resolution_s": "1",
+      "measurement_uncertainty_s": null,
+      "definition": "Engine-on time indicated by onboard/ground computers",
+      "classification": "comparison_reference"
+    },
+    {
+      "id": "lm_undock_separate",
+      "printed_time": "107:47:56",
+      "range_seconds": "388076",
+      "printed_resolution_s": "1",
+      "measurement_uncertainty_s": null,
+      "definition": "Analysis of air-to-ground timing transcript",
+      "classification": "comparison_reference"
+    },
+    {
+      "id": "csm_circularization_ignition",
+      "printed_time": "109:17:29",
+      "range_seconds": "393449",
+      "printed_resolution_s": "1",
+      "measurement_uncertainty_s": null,
+      "definition": "Engine-on time indicated by onboard/ground computers",
+      "classification": "comparison_reference"
+    },
+    {
+      "id": "lm_doi_2_ignition",
+      "printed_time": "109:22:42",
+      "range_seconds": "393762",
+      "printed_resolution_s": "1",
+      "measurement_uncertainty_s": null,
+      "definition": "Engine-on time indicated by onboard/ground computers",
+      "classification": "comparison_reference"
+    },
+    {
+      "id": "pdi",
+      "printed_time": "110:09:53",
+      "range_seconds": "396593",
+      "printed_resolution_s": "1",
+      "measurement_uncertainty_s": null,
+      "definition": "Engine-on time indicated by onboard/ground computers",
+      "classification": "comparison_reference"
+    },
+    {
+      "id": "lunar_landing",
+      "printed_time": "110:21:57",
+      "range_seconds": "397317",
+      "printed_resolution_s": "1",
+      "measurement_uncertainty_s": null,
+      "definition": "Analysis of air-to-ground timing transcript",
+      "classification": "comparison_reference"
+    },
+    {
+      "id": "eva_1_start",
+      "printed_time": "114:21:49",
+      "range_seconds": "411709",
+      "printed_resolution_s": "1",
+      "measurement_uncertainty_s": null,
+      "definition": "Cabin pressure reaches 3 psia during depressurization",
+      "classification": "context_only"
+    },
+    {
+      "id": "alsep_first_data",
+      "printed_time": "117:21:00",
+      "range_seconds": "422460",
+      "printed_resolution_s": "1",
+      "measurement_uncertainty_s": null,
+      "definition": "First valid received ALSEP telemetry",
+      "classification": "context_only"
+    },
+    {
+      "id": "eva_1_end",
+      "printed_time": "121:33:42",
+      "range_seconds": "437622",
+      "printed_resolution_s": "1",
+      "measurement_uncertainty_s": null,
+      "definition": "Cabin pressure reaches 3 psia during repressurization",
+      "classification": "context_only"
+    },
+    {
+      "id": "eva_2_start",
+      "printed_time": "137:55:06",
+      "range_seconds": "496506",
+      "printed_resolution_s": "1",
+      "measurement_uncertainty_s": null,
+      "definition": "Cabin pressure reaches 3 psia during depressurization",
+      "classification": "context_only"
+    },
+    {
+      "id": "eva_2_end",
+      "printed_time": "145:32:02",
+      "range_seconds": "523922",
+      "printed_resolution_s": "1",
+      "measurement_uncertainty_s": null,
+      "definition": "Cabin pressure reaches 3 psia during repressurization",
+      "classification": "context_only"
+    },
+    {
+      "id": "eva_3_start",
+      "printed_time": "160:52:48",
+      "range_seconds": "579168",
+      "printed_resolution_s": "1",
+      "measurement_uncertainty_s": null,
+      "definition": "Cabin pressure reaches 3 psia during depressurization",
+      "classification": "context_only"
+    },
+    {
+      "id": "eva_3_end",
+      "printed_time": "168:07:56",
+      "range_seconds": "605276",
+      "printed_resolution_s": "1",
+      "measurement_uncertainty_s": null,
+      "definition": "Cabin pressure reaches 3 psia during repressurization",
+      "classification": "context_only"
+    },
+    {
+      "id": "orbital_trim_ignition",
+      "printed_time": "178:54:05",
+      "range_seconds": "644045",
+      "printed_resolution_s": "1",
+      "measurement_uncertainty_s": null,
+      "definition": "Engine-on time indicated by onboard/ground computers",
+      "classification": "comparison_reference"
+    },
+    {
+      "id": "plane_change_ignition",
+      "printed_time": "179:53:54",
+      "range_seconds": "647634",
+      "printed_resolution_s": "1",
+      "measurement_uncertainty_s": null,
+      "definition": "Engine-on time indicated by onboard/ground computers",
+      "classification": "comparison_reference"
+    },
+    {
+      "id": "lunar_ascent_ignition",
+      "printed_time": "185:21:37",
+      "range_seconds": "667297",
+      "printed_resolution_s": "1",
+      "measurement_uncertainty_s": null,
+      "definition": "Engine-on time indicated by onboard/ground computers",
+      "classification": "comparison_reference"
+    },
+    {
+      "id": "vernier_adjustment",
+      "printed_time": "185:32:12",
+      "range_seconds": "667932",
+      "printed_resolution_s": "1",
+      "measurement_uncertainty_s": null,
+      "definition": "Engine-on time indicated by onboard/ground computers",
+      "classification": "comparison_reference"
+    },
+    {
+      "id": "tpi",
+      "printed_time": "186:15:58",
+      "range_seconds": "670558",
+      "printed_resolution_s": "1",
+      "measurement_uncertainty_s": null,
+      "definition": "Engine-on time indicated by onboard/ground computers",
+      "classification": "comparison_reference"
+    },
+    {
+      "id": "lunar_docking",
+      "printed_time": "187:37:15",
+      "range_seconds": "675435",
+      "printed_resolution_s": "1",
+      "measurement_uncertainty_s": null,
+      "definition": "Analysis of air-to-ground timing transcript",
+      "classification": "comparison_reference"
+    },
+    {
+      "id": "lm_jettison",
+      "printed_time": "191:18:31",
+      "range_seconds": "688711",
+      "printed_resolution_s": "1",
+      "measurement_uncertainty_s": null,
+      "definition": "Analysis of air-to-ground timing transcript",
+      "classification": "comparison_reference"
+    },
+    {
+      "id": "separation_maneuver",
+      "printed_time": "191:23:31",
+      "range_seconds": "689011",
+      "printed_resolution_s": "1",
+      "measurement_uncertainty_s": null,
+      "definition": "Engine-on time indicated by onboard/ground computers",
+      "classification": "comparison_reference"
+    },
+    {
+      "id": "lm_deorbit_ignition",
+      "printed_time": "192:58:14",
+      "range_seconds": "694694",
+      "printed_resolution_s": "1",
+      "measurement_uncertainty_s": null,
+      "definition": "Engine-on time indicated by onboard/ground computers",
+      "classification": "comparison_reference"
+    },
+    {
+      "id": "lm_impact",
+      "printed_time": "193:17:21",
+      "range_seconds": "695841",
+      "printed_resolution_s": "1",
+      "measurement_uncertainty_s": null,
+      "definition": "Printed mission event; no more specific measurement model inferred",
+      "classification": "comparison_reference"
+    },
+    {
+      "id": "tei_ignition",
+      "printed_time": "234:02:09",
+      "range_seconds": "842529",
+      "printed_resolution_s": "1",
+      "measurement_uncertainty_s": null,
+      "definition": "Engine-on time indicated by onboard/ground computers",
+      "classification": "comparison_reference"
+    },
+    {
+      "id": "transearth_eva_start",
+      "printed_time": "254:54:40",
+      "range_seconds": "917680",
+      "printed_resolution_s": "1",
+      "measurement_uncertainty_s": null,
+      "definition": "Cabin pressure reaches 3 psia during depressurization",
+      "classification": "context_only"
+    },
+    {
+      "id": "transearth_eva_end",
+      "printed_time": "256:00:24",
+      "range_seconds": "921624",
+      "printed_resolution_s": "1",
+      "measurement_uncertainty_s": null,
+      "definition": "Cabin pressure reaches 3 psia during repressurization",
+      "classification": "context_only"
+    },
+    {
+      "id": "midcourse_2_ignition",
+      "printed_time": "298:38:01",
+      "range_seconds": "1075081",
+      "printed_resolution_s": "1",
+      "measurement_uncertainty_s": null,
+      "definition": "Engine-on time indicated by onboard/ground computers",
+      "classification": "comparison_reference"
+    },
+    {
+      "id": "cm_sm_separation",
+      "printed_time": "301:23:49",
+      "range_seconds": "1085029",
+      "printed_resolution_s": "1",
+      "measurement_uncertainty_s": null,
+      "definition": "Loss of SM telemetry indicating separation",
+      "classification": "comparison_reference"
+    },
+    {
+      "id": "entry_interface",
+      "printed_time": "301:38:38",
+      "range_seconds": "1085918",
+      "printed_resolution_s": "1",
+      "measurement_uncertainty_s": null,
+      "definition": "CM reaches 400000 ft geodetic altitude by ground tracking",
+      "classification": "comparison_reference"
+    },
+    {
+      "id": "blackout_start",
+      "printed_time": "301:38:55",
+      "range_seconds": "1085935",
+      "printed_resolution_s": "1",
+      "measurement_uncertainty_s": null,
+      "definition": "Loss of S-band communication",
+      "classification": "comparison_reference"
+    },
+    {
+      "id": "blackout_end",
+      "printed_time": "301:42:15",
+      "range_seconds": "1086135",
+      "printed_resolution_s": "1",
+      "measurement_uncertainty_s": null,
+      "definition": "Reacquisition of S-band communication",
+      "classification": "comparison_reference"
+    },
+    {
+      "id": "forward_heatshield_jettison",
+      "printed_time": "301:46:20",
+      "range_seconds": "1086380",
+      "printed_resolution_s": "1",
+      "measurement_uncertainty_s": null,
+      "definition": "First telemetry indication of system relay execution; not fully inflated canopy",
+      "classification": "comparison_reference"
+    },
+    {
+      "id": "drogue_deployment",
+      "printed_time": "301:46:22",
+      "range_seconds": "1086382",
+      "printed_resolution_s": "1",
+      "measurement_uncertainty_s": null,
+      "definition": "First telemetry indication of system relay execution; not fully inflated canopy",
+      "classification": "comparison_reference"
+    },
+    {
+      "id": "main_deployment",
+      "printed_time": "301:47:13",
+      "range_seconds": "1086433",
+      "printed_resolution_s": "1",
+      "measurement_uncertainty_s": null,
+      "definition": "First telemetry indication of system relay execution; not fully inflated canopy",
+      "classification": "comparison_reference"
+    },
+    {
+      "id": "splashdown",
+      "printed_time": "301:51:59",
+      "range_seconds": "1086719",
+      "printed_resolution_s": "1",
+      "measurement_uncertainty_s": null,
+      "definition": "Observed water contact",
+      "classification": "comparison_reference"
+    }
+  ],
+  "limitations": [
+    "Printed resolution is not measurement uncertainty or an approved acceptance budget.",
+    "Deployment relay events are not full canopy inflation.",
+    "Timeline contains science/EVA context, not additional simulated hardware requirements.",
+    "All references are observation-only; no forcing or state replacement.",
+    "An event used as initialization or tuning cannot independently validate the same run."
+  ]
+}

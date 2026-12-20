@@ -1,0 +1,68 @@
+{
+  "component": "payload",
+  "offset_m": [
+    -7.5577572873054635,
+    0.0,
+    0.0
+  ],
+  "base_to_body": [
+    0.5,
+    -0.5,
+    -0.5,
+    -0.5
+  ],
+  "platform_to_inertial": [
+    0.5000043633040914,
+    -0.4999956366578314,
+    -0.4999956366578314,
+    -0.5000043633040914
+  ],
+  "encoder_signs": [
+    -1,
+    -1,
+    -1
+  ],
+  "encoder_zero_rad": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "platform_to_counter": [
+    [
+      0,
+      1,
+      0
+    ],
+    [
+      0,
+      0,
+      1
+    ],
+    [
+      1,
+      0,
+      0
+    ]
+  ],
+  "initial_words": [
+    0,
+    0,
+    0
+  ],
+  "phase_m_s": [
+    [
+      0,
+      0
+    ],
+    [
+      0,
+      0
+    ],
+    [
+      0,
+      0
+    ]
+  ],
+  "provenance": "Estimated cyclic ST124 mount and counter signs; IU station 82.412 m, platform azimuth from mission catalog",
+  "allow_sampled_backup": true
+}

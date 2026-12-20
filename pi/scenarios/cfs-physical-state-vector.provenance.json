@@ -1,0 +1,83 @@
+{
+  "words": [
+    213,
+    5008,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    24575,
+    32767,
+    0,
+    0,
+    0,
+    0
+  ],
+  "decoded_values": [
+    1747400.0,
+    0.0,
+    0.0,
+    0.0,
+    -1600.0,
+    0.0,
+    0.0
+  ],
+  "quantization_steps": [
+    0.5,
+    0.5,
+    0.5,
+    1.1920928955078125e-05,
+    1.1920928955078125e-05,
+    1.1920928955078125e-05,
+    0.01
+  ],
+  "units": [
+    "m",
+    "m",
+    "m",
+    "m/s",
+    "m/s",
+    "m/s",
+    "s since AGC clock zero"
+  ],
+  "sphere": "moon",
+  "frame": "AGC reference inertial axes; caller must transform coordinates",
+  "mission_values_validated": false,
+  "input_sha256": "77cd56e308d406b865762bac6840f21b3c3e5bae1c7715eb232f67fe671f4eb7",
+  "input": {
+    "position_m": [
+      1747400,
+      0,
+      0
+    ],
+    "velocity_m_s": [
+      0,
+      -1600,
+      0
+    ],
+    "epoch_seconds": 0,
+    "sphere": "moon",
+    "reference_frame": "agc_reference_inertial",
+    "provenance": "Synthetic physical-unit transport fixture; not an Apollo 17 mission initial state or validated orbit"
+  },
+  "octal_words": [
+    "00325",
+    "11620",
+    "00000",
+    "00000",
+    "00000",
+    "00000",
+    "00000",
+    "00000",
+    "57777",
+    "77777",
+    "00000",
+    "00000",
+    "00000",
+    "00000"
+  ],
+  "procedure_sha256": "de92c3e1c9ab357bc4128e77fad02bf75df80bcd00d54d1f0a54a725d2a8db0f",
+  "vehicle": "LM"
+}

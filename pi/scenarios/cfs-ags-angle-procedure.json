@@ -1,0 +1,171 @@
+{
+  "name": "FP8 angle inputs: signed pulses and commanded reset",
+  "duration": 0.06,
+  "events": [
+    {
+      "at": 0,
+      "computer": "AGS",
+      "action": "ags_packet",
+      "address": 0,
+      "value": 42
+    },
+    {
+      "at": 0.02,
+      "computer": "AGS",
+      "action": "ags_packet",
+      "address": 0,
+      "value": 262142
+    },
+    {
+      "at": 0.04,
+      "computer": "AGS",
+      "action": "ags_packet",
+      "address": 0,
+      "value": 0
+    },
+    {
+      "at": 0,
+      "computer": "AGS",
+      "action": "ags_packet",
+      "address": 1,
+      "value": 42
+    },
+    {
+      "at": 0.02,
+      "computer": "AGS",
+      "action": "ags_packet",
+      "address": 1,
+      "value": 262142
+    },
+    {
+      "at": 0.04,
+      "computer": "AGS",
+      "action": "ags_packet",
+      "address": 1,
+      "value": 0
+    },
+    {
+      "at": 0,
+      "computer": "AGS",
+      "action": "ags_packet",
+      "address": 2,
+      "value": 42
+    },
+    {
+      "at": 0.02,
+      "computer": "AGS",
+      "action": "ags_packet",
+      "address": 2,
+      "value": 262142
+    },
+    {
+      "at": 0.04,
+      "computer": "AGS",
+      "action": "ags_packet",
+      "address": 2,
+      "value": 0
+    }
+  ],
+  "checks": [
+    {
+      "at": 0.02,
+      "computer": "AGS",
+      "path": [
+        "state",
+        "angle_inputs",
+        0
+      ],
+      "equals": 168
+    },
+    {
+      "at": 0.04,
+      "computer": "AGS",
+      "path": [
+        "state",
+        "angle_inputs",
+        0
+      ],
+      "equals": 160
+    },
+    {
+      "at": 0.06,
+      "computer": "AGS",
+      "path": [
+        "state",
+        "angle_inputs",
+        0
+      ],
+      "equals": 0
+    },
+    {
+      "at": 0.02,
+      "computer": "AGS",
+      "path": [
+        "state",
+        "angle_inputs",
+        1
+      ],
+      "equals": 168
+    },
+    {
+      "at": 0.04,
+      "computer": "AGS",
+      "path": [
+        "state",
+        "angle_inputs",
+        1
+      ],
+      "equals": 160
+    },
+    {
+      "at": 0.06,
+      "computer": "AGS",
+      "path": [
+        "state",
+        "angle_inputs",
+        1
+      ],
+      "equals": 0
+    },
+    {
+      "at": 0.02,
+      "computer": "AGS",
+      "path": [
+        "state",
+        "angle_inputs",
+        2
+      ],
+      "equals": 168
+    },
+    {
+      "at": 0.04,
+      "computer": "AGS",
+      "path": [
+        "state",
+        "angle_inputs",
+        2
+      ],
+      "equals": 160
+    },
+    {
+      "at": 0.06,
+      "computer": "AGS",
+      "path": [
+        "state",
+        "angle_inputs",
+        2
+      ],
+      "equals": 0
+    },
+    {
+      "at": 0.06,
+      "computer": "AGS",
+      "path": [
+        "state",
+        "navigation_initialization",
+        "flight_alignment_validated"
+      ],
+      "equals": false
+    }
+  ]
+}

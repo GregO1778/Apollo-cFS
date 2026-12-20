@@ -1,0 +1,61 @@
+{
+  "review_date": "2026-09-27",
+  "scope": "Category B2 and A3 IMU alignment interfaces",
+  "completion_status": "incomplete",
+  "pinned_virtualagc_commit": "97e8a9da7afd5b538e01134c852c4682a2b3a5c0",
+  "sources": [
+    {
+      "url": "https://raw.githubusercontent.com/virtualagc/virtualagc/97e8a9da7afd5b538e01134c852c4682a2b3a5c0/Contributed/LM_Simulator/modules/AGC_IMU.tcl",
+      "sha256": "4f63cf0954d4587ec6e983428d7e43d4473c11da72210444c2aa0ae4204e9c7e",
+      "role": "Contributed simulator command decoding; not hardware qualification"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/virtualagc/virtualagc/97e8a9da7afd5b538e01134c852c4682a2b3a5c0/Contributed/LM_Simulator/lm_simulator.tcl",
+      "role": "Contributed simulator scale constants, lines 143-144"
+    },
+    {
+      "url": "https://ibiblio.org/apollo/Documents/LMA790-3-LM10-ApolloOperationsHandbookLunarModuleLM10AndSubsequent-Volume1-SubsystemsData-SearchableText.pdf",
+      "role": "LM subsystem description, gyro-torquing loop, section 2.1"
+    },
+    {
+      "url": "https://www.ibiblio.org/apollo/Documents/e-1551_vol1.pdf",
+      "role": "Stable-member-axis pulse torquing description; not Apollo 17 calibration"
+    }
+  ],
+  "confirmed_adapter_encoding": {
+    "fine_channel_octal": "177",
+    "pulse_magnitude_mask_octal": "03777",
+    "enable_mask_octal": "04000",
+    "selection_mask_octal": "30000",
+    "negative_mask_octal": "40000",
+    "selection_values": {
+      "10000": "X",
+      "20000": "Y",
+      "30000": "Z"
+    },
+    "coarse_channels_octal": [
+      "174",
+      "175",
+      "176"
+    ],
+    "coarse_enable_channel_octal": "12",
+    "coarse_enable_mask_octal": "10"
+  },
+  "contributed_model_values": {
+    "fine_arcsec_per_pulse": 0.617981,
+    "coarse_degrees_per_pulse": 0.043948
+  },
+  "validation_limits": [
+    "The contributed handler updates gimbal angles directly; it is not an independently validated stable-member servo model.",
+    "Gimbal-axis rotations and stable-member-axis rotations must not be substituted for each other.",
+    "No calibrated servo transfer function, saturation/recovery acceptance envelope or Apollo 17 instrument-specific torquer data was established by this review.",
+    "The current application captures output commands but does not couple fine/coarse commands into platform dynamics."
+  ],
+  "required_acceptance": [
+    "Command polarity and all axis selections tested against original-program output",
+    "Ordered noncommuting rotations and gimbal feedback verified independently",
+    "Power/cage/coarse/fine transition sequencing and pulse timing",
+    "Original alignment program converges with modeled instruments",
+    "Native/cFS parity plus independent physical reference cases"
+  ]
+}
